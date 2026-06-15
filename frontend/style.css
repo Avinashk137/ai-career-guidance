@@ -1,0 +1,345 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#f4f7ff;
+  overflow-x:hidden;
+}
+
+/* Navbar */
+
+.navbar{
+  background:#0d1b2a;
+  padding:15px 40px;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.navbar-brand{
+  color:white;
+  font-size:30px;
+  font-weight:700;
+}
+
+.navbar-brand:hover{
+  color:#4cc9f0;
+}
+
+.nav-link{
+  color:white !important;
+  margin-left:20px;
+  font-size:17px;
+  transition:0.3s;
+}
+
+.nav-link:hover{
+  color:#4cc9f0 !important;
+}
+
+/* Hero Section */
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.55),
+      rgba(0,0,0,0.55)
+    ),
+    url("./hero-bg.png.png");
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  color:white;
+  text-align:center;
+  padding:40px;
+}
+
+.hero h1{
+  font-size:65px;
+  font-weight:700;
+  animation:fadeInDown 1s ease;
+}
+
+.hero p{
+  font-size:22px;
+  margin-top:20px;
+  max-width:900px;
+  margin-left:auto;
+  margin-right:auto;
+  line-height:1.8;
+  animation:fadeInUp 1.2s ease;
+}
+
+.hero-btn{
+  margin-top:35px;
+  padding:15px 40px;
+  border:none;
+  border-radius:50px;
+  background:#4cc9f0;
+  color:black;
+  font-size:18px;
+  font-weight:600;
+  transition:0.4s;
+}
+
+.hero-btn:hover{
+  background:white;
+  transform:translateY(-5px);
+}
+
+/* Common */
+
+.section-title{
+  text-align:center;
+  font-size:45px;
+  font-weight:700;
+  margin-bottom:60px;
+  color:#0d1b2a;
+}
+
+/* Courses */
+
+.courses{
+  padding:100px 20px;
+}
+
+.card-box{
+  background:white;
+  border-radius:20px;
+  padding:35px;
+  height:100%;
+  transition:0.4s;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.card-box:hover{
+  transform:translateY(-10px);
+  box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.card-box i{
+  font-size:50px;
+  color:#4361ee;
+  margin-bottom:20px;
+}
+
+.card-box h4{
+  font-weight:700;
+  margin-bottom:15px;
+}
+
+.card-box p{
+  color:#555;
+  line-height:1.7;
+}
+
+/* Exams */
+
+.exam-section{
+  background:#e9f2ff;
+  padding:100px 20px;
+}
+
+.exam-card{
+  background:white;
+  padding:30px;
+  border-radius:18px;
+  text-align:center;
+  transition:0.4s;
+  cursor:pointer;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.exam-card:hover{
+  background:#4361ee;
+  color:white;
+  transform:scale(1.05);
+}
+
+.exam-card h4{
+  margin:0;
+  font-weight:700;
+}
+
+/* Chatbot */
+
+.chatbot-section{
+  padding:100px 20px;
+}
+
+.chat-container{
+  max-width:850px;
+  margin:auto;
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.1);
+}
+
+.chat-container h4{
+  font-weight:700;
+  margin-bottom:20px;
+}
+
+.chat-input{
+  border-radius:15px;
+  padding:18px;
+  border:1px solid #ccc;
+  font-size:16px;
+}
+
+.chat-input:focus{
+  box-shadow:none;
+  border:1px solid #4361ee;
+}
+
+.chat-btn{
+  background:#4361ee;
+  color:white;
+  border:none;
+  padding:14px 35px;
+  border-radius:12px;
+  margin-top:20px;
+  transition:0.3s;
+}
+
+.chat-btn:hover{
+  background:#274cdb;
+}
+
+.response-box{
+  background:#f1f5ff;
+  padding:25px;
+  border-radius:15px;
+  margin-top:30px;
+}
+
+.response-box h5{
+  margin-bottom:15px;
+  font-weight:700;
+}
+
+/* Language Section */
+
+.language-section{
+  background:#0d1b2a;
+  color:white;
+  text-align:center;
+  padding:90px 20px;
+}
+
+.language-section h2{
+  font-size:42px;
+  margin-bottom:20px;
+  font-weight:700;
+}
+
+.language-section p{
+  max-width:700px;
+  margin:auto;
+  line-height:1.8;
+}
+
+.language-section button{
+  padding:12px 30px;
+  border-radius:30px;
+  font-weight:600;
+}
+
+/* Footer */
+
+footer{
+  background:black;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+footer p{
+  margin:0;
+}
+
+/* Animations */
+
+@keyframes fadeInDown{
+  from{
+    opacity:0;
+    transform:translateY(-30px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@keyframes fadeInUp{
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:40px;
+  }
+
+  .hero p{
+    font-size:18px;
+  }
+
+  .section-title{
+    font-size:35px;
+  }
+
+  .navbar{
+    padding:15px 20px;
+  }
+}
+
+/* --- Google Translate Popup Fix --- */
+
+/* 1. Hide the hover tooltip box completely */
+#goog-gt-tt {
+  display: none !important;
+}
+
+/* 2. Remove the background color highlight when hovering over translated text */
+.goog-text-highlight {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* 3. Hide the Google Translate top bar/banner that sometimes appears */
+.goog-te-banner-frame.skiptranslate {
+  display: none !important;
+}
+
+/* 4. Prevent the website from shifting down when the hidden top banner tries to load */
+body {
+  top: 0px !important;
+}

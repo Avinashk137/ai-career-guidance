@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Degree & Professional Courses - CareerGuide AI</title>
+  <meta name="description" content="Explore undergraduate degrees (B.Sc, B.Com, BA, BBA), professional certifications (CA, CMA), and postgraduate programs (MBA, MCA).">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body { background: #0f0f13; color: #e0e0e0; overflow-x: hidden; }
+
+    .top-nav {
+      background: rgba(15, 15, 19, 0.85);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      padding: 16px 40px;
+      position: sticky; top: 0; z-index: 1000;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .top-nav a { color: #a0a0b0; text-decoration: none; font-weight: 600; font-size: 15px; transition: color 0.3s; }
+    .top-nav a:hover { color: #f59e0b; }
+    .top-nav a i { margin-right: 8px; }
+
+    .page-hero {
+      position: relative;
+      padding: 80px 20px 60px;
+      text-align: center;
+      background: linear-gradient(160deg, #1a1a2e 0%, #2d1b69 40%, #1a1a2e 100%);
+      overflow: hidden;
+    }
+    .page-hero::before {
+      content: '';
+      position: absolute; top: -50%; left: -50%; width: 200%; height: 200%;
+      background: radial-gradient(ellipse at 30% 50%, rgba(245,158,11,0.1) 0%, transparent 60%),
+                  radial-gradient(ellipse at 70% 50%, rgba(168,85,247,0.08) 0%, transparent 60%);
+      animation: heroGlow 8s ease-in-out infinite alternate;
+    }
+    @keyframes heroGlow { 0%{transform:translate(0,0) scale(1)} 100%{transform:translate(-2%,2%) scale(1.05)} }
+    .page-hero .hero-content { position: relative; z-index: 1; }
+    .page-hero .hero-icon {
+      width: 80px; height: 80px;
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      border-radius: 20px; display: inline-flex; align-items: center; justify-content: center;
+      margin-bottom: 24px;
+      box-shadow: 0 16px 40px rgba(245,158,11,0.3);
+    }
+    .page-hero .hero-icon i { font-size: 36px; color: white; }
+    .page-hero h1 { font-size: 48px; font-weight: 900; color: white; letter-spacing: -1px; margin-bottom: 16px; }
+    .page-hero h1 span { background: linear-gradient(90deg, #f59e0b, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .page-hero p { font-size: 18px; color: rgba(255,255,255,0.65); max-width: 600px; margin: 0 auto; line-height: 1.7; }
+
+    /* ── Tab Navigation ── */
+    .tabs-section { padding: 80px 20px; }
+    .tabs-section .section-label {
+      text-transform: uppercase; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #f59e0b; margin-bottom: 12px;
+    }
+    .tabs-section .section-heading {
+      font-size: 36px; font-weight: 800; color: white; margin-bottom: 40px;
+    }
+
+    .tab-nav {
+      display: inline-flex;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 6px;
+      margin-bottom: 50px;
+    }
+    .tab-nav-btn {
+      padding: 12px 28px; border: none; border-radius: 12px;
+      background: transparent; color: rgba(255,255,255,0.5);
+      font-size: 15px; font-weight: 700; cursor: pointer;
+      transition: all 0.3s;
+    }
+    .tab-nav-btn:hover { color: rgba(255,255,255,0.8); }
+    .tab-nav-btn.active {
+      background: linear-gradient(135deg, rgba(245,158,11,0.2), rgba(168,85,247,0.1));
+      color: #f59e0b;
+      box-shadow: 0 4px 12px rgba(245,158,11,0.15);
+    }
+
+    .tab-panel { display: none; animation: fadeSlideUp 0.4s ease forwards; }
+    .tab-panel.active { display: block; }
+    @keyframes fadeSlideUp { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
+
+    /* ── Degree Cards ── */
+    .degree-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 32px 28px;
+      height: 100%;
+      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      position: relative;
+      overflow: hidden;
+    }
+    .degree-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 4px;
+      background: linear-gradient(90deg, var(--card-accent, #f59e0b), var(--card-accent2, #a78bfa));
+      opacity: 0; transition: opacity 0.4s;
+    }
+    .degree-card:hover {
+      background: rgba(255,255,255,0.07);
+      border-color: rgba(255,255,255,0.14);
+      transform: translateY(-8px);
+      box-shadow: 0 24px 48px rgba(0,0,0,0.3);
+    }
+    .degree-card:hover::before { opacity: 1; }
+
+    .degree-card .card-icon {
+      width: 52px; height: 52px;
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; margin-bottom: 20px;
+    }
+    .degree-card h4 { font-size: 22px; font-weight: 800; color: white; margin-bottom: 10px; }
+    .degree-card .card-desc { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; margin-bottom: 20px; }
+
+    .career-tag {
+      display: inline-block; padding: 6px 12px; margin: 3px; border-radius: 8px;
+      font-size: 12px; font-weight: 600;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: rgba(255,255,255,0.65);
+    }
+
+    /* ── Professional cards (wider) ── */
+    .pro-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 36px;
+      height: 100%;
+      transition: all 0.4s;
+      position: relative;
+      overflow: hidden;
+    }
+    .pro-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; width: 4px; height: 100%;
+      background: var(--pro-accent, #f59e0b);
+    }
+    .pro-card:hover {
+      background: rgba(255,255,255,0.06);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(0,0,0,0.25);
+    }
+    .pro-card h4 { font-size: 22px; font-weight: 800; color: white; margin-bottom: 10px; }
+    .pro-card .pro-desc { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; margin-bottom: 20px; }
+    .pro-card .pro-careers-label {
+      text-transform: uppercase; font-size: 12px; font-weight: 700; letter-spacing: 1px; color: rgba(255,255,255,0.4); margin-bottom: 10px;
+    }
+
+    /* ── CTA & Footer ── */
+    .cta-section { padding: 80px 20px; text-align: center; }
+    .cta-card {
+      background: linear-gradient(135deg, rgba(245,158,11,0.1), rgba(168,85,247,0.06));
+      border: 1px solid rgba(245,158,11,0.15);
+      border-radius: 24px; padding: 50px 40px; max-width: 700px; margin: 0 auto;
+    }
+    .cta-card h3 { font-size: 28px; font-weight: 800; color: white; margin-bottom: 12px; }
+    .cta-card p { font-size: 16px; color: rgba(255,255,255,0.5); margin-bottom: 28px; }
+    .cta-card .cta-btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: white; border: none; padding: 14px 32px; border-radius: 14px;
+      font-size: 16px; font-weight: 700; cursor: pointer; transition: all 0.4s;
+      box-shadow: 0 8px 24px rgba(245,158,11,0.3);
+    }
+    .cta-card .cta-btn:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(245,158,11,0.5); }
+    .site-footer {
+      background: rgba(0,0,0,0.4); border-top: 1px solid rgba(255,255,255,0.06);
+      padding: 24px 20px; text-align: center; color: rgba(255,255,255,0.35); font-size: 14px;
+    }
+
+    @media(max-width:768px) {
+      .page-hero h1 { font-size: 32px; }
+      .tab-nav { flex-wrap: wrap; }
+      .tab-nav-btn { font-size: 13px; padding: 10px 18px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="top-nav">
+    <a href="Index.html"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+    <div id="google_translate_element"></div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="hero-content">
+      <div class="hero-icon"><i class="fa-solid fa-user-graduate"></i></div>
+      <h1>Degree & <span>Professional Courses</span></h1>
+      <p>Explore undergraduate degrees, professional financial certifications, and postgraduate masters programs to build a solid career foundation.</p>
+    </div>
+  </header>
+
+  <section class="tabs-section">
+    <div class="container">
+      <p class="section-label">Browse Categories</p>
+      <h2 class="section-heading">Choose Your Academic Path</h2>
+
+      <div class="text-center mb-4">
+        <div class="tab-nav">
+          <button class="tab-nav-btn active" onclick="showTab('ug', this)">Undergraduate (UG)</button>
+          <button class="tab-nav-btn" onclick="showTab('pro', this)">Professional Courses</button>
+          <button class="tab-nav-btn" onclick="showTab('pg', this)">Postgraduate (PG)</button>
+        </div>
+      </div>
+
+      <!-- UG Tab -->
+      <div class="tab-panel active" id="tab-ug">
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="degree-card" style="--card-accent:#f59e0b; --card-accent2:#d97706;">
+              <div class="card-icon" style="background: rgba(245,158,11,0.15); color: #f59e0b;"><i class="fa-solid fa-flask"></i></div>
+              <h4>B.Sc</h4>
+              <p class="card-desc">Bachelor of Science. Focuses on scientific learning, research, and applied sciences like Data Science or Agriculture.</p>
+              <p style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:rgba(255,255,255,0.4); margin-bottom:8px;">Top Careers</p>
+              <div><span class="career-tag">Data Analyst</span><span class="career-tag">Research Scientist</span><span class="career-tag">Lab Technician</span></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="degree-card" style="--card-accent:#a78bfa; --card-accent2:#8b5cf6;">
+              <div class="card-icon" style="background: rgba(167,139,250,0.15); color: #a78bfa;"><i class="fa-solid fa-chart-pie"></i></div>
+              <h4>B.Com</h4>
+              <p class="card-desc">Bachelor of Commerce. The go-to degree for students interested in finance, accounting, taxation, and banking.</p>
+              <p style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:rgba(255,255,255,0.4); margin-bottom:8px;">Top Careers</p>
+              <div><span class="career-tag">Accountant</span><span class="career-tag">Financial Analyst</span><span class="career-tag">Bank Officer</span></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="degree-card" style="--card-accent:#4fd1c5; --card-accent2:#38b2ac;">
+              <div class="card-icon" style="background: rgba(79,209,197,0.15); color: #4fd1c5;"><i class="fa-solid fa-landmark"></i></div>
+              <h4>B.A.</h4>
+              <p class="card-desc">Bachelor of Arts. Deep knowledge in humanities, social sciences, languages, and economics. Excellent for UPSC prep.</p>
+              <p style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:rgba(255,255,255,0.4); margin-bottom:8px;">Top Careers</p>
+              <div><span class="career-tag">Civil Servant (IAS/IPS)</span><span class="career-tag">Journalist</span><span class="career-tag">Psychologist</span></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="degree-card" style="--card-accent:#f472b6; --card-accent2:#ec4899;">
+              <div class="card-icon" style="background: rgba(244,114,182,0.15); color: #f472b6;"><i class="fa-solid fa-briefcase"></i></div>
+              <h4>BBA</h4>
+              <p class="card-desc">Bachelor of Business Administration. Focused on business management, HR, and marketing principles.</p>
+              <p style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:rgba(255,255,255,0.4); margin-bottom:8px;">Top Careers</p>
+              <div><span class="career-tag">HR Manager</span><span class="career-tag">Marketing Exec</span><span class="career-tag">Sales Manager</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Professional Tab -->
+      <div class="tab-panel" id="tab-pro">
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6">
+            <div class="pro-card" style="--pro-accent:#f59e0b;">
+              <div class="card-icon" style="background: rgba(245,158,11,0.15); color: #f59e0b; margin-bottom:20px;"><i class="fa-solid fa-calculator"></i></div>
+              <h4>CA (Chartered Accountant)</h4>
+              <p class="pro-desc">A highly prestigious professional certification. CAs are experts in auditing, taxation, financial reporting, and corporate laws. Managed by the ICAI.</p>
+              <p class="pro-careers-label">Career Opportunities</p>
+              <div>
+                <span class="career-tag">Statutory Auditor</span><span class="career-tag">Tax Consultant</span>
+                <span class="career-tag">CFO</span><span class="career-tag">Investment Banker</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="pro-card" style="--pro-accent:#a78bfa;">
+              <div class="card-icon" style="background: rgba(167,139,250,0.15); color: #a78bfa; margin-bottom:20px;"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+              <h4>CMA (Cost & Management Accountant)</h4>
+              <p class="pro-desc">Focuses heavily on cost management, budgeting, and strategic financial planning for manufacturing and service industries. Managed by the ICMAI.</p>
+              <p class="pro-careers-label">Career Opportunities</p>
+              <div>
+                <span class="career-tag">Cost Accountant</span><span class="career-tag">Financial Controller</span>
+                <span class="career-tag">Pricing Analyst</span><span class="career-tag">Corporate Strategist</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PG Tab -->
+      <div class="tab-panel" id="tab-pg">
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6">
+            <div class="pro-card" style="--pro-accent:#4fd1c5;">
+              <div class="card-icon" style="background: rgba(79,209,197,0.15); color: #4fd1c5; margin-bottom:20px;"><i class="fa-solid fa-chart-line"></i></div>
+              <h4>MBA (Master of Business Admin.)</h4>
+              <p class="pro-desc">A globally recognized 2-year postgraduate degree designed to develop leadership and management skills. Specialize in Finance, Marketing, HR, or Operations.</p>
+              <p class="pro-careers-label">Career Opportunities</p>
+              <div>
+                <span class="career-tag">Business Executive</span><span class="career-tag">Management Consultant</span>
+                <span class="career-tag">Entrepreneur</span><span class="career-tag">Product Manager</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="pro-card" style="--pro-accent:#818cf8;">
+              <div class="card-icon" style="background: rgba(129,140,248,0.15); color: #818cf8; margin-bottom:20px;"><i class="fa-solid fa-laptop-code"></i></div>
+              <h4>MCA (Master of Computer Apps)</h4>
+              <p class="pro-desc">A 2-year professional masters focusing on application software development, computer architecture, and operating systems. Equivalent to B.Tech in IT/CSE in the job market.</p>
+              <p class="pro-careers-label">Career Opportunities</p>
+              <div>
+                <span class="career-tag">Software Engineer</span><span class="career-tag">Systems Analyst</span>
+                <span class="career-tag">Database Admin</span><span class="career-tag">Cloud Architect</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-card">
+      <h3>Not sure which degree to pick?</h3>
+      <p>Ask our AI Chatbot about specific career paths, syllabus details, or exam requirements in English or Telugu!</p>
+      <button class="cta-btn" onclick="document.getElementById('cgChatToggle')?.click()">
+        <i class="fa-solid fa-robot"></i> Ask AI Chatbot
+      </button>
+    </div>
+  </section>
+
+  <footer class="site-footer"><p>© 2026 AI Career Guidance Website | Developed for Rural Students</p></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function showTab(id, btn) {
+      document.querySelectorAll('.tab-nav-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      document.getElementById('tab-' + id)?.classList.add('active');
+    }
+  </script>
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({ pageLanguage: 'en', includedLanguages: 'en,te', layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <script src="chatbot-widget.js"></script>
+</body>
+</html>

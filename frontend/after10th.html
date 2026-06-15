@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>After 10th Courses - CareerGuide AI</title>
+  <meta name="description" content="Explore the best career pathways after 10th class — Intermediate, Polytechnic, ITI, and Vocational courses with detailed guidance.">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body { background: #0f0f13; color: #e0e0e0; overflow-x: hidden; }
+
+    /* ── Navbar ── */
+    .top-nav {
+      background: rgba(15, 15, 19, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      padding: 16px 40px;
+      position: sticky; top: 0; z-index: 1000;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .top-nav a { color: #a0a0b0; text-decoration: none; font-weight: 600; font-size: 15px; transition: color 0.3s; }
+    .top-nav a:hover { color: #818cf8; }
+    .top-nav a i { margin-right: 8px; }
+
+    /* ── Hero Header ── */
+    .page-hero {
+      position: relative;
+      padding: 80px 20px 60px;
+      text-align: center;
+      background: linear-gradient(160deg, #1a1a2e 0%, #16213e 40%, #0f3460 100%);
+      overflow: hidden;
+    }
+    .page-hero::before {
+      content: '';
+      position: absolute; top: -50%; left: -50%;
+      width: 200%; height: 200%;
+      background: radial-gradient(ellipse at 30% 50%, rgba(99,102,241,0.12) 0%, transparent 60%),
+                  radial-gradient(ellipse at 70% 50%, rgba(79,209,197,0.08) 0%, transparent 60%);
+      animation: heroGlow 8s ease-in-out infinite alternate;
+    }
+    @keyframes heroGlow {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-2%, 2%) scale(1.05); }
+    }
+    .page-hero .hero-content { position: relative; z-index: 1; }
+    .page-hero .hero-icon {
+      width: 80px; height: 80px;
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      border-radius: 20px; display: inline-flex; align-items: center; justify-content: center;
+      margin-bottom: 24px;
+      box-shadow: 0 16px 40px rgba(99,102,241,0.3);
+    }
+    .page-hero .hero-icon i { font-size: 36px; color: white; }
+    .page-hero h1 { font-size: 48px; font-weight: 900; color: white; letter-spacing: -1px; margin-bottom: 16px; }
+    .page-hero h1 span { background: linear-gradient(90deg, #818cf8, #4fd1c5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .page-hero p { font-size: 18px; color: rgba(255,255,255,0.65); max-width: 600px; margin: 0 auto; line-height: 1.7; }
+
+    /* ── Pathway Cards Grid ── */
+    .pathways-section { padding: 80px 20px; }
+    .pathways-section .section-label {
+      text-transform: uppercase; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #818cf8; margin-bottom: 12px;
+    }
+    .pathways-section .section-heading {
+      font-size: 36px; font-weight: 800; color: white; margin-bottom: 50px; letter-spacing: -0.5px;
+    }
+
+    .pathway-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 36px 30px;
+      height: 100%;
+      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .pathway-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent1), var(--accent2));
+      opacity: 0; transition: opacity 0.4s;
+    }
+    .pathway-card:hover {
+      background: rgba(255,255,255,0.07);
+      border-color: rgba(255,255,255,0.14);
+      transform: translateY(-8px);
+      box-shadow: 0 24px 48px rgba(0,0,0,0.3);
+    }
+    .pathway-card:hover::before { opacity: 1; }
+
+    .pathway-card .card-icon {
+      width: 56px; height: 56px;
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .pathway-card .card-title {
+      font-size: 22px; font-weight: 800; color: white; margin-bottom: 10px;
+    }
+    .pathway-card .card-desc {
+      font-size: 14px; color: rgba(255,255,255,0.55); line-height: 1.7; margin-bottom: 20px;
+    }
+    .pathway-card .card-duration {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 12px; font-weight: 600; color: #818cf8;
+      background: rgba(129,140,248,0.1); padding: 6px 12px; border-radius: 8px; margin-bottom: 20px;
+    }
+
+    /* ── Course Tags ── */
+    .course-tag {
+      display: inline-block;
+      padding: 6px 14px; margin: 4px 4px; border-radius: 8px;
+      font-size: 13px; font-weight: 600;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: rgba(255,255,255,0.75);
+      transition: all 0.3s;
+    }
+    .course-tag:hover {
+      background: rgba(129,140,248,0.15);
+      border-color: rgba(129,140,248,0.3);
+      color: #a5b4fc;
+    }
+
+    /* ── Pathway Details Section ── */
+    .pathway-detail {
+      display: none;
+      animation: fadeSlideUp 0.5s ease forwards;
+    }
+    .pathway-detail.active { display: block; }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .detail-panel {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 40px;
+    }
+    .detail-panel h3 {
+      font-size: 28px; font-weight: 800; color: white; margin-bottom: 12px;
+    }
+    .detail-panel .detail-subtitle {
+      font-size: 15px; color: rgba(255,255,255,0.5); margin-bottom: 32px; line-height: 1.7;
+    }
+
+    .detail-item {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 16px;
+      transition: all 0.3s;
+    }
+    .detail-item:hover {
+      background: rgba(255,255,255,0.06);
+      border-color: rgba(129,140,248,0.2);
+    }
+    .detail-item h5 { font-size: 17px; font-weight: 700; color: white; margin-bottom: 8px; }
+    .detail-item p { font-size: 14px; color: rgba(255,255,255,0.5); margin: 0; line-height: 1.6; }
+
+    .back-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(129,140,248,0.1);
+      border: 1px solid rgba(129,140,248,0.2);
+      color: #818cf8; border-radius: 10px;
+      padding: 10px 20px; font-size: 14px; font-weight: 600;
+      cursor: pointer; transition: all 0.3s; margin-bottom: 30px;
+    }
+    .back-btn:hover {
+      background: rgba(129,140,248,0.2);
+      border-color: rgba(129,140,248,0.4);
+    }
+
+    /* ── CTA Section ── */
+    .cta-section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .cta-card {
+      background: linear-gradient(135deg, rgba(99,102,241,0.1), rgba(79,209,197,0.06));
+      border: 1px solid rgba(99,102,241,0.15);
+      border-radius: 24px;
+      padding: 50px 40px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .cta-card h3 { font-size: 28px; font-weight: 800; color: white; margin-bottom: 12px; }
+    .cta-card p { font-size: 16px; color: rgba(255,255,255,0.5); margin-bottom: 28px; }
+    .cta-card .cta-btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      color: white; border: none; padding: 14px 32px; border-radius: 14px;
+      font-size: 16px; font-weight: 700; cursor: pointer;
+      transition: all 0.4s;
+      box-shadow: 0 8px 24px rgba(99,102,241,0.3);
+    }
+    .cta-card .cta-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px rgba(99,102,241,0.5);
+    }
+
+    /* ── Footer ── */
+    .site-footer {
+      background: rgba(0,0,0,0.4);
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding: 24px 20px; text-align: center;
+      color: rgba(255,255,255,0.35); font-size: 14px;
+    }
+
+    /* ── Responsive ── */
+    @media(max-width:768px) {
+      .page-hero h1 { font-size: 32px; }
+      .pathways-section .section-heading { font-size: 28px; }
+      .detail-panel { padding: 24px; }
+      .top-nav { padding: 14px 20px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="top-nav">
+    <a href="Index.html"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+    <div id="google_translate_element"></div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="page-hero">
+    <div class="hero-content">
+      <div class="hero-icon">
+        <i class="fa-solid fa-route"></i>
+      </div>
+      <h1>What's Next <span>After 10th?</span></h1>
+      <p>You've completed your 10th board exams. Now explore the best career pathways that align with your passion, strengths, and future goals.</p>
+    </div>
+  </header>
+
+  <!-- Pathways Grid -->
+  <section class="pathways-section" id="pathwaysGrid">
+    <div class="container">
+      <p class="section-label">Choose Your Path</p>
+      <h2 class="section-heading">Career Pathways Available</h2>
+
+      <div class="row g-4">
+
+        <!-- Intermediate -->
+        <div class="col-md-6 col-lg-3">
+          <div class="pathway-card" style="--accent1:#818cf8; --accent2:#6366f1;" onclick="showDetail('intermediate')">
+            <div class="card-icon" style="background: rgba(129,140,248,0.15); color: #818cf8;">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+            <div class="card-duration"><i class="fa-regular fa-clock"></i> 2 Years</div>
+            <h4 class="card-title">Intermediate (10+2)</h4>
+            <p class="card-desc">The traditional college route providing a strong foundation for higher education like Engineering, Medicine, or Degree courses.</p>
+            <div>
+              <span class="course-tag">MPC</span>
+              <span class="course-tag">BiPC</span>
+              <span class="course-tag">CEC</span>
+              <span class="course-tag">MEC</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Polytechnic -->
+        <div class="col-md-6 col-lg-3">
+          <div class="pathway-card" style="--accent1:#4fd1c5; --accent2:#38b2ac;" onclick="showDetail('polytechnic')">
+            <div class="card-icon" style="background: rgba(79,209,197,0.15); color: #4fd1c5;">
+              <i class="fa-solid fa-gears"></i>
+            </div>
+            <div class="card-duration"><i class="fa-regular fa-clock"></i> 3 Years</div>
+            <h4 class="card-title">Polytechnic (Diploma)</h4>
+            <p class="card-desc">A practical diploma course focusing on technical skills. Fast-track to B.Tech via lateral entry (ECET) into 2nd year.</p>
+            <div>
+              <span class="course-tag">DCME</span>
+              <span class="course-tag">DCE</span>
+              <span class="course-tag">DME</span>
+              <span class="course-tag">DECE</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ITI -->
+        <div class="col-md-6 col-lg-3">
+          <div class="pathway-card" style="--accent1:#f59e0b; --accent2:#d97706;" onclick="showDetail('iti')">
+            <div class="card-icon" style="background: rgba(245,158,11,0.15); color: #f59e0b;">
+              <i class="fa-solid fa-helmet-safety"></i>
+            </div>
+            <div class="card-duration"><i class="fa-regular fa-clock"></i> 6 Months – 2 Years</div>
+            <h4 class="card-title">ITI Training</h4>
+            <p class="card-desc">Short-term industrial training programs designed to make students job-ready for technical roles immediately.</p>
+            <div>
+              <span class="course-tag">Electrician</span>
+              <span class="course-tag">Fitter</span>
+              <span class="course-tag">COPA</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vocational -->
+        <div class="col-md-6 col-lg-3">
+          <div class="pathway-card" style="--accent1:#f472b6; --accent2:#ec4899;" onclick="showDetail('vocational')">
+            <div class="card-icon" style="background: rgba(244,114,182,0.15); color: #f472b6;">
+              <i class="fa-solid fa-hand-holding-medical"></i>
+            </div>
+            <div class="card-duration"><i class="fa-regular fa-clock"></i> 1 – 3 Years</div>
+            <h4 class="card-title">Paramedical & Vocational</h4>
+            <p class="card-desc">Specialized courses in healthcare, agriculture, fashion, and trade skills with strong employment prospects.</p>
+            <div>
+              <span class="course-tag">DMLT</span>
+              <span class="course-tag">Agriculture</span>
+              <span class="course-tag">Fashion</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Pathway Detail Views -->
+  <section class="pathways-section" style="padding-top: 0;">
+    <div class="container">
+
+      <!-- Intermediate Detail -->
+      <div class="pathway-detail" id="detail-intermediate">
+        <button class="back-btn" onclick="hideDetail()"><i class="fa-solid fa-arrow-left"></i> Back to All Pathways</button>
+        <div class="detail-panel">
+          <h3>🎓 Intermediate (10+2)</h3>
+          <p class="detail-subtitle">The traditional 2-year college route. It provides a strong foundation for higher education like degree courses or professional degrees (Engineering, Medicine).</p>
+
+          <h5 style="color: #818cf8; font-weight: 700; margin-bottom: 20px; font-size: 16px; text-transform: uppercase; letter-spacing: 1px;">Science Streams</h5>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-atom" style="color:#818cf8; margin-right:8px;"></i> MPC (Maths, Physics, Chemistry)</h5>
+            <p>Best for students aiming for Engineering (B.Tech) through EAMCET or JEE. Opens doors to all engineering branches — CSE, ECE, EEE, Mechanical, Civil.</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-dna" style="color:#4fd1c5; margin-right:8px;"></i> BiPC (Biology, Physics, Chemistry)</h5>
+            <p>Best for Medical aspirants (MBBS, BDS, Pharmacy, Nursing) through NEET. Also viable for agricultural sciences (B.Sc Agriculture).</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-flask-vial" style="color:#f59e0b; margin-right:8px;"></i> MBiPC (Maths + Biology + Physics + Chemistry)</h5>
+            <p>Keeps both Engineering and Medical doors open. Ideal if you're undecided between the two streams.</p>
+          </div>
+
+          <h5 style="color: #4fd1c5; font-weight: 700; margin: 32px 0 20px; font-size: 16px; text-transform: uppercase; letter-spacing: 1px;">Commerce & Arts Streams</h5>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-scale-balanced" style="color:#f472b6; margin-right:8px;"></i> CEC (Civics, Economics, Commerce)</h5>
+            <p>Ideal for Law (LLB), Civil Services (UPSC/IAS), and General Administration careers.</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-chart-line" style="color:#818cf8; margin-right:8px;"></i> MEC (Maths, Economics, Commerce)</h5>
+            <p>Perfect for CA, CMA, Banking, Finance, and Quantitative Economics careers.</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-landmark" style="color:#f59e0b; margin-right:8px;"></i> HEC (History, Economics, Civics)</h5>
+            <p>Best for Humanities, Political Science, Journalism, and UPSC Civil Services preparation.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Polytechnic Detail -->
+      <div class="pathway-detail" id="detail-polytechnic">
+        <button class="back-btn" onclick="hideDetail()"><i class="fa-solid fa-arrow-left"></i> Back to All Pathways</button>
+        <div class="detail-panel">
+          <h3>⚙️ Polytechnic (Diploma)</h3>
+          <p class="detail-subtitle">A 3-year diploma course focusing on practical and technical skills. After completing, use lateral entry exams (ECET) to directly enter the 2nd year of B.Tech.</p>
+
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-laptop-code" style="color:#818cf8; margin-right:8px;"></i> Diploma in Computer Science (DCME)</h5>
+            <p>Learn programming fundamentals, networking, and software development. Direct pathway to B.Tech CSE via ECET.</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-building" style="color:#4fd1c5; margin-right:8px;"></i> Diploma in Civil Engineering (DCE)</h5>
+            <p>Study construction, surveying, and structural design. Great for government construction departments and private builders.</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-cogs" style="color:#f59e0b; margin-right:8px;"></i> Diploma in Mechanical Engineering (DME)</h5>
+            <p>Learn manufacturing, thermodynamics, and machine design. High demand in automotive and manufacturing industries.</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-microchip" style="color:#f472b6; margin-right:8px;"></i> Diploma in Electronics (DECE)</h5>
+            <p>Focus on circuits, communication systems, and embedded technology. Opens doors to telecom and electronics manufacturing.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ITI Detail -->
+      <div class="pathway-detail" id="detail-iti">
+        <button class="back-btn" onclick="hideDetail()"><i class="fa-solid fa-arrow-left"></i> Back to All Pathways</button>
+        <div class="detail-panel">
+          <h3>🔧 ITI (Industrial Training Institute)</h3>
+          <p class="detail-subtitle">Short-term training programs (6 months to 2 years) designed to make students industry-ready for technical jobs immediately after completion.</p>
+
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-plug" style="color:#f59e0b; margin-right:8px;"></i> Electrician</h5>
+            <p>Learn electrical wiring, motor repair, transformer maintenance. High demand in construction, railways, and power companies.</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-wrench" style="color:#818cf8; margin-right:8px;"></i> Fitter</h5>
+            <p>Master fitting, assembly, and machine tool operation. Essential in manufacturing plants and heavy industries.</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-fire" style="color:#f472b6; margin-right:8px;"></i> Welder</h5>
+            <p>Specialize in gas and arc welding techniques. Opportunities in shipbuilding, construction, and oil & gas industries.</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-gear" style="color:#4fd1c5; margin-right:8px;"></i> Mechanic</h5>
+            <p>Motor vehicle servicing, engine repair, and diagnostics. Thriving in the growing automobile service industry.</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-desktop" style="color:#818cf8; margin-right:8px;"></i> Computer Operator (COPA)</h5>
+            <p>Learn data entry, MS Office, basic accounting software, and internet skills. Ideal for office-based government & private jobs.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vocational Detail -->
+      <div class="pathway-detail" id="detail-vocational">
+        <button class="back-btn" onclick="hideDetail()"><i class="fa-solid fa-arrow-left"></i> Back to All Pathways</button>
+        <div class="detail-panel">
+          <h3>🏥 Paramedical & Vocational Courses</h3>
+          <p class="detail-subtitle">Specialized courses focused on healthcare, agriculture, and specific trades with excellent placement opportunities.</p>
+
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-vials" style="color:#f472b6; margin-right:8px;"></i> DMLT (Diploma in Medical Lab Technology)</h5>
+            <p>Learn blood testing, pathology, microbiology lab work. High demand in hospitals, diagnostic centres, and research labs.</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-seedling" style="color:#4fd1c5; margin-right:8px;"></i> Diploma in Agriculture</h5>
+            <p>Study modern farming techniques, crop management, and soil science. Excellent for rural self-employment and agri-businesses.</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-shirt" style="color:#818cf8; margin-right:8px;"></i> Fashion Designing</h5>
+            <p>Learn textile design, pattern making, and fashion illustration. Career paths in retail, fashion houses, and freelance design.</p>
+          </div>
+          <div class="detail-item">
+            <h5><i class="fa-solid fa-plane-departure" style="color:#f59e0b; margin-right:8px;"></i> Tourism & Travel Management</h5>
+            <p>Study travel operations, hospitality, and tourism marketing. Growing industry with global career opportunities.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-card">
+      <h3>Still Confused?</h3>
+      <p>Ask our AI Chatbot any specific question about courses, colleges, fees, or career options in English or Telugu!</p>
+      <button class="cta-btn" onclick="document.getElementById('cgChatToggle')?.click()">
+        <i class="fa-solid fa-robot"></i> Ask AI Chatbot
+      </button>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2026 AI Career Guidance Website | Developed for Rural Students</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    function showDetail(id) {
+      // Hide the grid
+      document.getElementById('pathwaysGrid').style.display = 'none';
+      // Hide all detail panels
+      document.querySelectorAll('.pathway-detail').forEach(el => el.classList.remove('active'));
+      // Show selected detail
+      const detail = document.getElementById('detail-' + id);
+      if (detail) {
+        detail.classList.add('active');
+        detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+    function hideDetail() {
+      document.querySelectorAll('.pathway-detail').forEach(el => el.classList.remove('active'));
+      document.getElementById('pathwaysGrid').style.display = 'block';
+      document.getElementById('pathwaysGrid').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  </script>
+
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,te',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <script src="chatbot-widget.js"></script>
+
+</body>
+</html>
