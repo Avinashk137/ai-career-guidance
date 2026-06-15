@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Intermediate (10+2) Preparation — CareerGuide AI</title>
+  <meta name="description" content="AP/TS Intermediate State Board preparation — MPC, BiPC, CEC, MEC. 1st Year & 2nd Year Chapter-wise syllabus, weightage, and important questions.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}body{background:#0f0f13;color:#e0e0e0;overflow-x:hidden}
+    .top-nav{background:rgba(15,15,19,0.85);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,0.06);padding:16px 40px;position:sticky;top:0;z-index:1000;display:flex;align-items:center;justify-content:space-between}.top-nav a{color:#a0a0b0;text-decoration:none;font-weight:600;font-size:15px;transition:color .3s}.top-nav a:hover{color:#a855f7}
+    .page-hero{position:relative;padding:80px 20px 60px;text-align:center;background:linear-gradient(160deg,#2e1065 0%,#4c1d95 40%,#5b21b6 100%);overflow:hidden}
+    .page-hero::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(ellipse at 30% 50%,rgba(168,85,247,0.12) 0%,transparent 60%),radial-gradient(ellipse at 70% 50%,rgba(192,132,252,0.08) 0%,transparent 60%);animation:heroGlow 8s ease-in-out infinite alternate}
+    @keyframes heroGlow{0%{transform:translate(0,0) scale(1)}100%{transform:translate(-2%,2%) scale(1.05)}}
+    .page-hero .hero-content{position:relative;z-index:1}
+    .page-hero .hero-icon{width:80px;height:80px;background:linear-gradient(135deg,#a855f7,#7e22ce);border-radius:20px;display:inline-flex;align-items:center;justify-content:center;margin-bottom:24px;box-shadow:0 16px 40px rgba(168,85,247,0.3)}
+    .page-hero .hero-icon i{font-size:36px;color:white}.page-hero h1{font-size:48px;font-weight:900;color:white;margin-bottom:16px}
+    .page-hero h1 span{background:linear-gradient(90deg,#d8b4fe,#e9d5ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .page-hero p{font-size:18px;color:rgba(255,255,255,0.65);max-width:650px;margin:0 auto;line-height:1.7}
+    .content-section{padding:80px 20px}.section-label{text-transform:uppercase;font-size:13px;font-weight:700;letter-spacing:2px;color:#a855f7;margin-bottom:12px}
+    .section-heading{font-size:36px;font-weight:800;color:white;margin-bottom:30px}
+    
+    .stream-selector{display:flex;gap:12px;margin-bottom:40px;flex-wrap:wrap}
+    .stream-btn{padding:14px 28px;border-radius:14px;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.04);color:rgba(255,255,255,0.6);font-size:16px;font-weight:700;cursor:pointer;transition:all .3s}
+    .stream-btn:hover{background:rgba(255,255,255,0.08);color:white}
+    .stream-btn.active{background:rgba(168,85,247,0.15);border-color:rgba(168,85,247,0.3);color:#d8b4fe;box-shadow:0 8px 20px rgba(168,85,247,0.1)}
+    
+    .stream-content{display:none;animation:fadeIn .5s ease forwards}.stream-content.active{display:block}
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+    
+    .subject-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:32px 26px;height:100%;transition:all .4s cubic-bezier(.25,.46,.45,.94);cursor:pointer;position:relative;overflow:hidden}
+    .subject-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--c1),var(--c2));opacity:0;transition:opacity .4s}
+    .subject-card:hover{background:rgba(255,255,255,0.07);border-color:rgba(255,255,255,0.14);transform:translateY(-8px);box-shadow:0 24px 48px rgba(0,0,0,0.3)}
+    .subject-card:hover::before{opacity:1}
+    .subject-card .card-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;font-size:22px}
+    .subject-card .card-title{font-size:20px;font-weight:800;color:white;margin-bottom:8px}
+    .subject-card .card-desc{font-size:13px;color:rgba(255,255,255,0.5);line-height:1.6}
+    
+    .detail-view{display:none;animation:fadeSlideUp .5s ease forwards}.detail-view.active{display:block}
+    @keyframes fadeSlideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    .back-btn{display:inline-flex;align-items:center;gap:8px;background:rgba(168,85,247,0.1);border:1px solid rgba(168,85,247,0.2);color:#a855f7;border-radius:10px;padding:10px 20px;font-size:14px;font-weight:600;cursor:pointer;transition:all .3s;margin-bottom:30px}.back-btn:hover{background:rgba(168,85,247,0.2)}
+    
+    .detail-panel{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:40px}
+    .detail-panel h3{font-size:28px;font-weight:800;color:white;margin-bottom:12px}
+    .detail-panel .detail-subtitle{font-size:15px;color:rgba(255,255,255,0.5);margin-bottom:32px;line-height:1.7}
+    
+    .tab-nav{display:flex;gap:8px;margin-bottom:32px;flex-wrap:wrap}
+    .tab-btn{padding:10px 22px;border-radius:10px;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.04);color:rgba(255,255,255,0.6);font-size:14px;font-weight:600;cursor:pointer;transition:all .3s}
+    .tab-btn:hover{background:rgba(255,255,255,0.08);color:white}
+    .tab-btn.active{background:rgba(168,85,247,0.15);border-color:rgba(168,85,247,0.3);color:#d8b4fe}
+    .tab-content{display:none}.tab-content.active{display:block}
+    
+    .year-heading{color:#d8b4fe;font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:1px;margin:32px 0 16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.1)}
+    
+    /* Weightage Item */
+    .weightage-item{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);border-radius:12px;padding:16px 20px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;transition:all .3s}
+    .weightage-item:hover{background:rgba(255,255,255,0.06);border-color:rgba(168,85,247,0.3)}
+    .weightage-item .ch-name{font-size:15px;font-weight:600;color:white;margin-bottom:4px}
+    .weightage-item .ch-desc{font-size:13px;color:rgba(255,255,255,0.5)}
+    .weightage-item .ch-marks{display:flex;gap:6px;}
+    .mark-badge{padding:4px 10px;border-radius:6px;font-size:11px;font-weight:700;color:white;}
+    .mark-badge.laq{background:rgba(239,68,68,0.2);color:#ef4444;border:1px solid rgba(239,68,68,0.3)}
+    .mark-badge.saq{background:rgba(245,158,11,0.2);color:#f59e0b;border:1px solid rgba(245,158,11,0.3)}
+    .mark-badge.vsaq{background:rgba(16,185,129,0.2);color:#10b981;border:1px solid rgba(16,185,129,0.3)}
+    
+    /* Accordions */
+    .acc-item{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;margin-bottom:10px;overflow:hidden;}
+    .acc-header{padding:16px 20px;background:rgba(255,255,255,0.02);cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:700;color:white;transition:background .3s;}
+    .acc-header:hover{background:rgba(255,255,255,0.05);}
+    .acc-content{padding:0 20px;max-height:0;overflow:hidden;transition:max-height .3s ease-out;}
+    .acc-content.open{padding:20px;max-height:1000px;border-top:1px solid rgba(255,255,255,0.05);}
+    
+    .question-item{background:rgba(255,255,255,0.03);border-left:3px solid #a855f7;padding:16px 20px;margin-bottom:10px;border-radius:0 12px 12px 0}
+    .question-item .q-type{font-size:11px;font-weight:700;text-transform:uppercase;color:#d8b4fe;margin-bottom:6px;display:inline-block}
+    .question-item p{font-size:14px;color:rgba(255,255,255,0.8);margin:0;line-height:1.6}
+    
+    .paper-item{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:20px 24px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;transition:all .3s}.paper-item:hover{background:rgba(255,255,255,0.06)}
+    .paper-item .paper-info h5{font-size:15px;font-weight:700;color:white;margin-bottom:4px}.paper-item .paper-info p{font-size:13px;color:rgba(255,255,255,0.4);margin:0}
+    .paper-download{padding:8px 18px;border-radius:10px;border:1px solid rgba(168,85,247,0.3);background:rgba(168,85,247,0.1);color:#d8b4fe;font-size:13px;font-weight:600;text-decoration:none;transition:all .3s}.paper-download:hover{background:rgba(168,85,247,0.2);color:white}
+    
+    .mock-test-launcher{background:linear-gradient(135deg,rgba(168,85,247,0.1),rgba(126,34,206,0.06));border:1px solid rgba(168,85,247,0.15);border-radius:20px;padding:40px;text-align:center}
+    .mock-test-launcher h4{font-size:22px;font-weight:800;color:white;margin-bottom:10px}.mock-test-launcher p{font-size:14px;color:rgba(255,255,255,0.5);margin-bottom:24px}
+    .start-test-btn{padding:14px 36px;border:none;border-radius:14px;background:linear-gradient(135deg,#a855f7,#7e22ce);color:white;font-size:16px;font-weight:700;cursor:pointer;transition:all .4s;box-shadow:0 8px 24px rgba(168,85,247,0.3)}
+    .start-test-btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(168,85,247,0.5)}.start-test-btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+    
+    .quiz-container{display:none}.quiz-container.active{display:block}
+    .quiz-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;flex-wrap:wrap;gap:12px}
+    .quiz-timer{display:flex;align-items:center;gap:8px;background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);padding:8px 16px;border-radius:10px;color:#ef4444;font-weight:700;font-size:15px}
+    .quiz-progress{font-size:14px;color:rgba(255,255,255,0.6);font-weight:600}
+    .quiz-question{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:28px;margin-bottom:20px}
+    .quiz-question h5{font-size:17px;font-weight:700;color:white;margin-bottom:20px;line-height:1.6}
+    .quiz-option{display:block;width:100%;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:14px 20px;margin-bottom:10px;color:rgba(255,255,255,0.8);font-size:15px;font-weight:500;cursor:pointer;transition:all .3s;text-align:left}
+    .quiz-option:hover{background:rgba(168,85,247,0.1);border-color:rgba(168,85,247,0.3)}
+    .quiz-option.selected{background:rgba(168,85,247,0.15);border-color:#a855f7;color:white}
+    .quiz-option.correct{background:rgba(16,185,129,0.2);border-color:#10b981;color:#10b981}
+    .quiz-option.wrong{background:rgba(239,68,68,0.15);border-color:#ef4444;color:#ef4444}
+    .quiz-nav{display:flex;justify-content:space-between;gap:12px;margin-top:20px}
+    .quiz-nav-btn{padding:12px 28px;border-radius:12px;border:none;font-size:15px;font-weight:700;cursor:pointer;transition:all .3s}
+    .quiz-nav-btn.prev{background:rgba(255,255,255,0.08);color:white}.quiz-nav-btn.next{background:linear-gradient(135deg,#a855f7,#7e22ce);color:white}
+    .score-card{text-align:center;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:50px 30px}
+    .score-card .score-circle{width:140px;height:140px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:42px;font-weight:900;color:white;margin-bottom:24px}
+    .score-card h3{font-size:28px;font-weight:800;color:white;margin-bottom:8px}.score-card p{font-size:16px;color:rgba(255,255,255,0.5)}
+    .retry-btn{margin-top:24px;padding:14px 36px;border:none;border-radius:14px;background:linear-gradient(135deg,#a855f7,#7e22ce);color:white;font-size:16px;font-weight:700;cursor:pointer}
+    .site-footer{background:rgba(0,0,0,0.4);border-top:1px solid rgba(255,255,255,0.06);padding:24px 20px;text-align:center;color:rgba(255,255,255,0.35);font-size:14px}
+  </style>
+</head>
+<body>
+  <nav class="top-nav"><a href="Index.html"><i class="fa-solid fa-arrow-left"></i> Back to Home</a><div id="google_translate_element"></div></nav>
+
+  <header class="page-hero">
+    <div class="hero-content">
+      <div class="hero-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+      <h1><span>Intermediate</span> Preparation</h1>
+      <p>AP/TS State Board (10+2) — 1st Year & 2nd Year Chapter-wise weightage, 2 Marks / 4 Marks / 7 Marks Important Questions, and Mock Tests.</p>
+    </div>
+  </header>
+
+  <section class="content-section" style="padding-bottom:0;" id="streamsContainer">
+    <div class="container">
+      <div class="stream-selector">
+        <button class="stream-btn active" onclick="switchStream(this,'mpc')">MPC (Maths, Physics, Chem)</button>
+        <button class="stream-btn" onclick="switchStream(this,'bipc')">BiPC (Bio, Physics, Chem)</button>
+        <button class="stream-btn" onclick="switchStream(this,'cec')">CEC (Civics, Eco, Comm)</button>
+        <button class="stream-btn" onclick="switchStream(this,'mec')">MEC (Maths, Eco, Comm)</button>
+      </div>
+
+      <!-- MPC STREAM -->
+      <div class="stream-content active" id="mpc">
+        <h2 class="section-heading">MPC Subjects</h2>
+        <div class="row g-4">
+          <div class="col-md-4"><div class="subject-card" style="--c1:#8b5cf6;--c2:#7c3aed;" onclick="showSubject('maths')"><div class="card-icon" style="background:rgba(139,92,246,0.15);color:#8b5cf6;"><i class="fa-solid fa-square-root-variable"></i></div><h4 class="card-title">Mathematics</h4><p class="card-desc">Maths IA & IB (1st Year) | Maths IIA & IIB (2nd Year)</p></div></div>
+          <div class="col-md-4"><div class="subject-card" style="--c1:#ef4444;--c2:#dc2626;" onclick="showSubject('physics')"><div class="card-icon" style="background:rgba(239,68,68,0.15);color:#ef4444;"><i class="fa-solid fa-atom"></i></div><h4 class="card-title">Physics</h4><p class="card-desc">1st Year & 2nd Year Physics</p></div></div>
+          <div class="col-md-4"><div class="subject-card" style="--c1:#06b6d4;--c2:#0891b2;" onclick="showSubject('chemistry')"><div class="card-icon" style="background:rgba(6,182,212,0.15);color:#06b6d4;"><i class="fa-solid fa-flask-vial"></i></div><h4 class="card-title">Chemistry</h4><p class="card-desc">1st Year & 2nd Year Chemistry</p></div></div>
+        </div>
+      </div>
+
+      <!-- BiPC STREAM -->
+      <div class="stream-content" id="bipc">
+        <h2 class="section-heading">BiPC Subjects</h2>
+        <div class="row g-4">
+          <div class="col-md-3"><div class="subject-card" style="--c1:#10b981;--c2:#059669;" onclick="showSubject('botany')"><div class="card-icon" style="background:rgba(16,185,129,0.15);color:#10b981;"><i class="fa-solid fa-leaf"></i></div><h4 class="card-title">Botany</h4><p class="card-desc">1st Year & 2nd Year Botany</p></div></div>
+          <div class="col-md-3"><div class="subject-card" style="--c1:#f43f5e;--c2:#e11d48;" onclick="showSubject('zoology')"><div class="card-icon" style="background:rgba(244,63,94,0.15);color:#f43f5e;"><i class="fa-solid fa-bug"></i></div><h4 class="card-title">Zoology</h4><p class="card-desc">1st Year & 2nd Year Zoology</p></div></div>
+          <div class="col-md-3"><div class="subject-card" style="--c1:#ef4444;--c2:#dc2626;" onclick="showSubject('physics')"><div class="card-icon" style="background:rgba(239,68,68,0.15);color:#ef4444;"><i class="fa-solid fa-atom"></i></div><h4 class="card-title">Physics</h4><p class="card-desc">1st Year & 2nd Year Physics</p></div></div>
+          <div class="col-md-3"><div class="subject-card" style="--c1:#06b6d4;--c2:#0891b2;" onclick="showSubject('chemistry')"><div class="card-icon" style="background:rgba(6,182,212,0.15);color:#06b6d4;"><i class="fa-solid fa-flask-vial"></i></div><h4 class="card-title">Chemistry</h4><p class="card-desc">1st Year & 2nd Year Chemistry</p></div></div>
+        </div>
+      </div>
+
+      <!-- CEC STREAM -->
+      <div class="stream-content" id="cec">
+        <h2 class="section-heading">CEC Subjects</h2>
+        <div class="row g-4">
+          <div class="col-md-4"><div class="subject-card" style="--c1:#f59e0b;--c2:#d97706;" onclick="showSubject('civics')"><div class="card-icon" style="background:rgba(245,158,11,0.15);color:#f59e0b;"><i class="fa-solid fa-landmark"></i></div><h4 class="card-title">Civics</h4><p class="card-desc">1st Year & 2nd Year Civics</p></div></div>
+          <div class="col-md-4"><div class="subject-card" style="--c1:#3b82f6;--c2:#2563eb;" onclick="showSubject('economics')"><div class="card-icon" style="background:rgba(59,130,246,0.15);color:#3b82f6;"><i class="fa-solid fa-chart-line"></i></div><h4 class="card-title">Economics</h4><p class="card-desc">1st Year & 2nd Year Economics</p></div></div>
+          <div class="col-md-4"><div class="subject-card" style="--c1:#14b8a6;--c2:#0d9488;" onclick="showSubject('commerce')"><div class="card-icon" style="background:rgba(20,184,166,0.15);color:#14b8a6;"><i class="fa-solid fa-calculator"></i></div><h4 class="card-title">Commerce</h4><p class="card-desc">1st Year & 2nd Year Commerce</p></div></div>
+        </div>
+      </div>
+
+      <!-- MEC STREAM -->
+      <div class="stream-content" id="mec">
+        <h2 class="section-heading">MEC Subjects</h2>
+        <div class="row g-4">
+          <div class="col-md-4"><div class="subject-card" style="--c1:#8b5cf6;--c2:#7c3aed;" onclick="showSubject('maths')"><div class="card-icon" style="background:rgba(139,92,246,0.15);color:#8b5cf6;"><i class="fa-solid fa-square-root-variable"></i></div><h4 class="card-title">Mathematics</h4><p class="card-desc">Maths IA & IB (1st Year) | Maths IIA & IIB (2nd Year)</p></div></div>
+          <div class="col-md-4"><div class="subject-card" style="--c1:#3b82f6;--c2:#2563eb;" onclick="showSubject('economics')"><div class="card-icon" style="background:rgba(59,130,246,0.15);color:#3b82f6;"><i class="fa-solid fa-chart-line"></i></div><h4 class="card-title">Economics</h4><p class="card-desc">1st Year & 2nd Year Economics</p></div></div>
+          <div class="col-md-4"><div class="subject-card" style="--c1:#14b8a6;--c2:#0d9488;" onclick="showSubject('commerce')"><div class="card-icon" style="background:rgba(20,184,166,0.15);color:#14b8a6;"><i class="fa-solid fa-calculator"></i></div><h4 class="card-title">Commerce</h4><p class="card-desc">1st Year & 2nd Year Commerce</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section" style="padding-top:0;">
+    <div class="container" id="detailContainer">
+
+      <!-- ================= MATHEMATICS ================= -->
+      <div class="detail-view" id="detail-maths">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel">
+          <h3>📐 Mathematics (IA, IB, IIA, IIB)</h3>
+          <p class="detail-subtitle">State Board syllabus. Question Paper: 75 Marks (VSAQ: 10×2=20, SAQ: 5×4=20, LAQ: 5×7=35)</p>
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'im-syl')">Chapter Weightage</button>
+            <button class="tab-btn" onclick="switchTab(this,'im-ques')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'im-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'im-mock')">🧠 AI Mock Test</button>
+          </div>
+          
+          <div class="tab-content active" id="im-syl">
+            <h5 class="year-heading">1st Year (Maths IA & IB) Weightage</h5>
+            <div class="weightage-item"><div><div class="ch-name">Functions (IA)</div><div class="ch-desc">Types of functions, inverse, theorems</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 1</span><span class="mark-badge vsaq">2M: 2</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Matrices (IA)</div><div class="ch-desc">Cramer's, Matrix Inversion, Gauss-Jordan</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 2</span><span class="mark-badge saq">4M: 1</span><span class="mark-badge vsaq">2M: 2</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Addition & Product of Vectors (IA)</div><div class="ch-desc">Dot and Cross products</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 1</span><span class="mark-badge saq">4M: 2</span><span class="mark-badge vsaq">2M: 3</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Properties of Triangles (IA)</div><div class="ch-desc">Sine rule, Cosine rule, Incircle, Excircle</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 1</span><span class="mark-badge saq">4M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Straight Lines (IB)</div><div class="ch-desc">Equations, distance, foot of perpendicular</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 1</span><span class="mark-badge saq">4M: 1</span><span class="mark-badge vsaq">2M: 2</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Pair of Straight Lines (IB)</div><div class="ch-desc">Homogenization, angle between lines</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 2</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Differentiation & Applications (IB)</div><div class="ch-desc">First principle, Tangents, Maxima & Minima</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 2</span><span class="mark-badge saq">4M: 2</span><span class="mark-badge vsaq">2M: 2</span></div></div>
+
+            <h5 class="year-heading">2nd Year (Maths IIA & IIB) Weightage</h5>
+            <div class="weightage-item"><div><div class="ch-name">De Moivre's Theorem (IIA)</div><div class="ch-desc">nth roots of unity</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 1</span><span class="mark-badge vsaq">2M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Theory of Equations (IIA)</div><div class="ch-desc">Solving cubics, reciprocal equations</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 1</span><span class="mark-badge vsaq">2M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Probability (IIA)</div><div class="ch-desc">Addition theorem, Bayes theorem</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 1</span><span class="mark-badge saq">4M: 2</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Random Variables & Dist. (IIA)</div><div class="ch-desc">Binomial & Poisson distributions</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 1</span><span class="mark-badge vsaq">2M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Circles (IIB)</div><div class="ch-desc">Concyclic points, Transverse common tangents</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 2</span><span class="mark-badge saq">4M: 1</span><span class="mark-badge vsaq">2M: 2</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Integration (IIB)</div><div class="ch-desc">Indefinite & Definite integrals, Reduction formulae</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 2</span><span class="mark-badge saq">4M: 2</span><span class="mark-badge vsaq">2M: 4</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Differential Equations (IIB)</div><div class="ch-desc">Linear DE, Exact DE, Homogeneous</div></div><div class="ch-marks"><span class="mark-badge laq">7M: 1</span><span class="mark-badge saq">4M: 1</span><span class="mark-badge vsaq">2M: 1</span></div></div>
+          </div>
+          
+          <div class="tab-content" id="im-ques">
+            <h5 class="year-heading" style="margin-top:0;">1st Year (IA & IB) Questions</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Matrices (7 Marks LAQs) <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><span class="q-type">7 Marks</span><p>Solve the following system of equations by using Cramer’s rule: x+y+z=1, 2x+2y+3z=6, x+4y+9z=3.</p></div>
+                <div class="question-item"><span class="q-type">7 Marks</span><p>Solve the following system of equations using Matrix Inversion method: 3x+4y+5z=18, 2x-y+8z=13, 5x-2y+7z=20.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Pair of Straight Lines (7 Marks LAQs) <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><span class="q-type">7 Marks</span><p>Find the condition for the chord lx + my = 1 of the circle x² + y² = a² to subtend a right angle at the origin.</p></div>
+                <div class="question-item"><span class="q-type">7 Marks</span><p>Show that the lines joining the origin to the points of intersection of the curve x²-xy+y²+3x+3y-2=0 and the straight line x-y-√2=0 are mutually perpendicular.</p></div>
+              </div>
+            </div>
+            
+            <h5 class="year-heading">2nd Year (IIA & IIB) Questions</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">De Moivre's Theorem (7 Marks LAQs) <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><span class="q-type">7 Marks</span><p>If n is an integer, show that (1+i)ⁿ + (1-i)ⁿ = 2^((n+2)/2) cos(nπ/4).</p></div>
+                <div class="question-item"><span class="q-type">7 Marks</span><p>Find all the values of (√3 + i)^(1/4).</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Integration (7 Marks LAQs) <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><span class="q-type">7 Marks</span><p>Obtain the reduction formula for Iₙ = ∫ sinⁿx dx and evaluate ∫ sin⁴x dx.</p></div>
+                <div class="question-item"><span class="q-type">7 Marks</span><p>Evaluate ∫ (2x+5)/√(x²-2x+10) dx.</p></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tab-content" id="im-papers">
+            <div class="paper-item"><div class="paper-info"><h5>AP Inter Maths IA & IB 2024</h5><p>Board of Intermediate Education AP</p></div><a href="https://bieap.apcfss.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+            <div class="paper-item"><div class="paper-info"><h5>TS Inter Maths IIA & IIB 2024</h5><p>TSBIE</p></div><a href="https://tsbie.cgg.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+          </div>
+          
+          <div class="tab-content" id="im-mock">
+            <div class="mock-test-launcher" id="mock-launcher-maths">
+              <h4>🧠 AI Mock Test — Inter Mathematics</h4>
+              <p>Generate 1M/2M type objective questions from the Inter State Board syllabus.</p>
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option><option value="10" selected>10 Questions</option><option value="15">15 Questions</option><option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('Intermediate','Mathematics','maths')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div>
+            <div class="quiz-container" id="quiz-maths"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= PHYSICS ================= -->
+      <div class="detail-view" id="detail-physics">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel">
+          <h3>⚡ Physics (1st & 2nd Year)</h3>
+          <p class="detail-subtitle">State Board syllabus. Question Paper: 60 Marks (VSAQ: 10×2=20, SAQ: 6×4=24, LAQ: 2×8=16)</p>
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'ip-syl')">Chapter Weightage</button>
+            <button class="tab-btn" onclick="switchTab(this,'ip-ques')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'ip-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'ip-mock')">🧠 AI Mock Test</button>
+          </div>
+          
+          <div class="tab-content active" id="ip-syl">
+            <h5 class="year-heading">1st Year Physics Weightage</h5>
+            <div class="weightage-item"><div><div class="ch-name">Work, Energy and Power</div><div class="ch-desc">Work-Energy theorem, Collisions</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span><span class="mark-badge vsaq">2M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Oscillations</div><div class="ch-desc">Simple Harmonic Motion, Pendulum</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Thermodynamics</div><div class="ch-desc">Carnot engine, Laws of thermodynamics</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span><span class="mark-badge vsaq">2M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Systems of Particles</div><div class="ch-desc">Centre of mass, Vector product</div></div><div class="ch-marks"><span class="mark-badge saq">4M: 1</span><span class="mark-badge vsaq">2M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Gravitation</div><div class="ch-desc">Escape velocity, Orbital velocity</div></div><div class="ch-marks"><span class="mark-badge saq">4M: 1</span></div></div>
+
+            <h5 class="year-heading">2nd Year Physics Weightage</h5>
+            <div class="weightage-item"><div><div class="ch-name">Waves</div><div class="ch-desc">Doppler effect, Stationary waves in strings/pipes</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Current Electricity</div><div class="ch-desc">Kirchhoff's laws, Potentiometer, Wheatstone bridge</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span><span class="mark-badge vsaq">2M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Nuclei</div><div class="ch-desc">Radioactivity, Nuclear reactor</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Ray Optics</div><div class="ch-desc">Prism, Microscope, Telescope</div></div><div class="ch-marks"><span class="mark-badge saq">4M: 1</span><span class="mark-badge vsaq">2M: 2</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Electric Charges & Fields</div><div class="ch-desc">Coulomb's Law, Gauss Law applications</div></div><div class="ch-marks"><span class="mark-badge saq">4M: 1</span></div></div>
+          </div>
+          
+          <div class="tab-content" id="ip-ques">
+            <h5 class="year-heading" style="margin-top:0;">1st Year Physics Questions</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Work, Energy & Power (8 Marks LAQs) <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><span class="q-type">8 Marks</span><p>State and prove the Law of Conservation of Energy in the case of a freely falling body. A machine gun fires 360 bullets per minute, each bullet of mass 50g with a velocity of 600m/s. Find the power of the gun.</p></div>
+                <div class="question-item"><span class="q-type">8 Marks</span><p>What are collisions? Explain elastic collision in one dimension. Show that in 1D elastic collision, relative velocity of approach is equal to relative velocity of separation.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Thermodynamics (8 Marks LAQs) <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><span class="q-type">8 Marks</span><p>Explain reversible and irreversible processes. Describe the working of a Carnot engine. Obtain an expression for its efficiency.</p></div>
+              </div>
+            </div>
+            
+            <h5 class="year-heading">2nd Year Physics Questions</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Current Electricity (8 Marks LAQs) <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><span class="q-type">8 Marks</span><p>State Kirchhoff's laws for an electrical network. Using these laws deduce the condition for balance in a Wheatstone bridge.</p></div>
+                <div class="question-item"><span class="q-type">8 Marks</span><p>Explain the principle of a potentiometer. How can it be used to compare the EMFs of two primary cells?</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Waves (8 Marks LAQs) <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><span class="q-type">8 Marks</span><p>Explain the formation of stationary waves in an open pipe and closed pipe. Deduce the ratio of frequencies of harmonics produced.</p></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tab-content" id="ip-papers">
+            <div class="paper-item"><div class="paper-info"><h5>AP Inter Physics 1st & 2nd Yr 2024</h5><p>Board of Intermediate Education AP</p></div><a href="#" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+          </div>
+          
+          <div class="tab-content" id="ip-mock">
+            <div class="mock-test-launcher" id="mock-launcher-physics">
+              <h4>🧠 AI Mock Test — Inter Physics</h4>
+              <p>Generate 1M/2M type objective questions from the Inter State Board syllabus.</p>
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option><option value="10" selected>10 Questions</option><option value="15">15 Questions</option><option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('Intermediate','Physics','physics')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div>
+            <div class="quiz-container" id="quiz-physics"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= CHEMISTRY ================= -->
+      <div class="detail-view" id="detail-chemistry">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel">
+          <h3>🧪 Chemistry (1st & 2nd Year)</h3>
+          <p class="detail-subtitle">State Board syllabus. Question Paper: 60 Marks (VSAQ: 10×2=20, SAQ: 6×4=24, LAQ: 2×8=16)</p>
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'ic-syl')">Chapter Weightage</button>
+            <button class="tab-btn" onclick="switchTab(this,'ic-ques')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'ic-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'ic-mock')">🧠 AI Mock Test</button>
+          </div>
+          
+          <div class="tab-content active" id="ic-syl">
+            <h5 class="year-heading">1st Year Chemistry Weightage</h5>
+            <div class="weightage-item"><div><div class="ch-name">Atomic Structure</div><div class="ch-desc">Bohr's model, Quantum numbers</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Classification of Elements</div><div class="ch-desc">Periodic properties, IP, EA, EN</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Chemical Bonding</div><div class="ch-desc">VSEPR, Hybridization, MOT</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span><span class="mark-badge saq">4M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">States of Matter</div><div class="ch-desc">Gas laws, Kinetic theory</div></div><div class="ch-marks"><span class="mark-badge saq">4M: 1</span><span class="mark-badge vsaq">2M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Stoichiometry</div><div class="ch-desc">Mole concept, Balancing redox equations</div></div><div class="ch-marks"><span class="mark-badge saq">4M: 1</span><span class="mark-badge vsaq">2M: 1</span></div></div>
+
+            <h5 class="year-heading">2nd Year Chemistry Weightage</h5>
+            <div class="weightage-item"><div><div class="ch-name">Electrochemistry & Chem Kinetics</div><div class="ch-desc">Nernst eq, Order & Molecularity, Rate constant</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span><span class="mark-badge vsaq">2M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">p-Block Elements (15, 16, 17)</div><div class="ch-desc">Ammonia, Nitric Acid, Ozone, Chlorine prep</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span><span class="mark-badge saq">4M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Organic Chemistry</div><div class="ch-desc">Name reactions, Mechanisms</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span><span class="mark-badge saq">4M: 1</span><span class="mark-badge vsaq">2M: 2</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Solutions</div><div class="ch-desc">Raoult's law, Colligative properties</div></div><div class="ch-marks"><span class="mark-badge saq">4M: 1</span><span class="mark-badge vsaq">2M: 1</span></div></div>
+          </div>
+          
+          <div class="tab-content" id="ic-ques">
+            <h5 class="year-heading" style="margin-top:0;">1st Year Chemistry Questions</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Atomic Structure (8 Marks LAQs) <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><span class="q-type">8 Marks</span><p>What are the postulates of Bohr’s model of hydrogen atom? Explain the formation of lines in the hydrogen spectrum.</p></div>
+                <div class="question-item"><span class="q-type">8 Marks</span><p>How are the quantum numbers n, l, and m arrived at? Explain the significance of these quantum numbers.</p></div>
+              </div>
+            </div>
+            
+            <h5 class="year-heading">2nd Year Chemistry Questions</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">p-Block Elements (8 Marks LAQs) <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><span class="q-type">8 Marks</span><p>How is ammonia manufactured by Haber’s process? Explain the reactions of ammonia with (a) ZnSO₄ (b) CuSO₄ (c) AgCl.</p></div>
+                <div class="question-item"><span class="q-type">8 Marks</span><p>How is chlorine manufactured by Deacon’s method? Explain its reactions with cold and hot NaOH.</p></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tab-content" id="ic-papers">
+            <div class="paper-item"><div class="paper-info"><h5>AP Inter Chemistry 1st & 2nd Yr 2024</h5><p>Board of Intermediate Education AP</p></div><a href="#" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+          </div>
+          
+          <div class="tab-content" id="ic-mock">
+            <div class="mock-test-launcher" id="mock-launcher-chemistry">
+              <h4>🧠 AI Mock Test — Inter Chemistry</h4>
+              <p>Generate 1M/2M type objective questions from the Inter State Board syllabus.</p>
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option><option value="10" selected>10 Questions</option><option value="15">15 Questions</option><option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('Intermediate','Chemistry','chemistry')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div>
+            <div class="quiz-container" id="quiz-chemistry"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Include empty placeholders for the other 5 subjects to avoid JS errors, and just populate minimal info -->
+      <div class="detail-view" id="detail-botany">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel"><h3>🌿 Botany (1st & 2nd Year)</h3><p class="detail-subtitle">60 Marks Paper (2M, 4M, 8M).</p>
+          <div class="tab-nav"><button class="tab-btn active" onclick="switchTab(this,'ibo-syl')">Weightage</button><button class="tab-btn" onclick="switchTab(this,'ibo-mock')">Mock Test</button></div>
+          <div class="tab-content active" id="ibo-syl">
+            <h5 class="year-heading">1st Year Botany</h5>
+            <div class="weightage-item"><div><div class="ch-name">Plant Ecology</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Reproduction in Angiosperms</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span></div></div>
+            <h5 class="year-heading">2nd Year Botany</h5>
+            <div class="weightage-item"><div><div class="ch-name">Plant Physiology</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Biotechnology</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span></div></div>
+          </div>
+          <div class="tab-content" id="ibo-mock">
+            <div class="mock-test-launcher" id="mock-launcher-botany">
+              <h4>🧠 AI Mock Test — Inter Botany</h4><div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;"><option value="10" selected>10 Questions</option></select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;"><option value="mixed" selected>Mixed Difficulty</option></select>
+              </div><button class="start-test-btn" onclick="startMockTest('Intermediate','Botany','botany')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div><div class="quiz-container" id="quiz-botany"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="detail-view" id="detail-zoology">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel"><h3>🐛 Zoology (1st & 2nd Year)</h3><p class="detail-subtitle">60 Marks Paper (2M, 4M, 8M).</p>
+          <div class="tab-nav"><button class="tab-btn active" onclick="switchTab(this,'izo-syl')">Weightage</button><button class="tab-btn" onclick="switchTab(this,'izo-mock')">Mock Test</button></div>
+          <div class="tab-content active" id="izo-syl">
+            <h5 class="year-heading">1st Year Zoology</h5>
+            <div class="weightage-item"><div><div class="ch-name">Ecology & Environment</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span></div></div>
+            <h5 class="year-heading">2nd Year Zoology</h5>
+            <div class="weightage-item"><div><div class="ch-name">Human Physiology</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 2</span></div></div>
+            <div class="weightage-item"><div><div class="ch-name">Genetics</div></div><div class="ch-marks"><span class="mark-badge laq">8M: 1</span></div></div>
+          </div>
+          <div class="tab-content" id="izo-mock">
+            <div class="mock-test-launcher" id="mock-launcher-zoology">
+              <h4>🧠 AI Mock Test — Inter Zoology</h4><div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;"><option value="10" selected>10 Questions</option></select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;"><option value="mixed" selected>Mixed Difficulty</option></select>
+              </div><button class="start-test-btn" onclick="startMockTest('Intermediate','Zoology','zoology')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div><div class="quiz-container" id="quiz-zoology"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-view" id="detail-civics">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel"><h3>🏛️ Civics (1st & 2nd Year)</h3><p class="detail-subtitle">100 Marks Paper (2M, 5M, 10M).</p>
+          <div class="tab-nav"><button class="tab-btn active" onclick="switchTab(this,'ici-syl')">Weightage</button><button class="tab-btn" onclick="switchTab(this,'ici-mock')">Mock Test</button></div>
+          <div class="tab-content active" id="ici-syl">
+            <h5 class="year-heading">1st Year Civics</h5>
+            <div class="weightage-item"><div><div class="ch-name">State & Nation</div></div><div class="ch-marks"><span class="mark-badge laq">10M: 1</span></div></div>
+            <h5 class="year-heading">2nd Year Civics</h5>
+            <div class="weightage-item"><div><div class="ch-name">Indian Constitution</div></div><div class="ch-marks"><span class="mark-badge laq">10M: 2</span></div></div>
+          </div>
+          <div class="tab-content" id="ici-mock">
+            <div class="mock-test-launcher" id="mock-launcher-civics">
+              <h4>🧠 AI Mock Test — Inter Civics</h4><div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;"><option value="10" selected>10 Questions</option></select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;"><option value="mixed" selected>Mixed Difficulty</option></select>
+              </div><button class="start-test-btn" onclick="startMockTest('Intermediate','Civics','civics')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div><div class="quiz-container" id="quiz-civics"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="detail-view" id="detail-economics">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel"><h3>📈 Economics (1st & 2nd Year)</h3><p class="detail-subtitle">100 Marks Paper (2M, 5M, 10M).</p>
+          <div class="tab-nav"><button class="tab-btn active" onclick="switchTab(this,'iec-syl')">Weightage</button><button class="tab-btn" onclick="switchTab(this,'iec-mock')">Mock Test</button></div>
+          <div class="tab-content active" id="iec-syl">
+            <h5 class="year-heading">1st Year Economics</h5>
+            <div class="weightage-item"><div><div class="ch-name">Theory of Consumer Behaviour</div></div><div class="ch-marks"><span class="mark-badge laq">10M: 1</span></div></div>
+            <h5 class="year-heading">2nd Year Economics</h5>
+            <div class="weightage-item"><div><div class="ch-name">Economic Growth & Development</div></div><div class="ch-marks"><span class="mark-badge laq">10M: 1</span></div></div>
+          </div>
+          <div class="tab-content" id="iec-mock">
+            <div class="mock-test-launcher" id="mock-launcher-economics">
+              <h4>🧠 AI Mock Test — Inter Economics</h4><div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;"><option value="10" selected>10 Questions</option></select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;"><option value="mixed" selected>Mixed Difficulty</option></select>
+              </div><button class="start-test-btn" onclick="startMockTest('Intermediate','Economics','economics')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div><div class="quiz-container" id="quiz-economics"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="detail-view" id="detail-commerce">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel"><h3>💼 Commerce & Accountancy</h3><p class="detail-subtitle">100 Marks Paper.</p>
+          <div class="tab-nav"><button class="tab-btn active" onclick="switchTab(this,'ico-syl')">Weightage</button><button class="tab-btn" onclick="switchTab(this,'ico-mock')">Mock Test</button></div>
+          <div class="tab-content active" id="ico-syl">
+            <h5 class="year-heading">1st Year Commerce</h5>
+            <div class="weightage-item"><div><div class="ch-name">Final Accounts</div></div><div class="ch-marks"><span class="mark-badge laq">20M: 1</span></div></div>
+            <h5 class="year-heading">2nd Year Commerce</h5>
+            <div class="weightage-item"><div><div class="ch-name">Partnership Accounts</div></div><div class="ch-marks"><span class="mark-badge laq">20M: 1</span></div></div>
+          </div>
+          <div class="tab-content" id="ico-mock">
+            <div class="mock-test-launcher" id="mock-launcher-commerce">
+              <h4>🧠 AI Mock Test — Inter Commerce</h4><div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;"><option value="10" selected>10 Questions</option></select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;"><option value="mixed" selected>Mixed Difficulty</option></select>
+              </div><button class="start-test-btn" onclick="startMockTest('Intermediate','Commerce','commerce')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div><div class="quiz-container" id="quiz-commerce"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function switchStream(btn,streamId){document.querySelectorAll('.stream-btn').forEach(b=>b.classList.remove('active'));document.querySelectorAll('.stream-content').forEach(c=>c.classList.remove('active'));btn.classList.add('active');document.getElementById(streamId).classList.add('active');hideSubject();}
+    function showSubject(id){document.getElementById('streamsContainer').style.display='none';document.querySelectorAll('.detail-view').forEach(el=>el.classList.remove('active'));const d=document.getElementById('detail-'+id);if(d){d.classList.add('active');d.scrollIntoView({behavior:'smooth',block:'start'});}}
+    function hideSubject(){document.querySelectorAll('.detail-view').forEach(el=>el.classList.remove('active'));document.getElementById('streamsContainer').style.display='block';document.getElementById('streamsContainer').scrollIntoView({behavior:'smooth',block:'start'});}
+    function switchTab(btn,tabId){const p=btn.closest('.detail-panel');p.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));p.querySelectorAll('.tab-content').forEach(t=>t.classList.remove('active'));btn.classList.add('active');document.getElementById(tabId).classList.add('active');}
+    function toggleAcc(header){const content=header.nextElementSibling;const icon=header.querySelector('i');if(content.classList.contains('open')){content.classList.remove('open');icon.style.transform='rotate(0deg)';}else{content.classList.add('open');icon.style.transform='rotate(180deg)';icon.style.transition='transform 0.3s';}}
+    
+    let currentQuiz={questions:[],current:0,answers:{},timer:null,timeLeft:0};
+    async function startMockTest(exam,subject,sid){const count=document.getElementById('mock-launcher-'+sid).querySelector('.mock-count-select').value;const difficulty=document.getElementById('mock-launcher-'+sid).querySelector('.mock-diff-select').value;const l=document.getElementById('mock-launcher-'+sid);const q=document.getElementById('quiz-'+sid);const b=l.querySelector('.start-test-btn');b.disabled=true;b.innerHTML='<i class="fa-solid fa-spinner fa-spin"></i> Generating...';try{const r=await fetch('/api/mock-test',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({exam,subject,count,difficulty})});const d=await r.json();if(!d.questions||d.questions.length===0)throw new Error('No questions');currentQuiz={questions:d.questions,current:0,answers:{},timer:null,timeLeft:d.questions.length*60,subjectId:sid};l.style.display='none';q.classList.add('active');renderQuestion(sid);startTimer(sid);}catch(e){alert('Failed to generate. Try again.');b.disabled=false;b.innerHTML='<i class="fa-solid fa-play"></i> Start Mock Test';}}
+    function renderQuestion(s){const q=currentQuiz.questions[currentQuiz.current];const t=currentQuiz.questions.length;const c=document.getElementById('quiz-'+s);c.innerHTML=`<div class="quiz-header"><div class="quiz-progress">Q ${currentQuiz.current+1}/${t}</div><div class="quiz-timer"><i class="fa-solid fa-clock"></i> <span id="timer-display">${formatTime(currentQuiz.timeLeft)}</span></div></div><div class="quiz-question"><h5>Q${currentQuiz.current+1}. ${q.question}</h5>${Object.entries(q.options).map(([k,v])=>`<button class="quiz-option ${currentQuiz.answers[currentQuiz.current]===k?'selected':''}" onclick="selectOption('${k}','${s}')"><strong>${k}.</strong> ${v}</button>`).join('')}</div><div class="quiz-nav"><button class="quiz-nav-btn prev" onclick="navQuestion(-1,'${s}')" ${currentQuiz.current===0?'style="visibility:hidden"':''}><i class="fa-solid fa-arrow-left"></i> Prev</button><button class="quiz-nav-btn next" onclick="${currentQuiz.current===t-1?`finishQuiz('${s}')`:`navQuestion(1,'${s}')`}">${currentQuiz.current===t-1?'Finish <i class="fa-solid fa-check"></i>':'Next <i class="fa-solid fa-arrow-right"></i>'}</button></div>`;}
+    function selectOption(k,s){currentQuiz.answers[currentQuiz.current]=k;renderQuestion(s);}
+    function navQuestion(d,s){currentQuiz.current+=d;renderQuestion(s);}
+    function startTimer(s){clearInterval(currentQuiz.timer);currentQuiz.timer=setInterval(()=>{currentQuiz.timeLeft--;const d=document.getElementById('timer-display');if(d)d.textContent=formatTime(currentQuiz.timeLeft);if(currentQuiz.timeLeft<=0){clearInterval(currentQuiz.timer);finishQuiz(s);}},1000);}
+    function formatTime(s){return`${Math.floor(s/60)}:${(s%60).toString().padStart(2,'0')}`;}
+    function finishQuiz(s){clearInterval(currentQuiz.timer);let c=0;currentQuiz.questions.forEach((q,i)=>{if(currentQuiz.answers[i]===q.correct)c++;});const t=currentQuiz.questions.length,p=Math.round((c/t)*100);const col=p>=70?'#10b981':p>=40?'#f59e0b':'#ef4444';const msg=p>=70?'Excellent! 🎉':p>=40?'Good effort! 💪':'Keep practicing! 📚';const el=document.getElementById('quiz-'+s);el.innerHTML=`<div class="score-card"><div class="score-circle" style="background:linear-gradient(135deg,${col}33,${col}11);border:3px solid ${col};">${c}/${t}</div><h3>${p}%</h3><p>${msg}</p><h4 style="font-size:18px;font-weight:700;color:white;margin-top:36px;margin-bottom:20px;text-align:left;">📋 Review</h4>${currentQuiz.questions.map((q,i)=>{const ua=currentQuiz.answers[i];const ic=ua===q.correct;return`<div style="text-align:left;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:20px;margin-bottom:12px;"><h5 style="font-size:15px;font-weight:700;color:white;margin-bottom:12px;">Q${i+1}. ${q.question}</h5>${Object.entries(q.options).map(([k,v])=>{let cls='';if(k===q.correct)cls='correct';else if(k===ua&&!ic)cls='wrong';return`<div class="quiz-option ${cls}" style="cursor:default;pointer-events:none;"><strong>${k}.</strong> ${v}</div>`;}).join('')}<div style="background:rgba(168,85,247,0.08);border:1px solid rgba(168,85,247,0.15);border-radius:12px;padding:12px 16px;margin-top:8px;font-size:13px;color:rgba(255,255,255,0.6);"><strong>Explanation:</strong> ${q.explanation}</div></div>`;}).join('')}<button class="retry-btn" onclick="retryQuiz('${s}')"><i class="fa-solid fa-rotate-right"></i> Try Again</button></div>`;}
+    function retryQuiz(s){const c=document.getElementById('quiz-'+s);c.classList.remove('active');c.innerHTML='';const l=document.getElementById('mock-launcher-'+s);l.style.display='block';const b=l.querySelector('.start-test-btn');b.disabled=false;b.innerHTML='<i class="fa-solid fa-play"></i> Start Mock Test';}
+  </script>
+  <script type="text/javascript">function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,te',layout:google.translate.TranslateElement.InlineLayout.SIMPLE},'google_translate_element');}</script>
+  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <script src="chatbot-widget.js"></script>
+</body>
+</html>

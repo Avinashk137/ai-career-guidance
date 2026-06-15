@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EAMCET Preparation — CareerGuide AI</title>
+  <meta name="description" content="AP/TS EAMCET (EAPCET) preparation — 1st & 2nd Year complete syllabus, chapter-wise weightage, most important questions, and AI Mock Tests.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}body{background:#0f0f13;color:#e0e0e0;overflow-x:hidden}
+    .top-nav{background:rgba(15,15,19,0.85);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,0.06);padding:16px 40px;position:sticky;top:0;z-index:1000;display:flex;align-items:center;justify-content:space-between}.top-nav a{color:#a0a0b0;text-decoration:none;font-weight:600;font-size:15px;transition:color .3s}.top-nav a:hover{color:#f59e0b}
+    .page-hero{position:relative;padding:80px 20px 60px;text-align:center;background:linear-gradient(160deg,#2d1b08 0%,#78350f 40%,#92400e 100%);overflow:hidden}
+    .page-hero::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(ellipse at 30% 50%,rgba(245,158,11,0.12) 0%,transparent 60%),radial-gradient(ellipse at 70% 50%,rgba(251,191,36,0.08) 0%,transparent 60%);animation:heroGlow 8s ease-in-out infinite alternate}
+    @keyframes heroGlow{0%{transform:translate(0,0) scale(1)}100%{transform:translate(-2%,2%) scale(1.05)}}
+    .page-hero .hero-content{position:relative;z-index:1}
+    .page-hero .hero-icon{width:80px;height:80px;background:linear-gradient(135deg,#f59e0b,#d97706);border-radius:20px;display:inline-flex;align-items:center;justify-content:center;margin-bottom:24px;box-shadow:0 16px 40px rgba(245,158,11,0.3)}
+    .page-hero .hero-icon i{font-size:36px;color:white}.page-hero h1{font-size:48px;font-weight:900;color:white;margin-bottom:16px}
+    .page-hero h1 span{background:linear-gradient(90deg,#fbbf24,#fcd34d);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .page-hero p{font-size:18px;color:rgba(255,255,255,0.65);max-width:650px;margin:0 auto;line-height:1.7}
+    .content-section{padding:80px 20px}.section-label{text-transform:uppercase;font-size:13px;font-weight:700;letter-spacing:2px;color:#f59e0b;margin-bottom:12px}
+    .section-heading{font-size:36px;font-weight:800;color:white;margin-bottom:50px}
+    .exam-info-card{background:rgba(245,158,11,0.06);border:1px solid rgba(245,158,11,0.12);border-radius:16px;padding:28px;margin-bottom:32px}
+    .exam-info-card h4{font-size:18px;font-weight:800;color:#fbbf24;margin-bottom:16px}
+    .exam-info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+    .exam-info-grid .info-item{background:rgba(255,255,255,0.04);border-radius:12px;padding:16px;text-align:center}
+    .exam-info-grid .info-item .label{font-size:12px;color:rgba(255,255,255,0.4);font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+    .exam-info-grid .info-item .value{font-size:18px;font-weight:800;color:white}
+    .subject-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:32px 26px;height:100%;transition:all .4s cubic-bezier(.25,.46,.45,.94);cursor:pointer;position:relative;overflow:hidden}
+    .subject-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--c1),var(--c2));opacity:0;transition:opacity .4s}
+    .subject-card:hover{background:rgba(255,255,255,0.07);border-color:rgba(255,255,255,0.14);transform:translateY(-8px);box-shadow:0 24px 48px rgba(0,0,0,0.3)}
+    .subject-card:hover::before{opacity:1}
+    .subject-card .card-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;font-size:22px}
+    .subject-card .card-title{font-size:20px;font-weight:800;color:white;margin-bottom:8px}
+    .subject-card .card-desc{font-size:13px;color:rgba(255,255,255,0.5);line-height:1.6}
+    .detail-view{display:none;animation:fadeSlideUp .5s ease forwards}.detail-view.active{display:block}
+    @keyframes fadeSlideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    .back-btn{display:inline-flex;align-items:center;gap:8px;background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.2);color:#f59e0b;border-radius:10px;padding:10px 20px;font-size:14px;font-weight:600;cursor:pointer;transition:all .3s;margin-bottom:30px}.back-btn:hover{background:rgba(245,158,11,0.2)}
+    .detail-panel{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:40px}
+    .detail-panel h3{font-size:28px;font-weight:800;color:white;margin-bottom:12px}
+    .detail-panel .detail-subtitle{font-size:15px;color:rgba(255,255,255,0.5);margin-bottom:32px;line-height:1.7}
+    .tab-nav{display:flex;gap:8px;margin-bottom:32px;flex-wrap:wrap}
+    .tab-btn{padding:10px 22px;border-radius:10px;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.04);color:rgba(255,255,255,0.6);font-size:14px;font-weight:600;cursor:pointer;transition:all .3s}
+    .tab-btn:hover{background:rgba(255,255,255,0.08);color:white}
+    .tab-btn.active{background:rgba(245,158,11,0.15);border-color:rgba(245,158,11,0.3);color:#f59e0b}
+    .tab-content{display:none}.tab-content.active{display:block}
+    
+    .year-heading{color:#fbbf24;font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:1px;margin:32px 0 16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.1)}
+    
+    /* Weightage Bar */
+    .weightage-bar-wrap{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);border-radius:12px;padding:16px 20px;margin-bottom:12px;display:flex;align-items:center;gap:20px}
+    .weightage-bar-wrap .ch-name{width:35%;font-size:14px;font-weight:600;color:white}
+    .weightage-bar-wrap .ch-bar-container{flex:1;background:rgba(255,255,255,0.05);height:10px;border-radius:5px;overflow:hidden;position:relative}
+    .weightage-bar-wrap .ch-bar-fill{position:absolute;top:0;left:0;height:100%;background:linear-gradient(90deg,#f59e0b,#fbbf24);border-radius:5px}
+    .weightage-bar-wrap .ch-count{width:15%;text-align:right;font-size:13px;font-weight:700;color:#fbbf24}
+    
+    /* Accordions */
+    .acc-item{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;margin-bottom:10px;overflow:hidden;}
+    .acc-header{padding:16px 20px;background:rgba(255,255,255,0.02);cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:700;color:white;transition:background .3s;}
+    .acc-header:hover{background:rgba(255,255,255,0.05);}
+    .acc-content{padding:0 20px;max-height:0;overflow:hidden;transition:max-height .3s ease-out;}
+    .acc-content.open{padding:20px;max-height:1000px;border-top:1px solid rgba(255,255,255,0.05);}
+    
+    .question-item{background:rgba(255,255,255,0.03);border-left:3px solid #f59e0b;padding:16px 20px;margin-bottom:10px;border-radius:0 12px 12px 0}
+    .question-item p{font-size:14px;color:rgba(255,255,255,0.8);margin:0;line-height:1.6}
+    
+    .paper-item{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:20px 24px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;transition:all .3s}.paper-item:hover{background:rgba(255,255,255,0.06)}
+    .paper-item .paper-info h5{font-size:15px;font-weight:700;color:white;margin-bottom:4px}.paper-item .paper-info p{font-size:13px;color:rgba(255,255,255,0.4);margin:0}
+    .paper-download{padding:8px 18px;border-radius:10px;border:1px solid rgba(245,158,11,0.3);background:rgba(245,158,11,0.1);color:#f59e0b;font-size:13px;font-weight:600;text-decoration:none;transition:all .3s}.paper-download:hover{background:rgba(245,158,11,0.2);color:#fbbf24}
+    .mock-test-launcher{background:linear-gradient(135deg,rgba(245,158,11,0.1),rgba(217,119,6,0.06));border:1px solid rgba(245,158,11,0.15);border-radius:20px;padding:40px;text-align:center}
+    .mock-test-launcher h4{font-size:22px;font-weight:800;color:white;margin-bottom:10px}.mock-test-launcher p{font-size:14px;color:rgba(255,255,255,0.5);margin-bottom:24px}
+    .start-test-btn{padding:14px 36px;border:none;border-radius:14px;background:linear-gradient(135deg,#f59e0b,#d97706);color:white;font-size:16px;font-weight:700;cursor:pointer;transition:all .4s;box-shadow:0 8px 24px rgba(245,158,11,0.3)}
+    .start-test-btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(245,158,11,0.5)}.start-test-btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+    .quiz-container{display:none}.quiz-container.active{display:block}
+    .quiz-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;flex-wrap:wrap;gap:12px}
+    .quiz-timer{display:flex;align-items:center;gap:8px;background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);padding:8px 16px;border-radius:10px;color:#ef4444;font-weight:700;font-size:15px}
+    .quiz-progress{font-size:14px;color:rgba(255,255,255,0.6);font-weight:600}
+    .quiz-question{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:28px;margin-bottom:20px}
+    .quiz-question h5{font-size:17px;font-weight:700;color:white;margin-bottom:20px;line-height:1.6}
+    .quiz-option{display:block;width:100%;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:14px 20px;margin-bottom:10px;color:rgba(255,255,255,0.8);font-size:15px;font-weight:500;cursor:pointer;transition:all .3s;text-align:left}
+    .quiz-option:hover{background:rgba(245,158,11,0.1);border-color:rgba(245,158,11,0.3)}
+    .quiz-option.selected{background:rgba(245,158,11,0.15);border-color:#f59e0b;color:white}
+    .quiz-option.correct{background:rgba(16,185,129,0.2);border-color:#10b981;color:#10b981}
+    .quiz-option.wrong{background:rgba(239,68,68,0.15);border-color:#ef4444;color:#ef4444}
+    .quiz-nav{display:flex;justify-content:space-between;gap:12px;margin-top:20px}
+    .quiz-nav-btn{padding:12px 28px;border-radius:12px;border:none;font-size:15px;font-weight:700;cursor:pointer;transition:all .3s}
+    .quiz-nav-btn.prev{background:rgba(255,255,255,0.08);color:white}.quiz-nav-btn.next{background:linear-gradient(135deg,#f59e0b,#d97706);color:white}
+    .score-card{text-align:center;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:50px 30px}
+    .score-card .score-circle{width:140px;height:140px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:42px;font-weight:900;color:white;margin-bottom:24px}
+    .score-card h3{font-size:28px;font-weight:800;color:white;margin-bottom:8px}.score-card p{font-size:16px;color:rgba(255,255,255,0.5)}
+    .retry-btn{margin-top:24px;padding:14px 36px;border:none;border-radius:14px;background:linear-gradient(135deg,#f59e0b,#d97706);color:white;font-size:16px;font-weight:700;cursor:pointer}
+    .site-footer{background:rgba(0,0,0,0.4);border-top:1px solid rgba(255,255,255,0.06);padding:24px 20px;text-align:center;color:rgba(255,255,255,0.35);font-size:14px}
+    @media(max-width:768px){.page-hero h1{font-size:32px}.section-heading{font-size:28px}.detail-panel{padding:24px}.top-nav{padding:14px 20px}.weightage-bar-wrap{flex-direction:column;align-items:flex-start;gap:8px}.weightage-bar-wrap .ch-name, .weightage-bar-wrap .ch-count{width:100%;text-align:left}.weightage-bar-wrap .ch-bar-container{width:100%}}
+  </style>
+</head>
+<body>
+  <nav class="top-nav"><a href="Index.html"><i class="fa-solid fa-arrow-left"></i> Back to Home</a><div id="google_translate_element"></div></nav>
+
+  <header class="page-hero">
+    <div class="hero-content">
+      <div class="hero-icon"><i class="fa-solid fa-ranking-star"></i></div>
+      <h1><span>EAMCET</span> Preparation</h1>
+      <p>AP/TS EAPCET — Master the Inter 1st & 2nd Year syllabus. Chapter-wise weightage, most important questions, previous papers & AI mock tests.</p>
+    </div>
+  </header>
+
+  <section class="content-section" style="padding-bottom:0;">
+    <div class="container">
+      <div class="exam-info-card">
+        <h4>📋 AP & TS EAMCET — Quick Info</h4>
+        <div class="exam-info-grid">
+          <div class="info-item"><div class="label">Total Questions</div><div class="value">160</div></div>
+          <div class="info-item"><div class="label">Duration</div><div class="value">180 Mins</div></div>
+          <div class="info-item"><div class="label">Marks</div><div class="value">160</div></div>
+          <div class="info-item"><div class="label">Negative Marking</div><div class="value">No</div></div>
+          <div class="info-item"><div class="label">Mathematics / Biology</div><div class="value">80 Qs</div></div>
+          <div class="info-item"><div class="label">Physics</div><div class="value">40 Qs</div></div>
+          <div class="info-item"><div class="label">Chemistry</div><div class="value">40 Qs</div></div>
+          <div class="info-item"><div class="label">Syllabus</div><div class="value">Inter 1st & 2nd Yr</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section" id="subjectsGrid">
+    <div class="container">
+      <p class="section-label">Engineering Stream</p>
+      <h2 class="section-heading">Subject-wise Preparation</h2>
+      <div class="row g-4">
+        <div class="col-md-4"><div class="subject-card" style="--c1:#8b5cf6;--c2:#7c3aed;" onclick="showSubject('maths')"><div class="card-icon" style="background:rgba(139,92,246,0.15);color:#8b5cf6;"><i class="fa-solid fa-square-root-variable"></i></div><h4 class="card-title">Mathematics</h4><p class="card-desc">80 Questions — Very high weightage for Algebra, Coordinate Geometry & Calculus.</p></div></div>
+        <div class="col-md-4"><div class="subject-card" style="--c1:#ef4444;--c2:#dc2626;" onclick="showSubject('physics')"><div class="card-icon" style="background:rgba(239,68,68,0.15);color:#ef4444;"><i class="fa-solid fa-atom"></i></div><h4 class="card-title">Physics</h4><p class="card-desc">40 Questions — Mechanics, Thermodynamics, Electromagnetism & Modern Physics.</p></div></div>
+        <div class="col-md-4"><div class="subject-card" style="--c1:#06b6d4;--c2:#0891b2;" onclick="showSubject('chemistry')"><div class="card-icon" style="background:rgba(6,182,212,0.15);color:#06b6d4;"><i class="fa-solid fa-flask-vial"></i></div><h4 class="card-title">Chemistry</h4><p class="card-desc">40 Questions — Physical, Organic, Inorganic & Environmental Chemistry.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section" style="padding-top:0;">
+    <div class="container" id="detailContainer">
+
+      <!-- MATHEMATICS -->
+      <div class="detail-view" id="detail-maths">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel">
+          <h3>📐 Mathematics — EAMCET (80 Marks)</h3>
+          <p class="detail-subtitle">Syllabus breakdown covering Inter 1st Year (Maths IA & IB) and 2nd Year (Maths IIA & IIB).</p>
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'em-syl')">Chapter Weightage</button>
+            <button class="tab-btn" onclick="switchTab(this,'em-ques')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'em-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'em-mock')">🧠 AI Mock Test</button>
+          </div>
+          <div class="tab-content active" id="em-syl">
+            <h5 class="year-heading">1st Year Weightage (Maths IA & IB)</h5>
+            <div class="weightage-bar-wrap"><div class="ch-name">Functions</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:25%;"></div></div><div class="ch-count">2-3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Matrices</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:40%;"></div></div><div class="ch-count">4-5 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Vector Algebra</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:50%;"></div></div><div class="ch-count">5-6 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Trigonometry & Properties of Triangles</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:65%;"></div></div><div class="ch-count">7-8 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Straight Lines & Pair of Lines</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:35%;"></div></div><div class="ch-count">3-4 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Limits & Derivatives</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:30%;"></div></div><div class="ch-count">3-4 Qs</div></div>
+
+            <h5 class="year-heading">2nd Year Weightage (Maths IIA & IIB)</h5>
+            <div class="weightage-bar-wrap"><div class="ch-name">Complex Numbers & De Moivre's</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:30%;"></div></div><div class="ch-count">3-4 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Quadratic Expressions & Theory of Eq.</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:25%;"></div></div><div class="ch-count">2-3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Permutations & Combinations</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:25%;"></div></div><div class="ch-count">2-3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Probability & Random Variables</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:40%;"></div></div><div class="ch-count">4-5 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Circles & System of Circles</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:45%;"></div></div><div class="ch-count">4-6 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Conic Sections (Parabola, Ellipse, Hyperbola)</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:40%;"></div></div><div class="ch-count">4-5 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Integration (Definite & Indefinite)</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:60%;"></div></div><div class="ch-count">6-8 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Differential Equations</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:20%;"></div></div><div class="ch-count">2 Qs</div></div>
+          </div>
+          
+          <div class="tab-content" id="em-ques">
+            <p style="color:rgba(255,255,255,0.6);margin-bottom:20px;">Chapter-wise important EAMCET models from 1st and 2nd Year.</p>
+            <h5 class="year-heading" style="margin-top:0;">1st Year (Maths IA & IB)</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Matrices & Determinants <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>If A is a 3×3 matrix such that |A| = 4, then find the value of |adj(adj A)|.</p></div>
+                <div class="question-item"><p>Find the value of x if the matrix [1 x 1] * [[1, 3, 2], [2, 5, 1], [15, 3, 2]] * [1; 2; x] = 0.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Vector Algebra <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>Find the shortest distance between the lines r = (i+2j+k) + λ(i-j+k) and r = (2i-j-k) + μ(2i+j+2k).</p></div>
+                <div class="question-item"><p>Let a, b, c be three vectors such that |a|=3, |b|=4, |c|=5 and a is perpendicular to b+c, b to c+a, and c to a+b. Find |a+b+c|.</p></div>
+              </div>
+            </div>
+            
+            <h5 class="year-heading">2nd Year (Maths IIA & IIB)</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Integration <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>Evaluate: ∫ (sin x / (sin x + cos x)) dx from 0 to π/2.</p></div>
+                <div class="question-item"><p>Find the area of the region bounded by the curve y = x² and the line y = 4.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Circles <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>Find the length of the tangent drawn from the point (5, 4) to the circle x² + y² + 2ky = 0 if k = 1.</p></div>
+                <div class="question-item"><p>Find the condition that the circles x² + y² + 2gx + 2fy + c = 0 and x² + y² + 2g'x + 2f'y + c' = 0 cut orthogonally.</p></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tab-content" id="em-papers">
+            <div class="paper-item"><div class="paper-info"><h5>AP EAPCET 2024</h5><p>Engineering Stream - May</p></div><a href="https://cets.apsche.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+            <div class="paper-item"><div class="paper-info"><h5>TS EAMCET 2023</h5><p>Engineering Stream - May</p></div><a href="https://eapcet.tsche.ac.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+          </div>
+          
+          <div class="tab-content" id="em-mock">
+            <div class="mock-test-launcher" id="mock-launcher-maths">
+              <h4>🧠 AI Mock Test — EAMCET Mathematics</h4>
+              <p>Generate 80-mark-style questions covering the entire 1st & 2nd year AP/TS Inter syllabus.</p>
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option><option value="10" selected>10 Questions</option><option value="15">15 Questions</option><option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('EAMCET','Mathematics','maths')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div>
+            <div class="quiz-container" id="quiz-maths"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHYSICS -->
+      <div class="detail-view" id="detail-physics">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel">
+          <h3>⚡ Physics — EAMCET (40 Marks)</h3>
+          <p class="detail-subtitle">Syllabus breakdown covering Inter 1st Year and 2nd Year Physics.</p>
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'ep-syl')">Chapter Weightage</button>
+            <button class="tab-btn" onclick="switchTab(this,'ep-ques')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'ep-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'ep-mock')">🧠 AI Mock Test</button>
+          </div>
+          <div class="tab-content active" id="ep-syl">
+            <h5 class="year-heading">1st Year Weightage (Mechanics & Heat)</h5>
+            <div class="weightage-bar-wrap"><div class="ch-name">Units & Measurements</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:10%;"></div></div><div class="ch-count">1 Q</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Kinematics (Motion in Line & Plane)</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:25%;"></div></div><div class="ch-count">2-3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Laws of Motion & Friction</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:20%;"></div></div><div class="ch-count">2 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Work, Energy & Power</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:25%;"></div></div><div class="ch-count">2-3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">System of Particles & Rotational Motion</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:30%;"></div></div><div class="ch-count">3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Oscillations & Gravitation</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:20%;"></div></div><div class="ch-count">2 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Thermodynamics & Heat Transfer</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:35%;"></div></div><div class="ch-count">3-4 Qs</div></div>
+
+            <h5 class="year-heading">2nd Year Weightage (Electromagnetism & Modern Physics)</h5>
+            <div class="weightage-bar-wrap"><div class="ch-name">Waves & Ray Optics</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:30%;"></div></div><div class="ch-count">3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Electrostatics & Capacitance</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:30%;"></div></div><div class="ch-count">3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Current Electricity</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:25%;"></div></div><div class="ch-count">2-3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Magnetic Effects of Current & Magnetism</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:25%;"></div></div><div class="ch-count">2-3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">EMI & Alternating Current</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:20%;"></div></div><div class="ch-count">2 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Modern Physics (Atoms, Nuclei, Dual Nature)</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:40%;"></div></div><div class="ch-count">4 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Semiconductor Electronics & Comm. Systems</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:30%;"></div></div><div class="ch-count">3 Qs</div></div>
+          </div>
+          
+          <div class="tab-content" id="ep-ques">
+            <p style="color:rgba(255,255,255,0.6);margin-bottom:20px;">Chapter-wise important EAMCET models from 1st and 2nd Year.</p>
+            <h5 class="year-heading" style="margin-top:0;">1st Year Physics</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Work, Energy & Power <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>A body of mass 2 kg is moving with a velocity of 5 m/s. Calculate the work done required to stop it.</p></div>
+                <div class="question-item"><p>A pump can lift 200 kg of water through a height of 10m in 10s. What is the power of the pump? (g = 10 m/s²)</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Thermodynamics <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>A Carnot engine takes 3×10⁶ cal of heat from a reservoir at 627°C and gives it to a sink at 27°C. The work done by the engine is?</p></div>
+                <div class="question-item"><p>What is the relation between Cp and Cv for an ideal gas?</p></div>
+              </div>
+            </div>
+            
+            <h5 class="year-heading">2nd Year Physics</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Current Electricity <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>Three identical resistors are connected in series and then in parallel. What is the ratio of equivalent resistance in series to parallel?</p></div>
+                <div class="question-item"><p>In a Wheatstone bridge, the resistance in the four arms are 10Ω, 10Ω, 10Ω and 20Ω. What resistance must be connected in parallel to the 20Ω resistor to balance the bridge?</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Modern Physics <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>The half-life of a radioactive substance is 30 days. What is the time taken for 3/4th of its original mass to disintegrate?</p></div>
+                <div class="question-item"><p>If the maximum kinetic energy of emitted photoelectrons is 2eV, find the stopping potential.</p></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tab-content" id="ep-papers">
+            <div class="paper-item"><div class="paper-info"><h5>AP EAPCET 2024</h5><p>Engineering Stream - May</p></div><a href="https://cets.apsche.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+          </div>
+          
+          <div class="tab-content" id="ep-mock">
+            <div class="mock-test-launcher" id="mock-launcher-physics">
+              <h4>🧠 AI Mock Test — EAMCET Physics</h4>
+              <p>Generate 40-mark-style questions covering the entire 1st & 2nd year AP/TS Inter syllabus.</p>
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option><option value="10" selected>10 Questions</option><option value="15">15 Questions</option><option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('EAMCET','Physics','physics')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div>
+            <div class="quiz-container" id="quiz-physics"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHEMISTRY -->
+      <div class="detail-view" id="detail-chemistry">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel">
+          <h3>🧪 Chemistry — EAMCET (40 Marks)</h3>
+          <p class="detail-subtitle">Syllabus breakdown covering Inter 1st Year and 2nd Year Chemistry.</p>
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'ec-syl')">Chapter Weightage</button>
+            <button class="tab-btn" onclick="switchTab(this,'ec-ques')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'ec-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'ec-mock')">🧠 AI Mock Test</button>
+          </div>
+          <div class="tab-content active" id="ec-syl">
+            <h5 class="year-heading">1st Year Weightage</h5>
+            <div class="weightage-bar-wrap"><div class="ch-name">Atomic Structure</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:20%;"></div></div><div class="ch-count">2 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Classification of Elements</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:20%;"></div></div><div class="ch-count">2 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Chemical Bonding & Mol. Struct.</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:30%;"></div></div><div class="ch-count">3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">States of Matter</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:20%;"></div></div><div class="ch-count">2 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Stoichiometry & Thermodynamics</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:30%;"></div></div><div class="ch-count">3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Chemical Equilibrium & Acids-Bases</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:25%;"></div></div><div class="ch-count">2-3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Hydrogen, s-Block, p-Block (13,14)</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:30%;"></div></div><div class="ch-count">3-4 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Organic Chemistry - Basic Principles</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:20%;"></div></div><div class="ch-count">2 Qs</div></div>
+
+            <h5 class="year-heading">2nd Year Weightage</h5>
+            <div class="weightage-bar-wrap"><div class="ch-name">Solid State & Solutions</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:25%;"></div></div><div class="ch-count">2-3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Electrochemistry & Chem Kinetics</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:30%;"></div></div><div class="ch-count">3 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Surface Chemistry & Metallurgy</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:20%;"></div></div><div class="ch-count">2 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">p-Block (15,16,17,18) & d,f-Block</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:40%;"></div></div><div class="ch-count">4-5 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Coordination Compounds</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:20%;"></div></div><div class="ch-count">2 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Organic: Haloalkanes, Alcohols, Aldehydes</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:35%;"></div></div><div class="ch-count">3-4 Qs</div></div>
+            <div class="weightage-bar-wrap"><div class="ch-name">Amines, Biomolecules, Polymers, Chem in Everyday</div><div class="ch-bar-container"><div class="ch-bar-fill" style="width:30%;"></div></div><div class="ch-count">3 Qs</div></div>
+          </div>
+          
+          <div class="tab-content" id="ec-ques">
+            <p style="color:rgba(255,255,255,0.6);margin-bottom:20px;">Chapter-wise important EAMCET models from 1st and 2nd Year.</p>
+            <h5 class="year-heading" style="margin-top:0;">1st Year Chemistry</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Chemical Bonding <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>According to VSEPR theory, what is the shape of SF₄ and BrF₅?</p></div>
+                <div class="question-item"><p>Calculate the bond order of O₂⁺ ion.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Stoichiometry <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>Calculate the number of moles of water present in 90g of water.</p></div>
+                <div class="question-item"><p>What is the oxidation number of Cr in K₂Cr₂O₇?</p></div>
+              </div>
+            </div>
+            
+            <h5 class="year-heading">2nd Year Chemistry</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Solutions & Kinetics <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>A 5% solution of cane sugar is isotonic with a 1% solution of substance X. What is the molecular weight of X?</p></div>
+                <div class="question-item"><p>The half-life of a first order reaction is 69.3s. Find its rate constant.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Organic Chemistry <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>What is the major product formed when ethanol is heated with excess conc. H₂SO₄ at 443K?</p></div>
+                <div class="question-item"><p>Which of the following compounds gives a positive iodoform test: Propan-1-ol, Propan-2-ol, or Pentan-3-one?</p></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tab-content" id="ec-papers">
+            <div class="paper-item"><div class="paper-info"><h5>AP EAPCET 2024</h5><p>Engineering Stream - May</p></div><a href="https://cets.apsche.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+          </div>
+          
+          <div class="tab-content" id="ec-mock">
+            <div class="mock-test-launcher" id="mock-launcher-chemistry">
+              <h4>🧠 AI Mock Test — EAMCET Chemistry</h4>
+              <p>Generate 40-mark-style questions covering the entire 1st & 2nd year AP/TS Inter syllabus.</p>
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option><option value="10" selected>10 Questions</option><option value="15">15 Questions</option><option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('EAMCET','Chemistry','chemistry')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div>
+            <div class="quiz-container" id="quiz-chemistry"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function showSubject(id){document.getElementById('subjectsGrid').style.display='none';document.querySelectorAll('.detail-view').forEach(el=>el.classList.remove('active'));const d=document.getElementById('detail-'+id);if(d){d.classList.add('active');d.scrollIntoView({behavior:'smooth',block:'start'});}}
+    function hideSubject(){document.querySelectorAll('.detail-view').forEach(el=>el.classList.remove('active'));document.getElementById('subjectsGrid').style.display='block';document.getElementById('subjectsGrid').scrollIntoView({behavior:'smooth',block:'start'});}
+    function switchTab(btn,tabId){const p=btn.closest('.detail-panel');p.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));p.querySelectorAll('.tab-content').forEach(t=>t.classList.remove('active'));btn.classList.add('active');document.getElementById(tabId).classList.add('active');}
+    function toggleAcc(header){const content=header.nextElementSibling;const icon=header.querySelector('i');if(content.classList.contains('open')){content.classList.remove('open');icon.style.transform='rotate(0deg)';}else{content.classList.add('open');icon.style.transform='rotate(180deg)';icon.style.transition='transform 0.3s';}}
+    
+    let currentQuiz={questions:[],current:0,answers:{},timer:null,timeLeft:0};
+    async function startMockTest(exam,subject,sid){const count=document.getElementById('mock-launcher-'+sid).querySelector('.mock-count-select').value;const difficulty=document.getElementById('mock-launcher-'+sid).querySelector('.mock-diff-select').value;const l=document.getElementById('mock-launcher-'+sid);const q=document.getElementById('quiz-'+sid);const b=l.querySelector('.start-test-btn');b.disabled=true;b.innerHTML='<i class="fa-solid fa-spinner fa-spin"></i> Generating...';try{const r=await fetch('/api/mock-test',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({exam,subject,count,difficulty})});const d=await r.json();if(!d.questions||d.questions.length===0)throw new Error('No questions');currentQuiz={questions:d.questions,current:0,answers:{},timer:null,timeLeft:d.questions.length*60,subjectId:sid};l.style.display='none';q.classList.add('active');renderQuestion(sid);startTimer(sid);}catch(e){alert('Failed to generate. Try again.');b.disabled=false;b.innerHTML='<i class="fa-solid fa-play"></i> Start Mock Test';}}
+    function renderQuestion(s){const q=currentQuiz.questions[currentQuiz.current];const t=currentQuiz.questions.length;const c=document.getElementById('quiz-'+s);c.innerHTML=`<div class="quiz-header"><div class="quiz-progress">Q ${currentQuiz.current+1}/${t}</div><div class="quiz-timer"><i class="fa-solid fa-clock"></i> <span id="timer-display">${formatTime(currentQuiz.timeLeft)}</span></div></div><div class="quiz-question"><h5>Q${currentQuiz.current+1}. ${q.question}</h5>${Object.entries(q.options).map(([k,v])=>`<button class="quiz-option ${currentQuiz.answers[currentQuiz.current]===k?'selected':''}" onclick="selectOption('${k}','${s}')"><strong>${k}.</strong> ${v}</button>`).join('')}</div><div class="quiz-nav"><button class="quiz-nav-btn prev" onclick="navQuestion(-1,'${s}')" ${currentQuiz.current===0?'style="visibility:hidden"':''}><i class="fa-solid fa-arrow-left"></i> Prev</button><button class="quiz-nav-btn next" onclick="${currentQuiz.current===t-1?`finishQuiz('${s}')`:`navQuestion(1,'${s}')`}">${currentQuiz.current===t-1?'Finish <i class="fa-solid fa-check"></i>':'Next <i class="fa-solid fa-arrow-right"></i>'}</button></div>`;}
+    function selectOption(k,s){currentQuiz.answers[currentQuiz.current]=k;renderQuestion(s);}
+    function navQuestion(d,s){currentQuiz.current+=d;renderQuestion(s);}
+    function startTimer(s){clearInterval(currentQuiz.timer);currentQuiz.timer=setInterval(()=>{currentQuiz.timeLeft--;const d=document.getElementById('timer-display');if(d)d.textContent=formatTime(currentQuiz.timeLeft);if(currentQuiz.timeLeft<=0){clearInterval(currentQuiz.timer);finishQuiz(s);}},1000);}
+    function formatTime(s){return`${Math.floor(s/60)}:${(s%60).toString().padStart(2,'0')}`;}
+    function finishQuiz(s){clearInterval(currentQuiz.timer);let c=0;currentQuiz.questions.forEach((q,i)=>{if(currentQuiz.answers[i]===q.correct)c++;});const t=currentQuiz.questions.length,p=Math.round((c/t)*100);const col=p>=70?'#10b981':p>=40?'#f59e0b':'#ef4444';const msg=p>=70?'Excellent! 🎉':p>=40?'Good effort! 💪':'Keep practicing! 📚';const el=document.getElementById('quiz-'+s);el.innerHTML=`<div class="score-card"><div class="score-circle" style="background:linear-gradient(135deg,${col}33,${col}11);border:3px solid ${col};">${c}/${t}</div><h3>${p}%</h3><p>${msg}</p><h4 style="font-size:18px;font-weight:700;color:white;margin-top:36px;margin-bottom:20px;text-align:left;">📋 Review</h4>${currentQuiz.questions.map((q,i)=>{const ua=currentQuiz.answers[i];const ic=ua===q.correct;return`<div style="text-align:left;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:20px;margin-bottom:12px;"><h5 style="font-size:15px;font-weight:700;color:white;margin-bottom:12px;">Q${i+1}. ${q.question}</h5>${Object.entries(q.options).map(([k,v])=>{let cls='';if(k===q.correct)cls='correct';else if(k===ua&&!ic)cls='wrong';return`<div class="quiz-option ${cls}" style="cursor:default;pointer-events:none;"><strong>${k}.</strong> ${v}</div>`;}).join('')}<div style="background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.15);border-radius:12px;padding:12px 16px;margin-top:8px;font-size:13px;color:rgba(255,255,255,0.6);"><strong>Explanation:</strong> ${q.explanation}</div></div>`;}).join('')}<button class="retry-btn" onclick="retryQuiz('${s}')"><i class="fa-solid fa-rotate-right"></i> Try Again</button></div>`;}
+    function retryQuiz(s){const c=document.getElementById('quiz-'+s);c.classList.remove('active');c.innerHTML='';const l=document.getElementById('mock-launcher-'+s);l.style.display='block';const b=l.querySelector('.start-test-btn');b.disabled=false;b.innerHTML='<i class="fa-solid fa-play"></i> Start Mock Test';}
+  </script>
+  <script type="text/javascript">function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,te',layout:google.translate.TranslateElement.InlineLayout.SIMPLE},'google_translate_element');}</script>
+  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <script src="chatbot-widget.js"></script>
+</body>
+</html>

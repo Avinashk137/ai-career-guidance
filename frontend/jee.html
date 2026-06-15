@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JEE Mains Preparation — CareerGuide AI</title>
+  <meta name="description" content="JEE Mains complete preparation — Class 11 & 12 syllabus, high weightage topics, chapter-wise important questions, previous papers & AI mock tests.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}body{background:#0f0f13;color:#e0e0e0;overflow-x:hidden}
+    .top-nav{background:rgba(15,15,19,0.85);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,0.06);padding:16px 40px;position:sticky;top:0;z-index:1000;display:flex;align-items:center;justify-content:space-between}.top-nav a{color:#a0a0b0;text-decoration:none;font-weight:600;font-size:15px;transition:color .3s}.top-nav a:hover{color:#3b82f6}
+    .page-hero{position:relative;padding:80px 20px 60px;text-align:center;background:linear-gradient(160deg,#0a192f 0%,#1e3a8a 40%,#1e40af 100%);overflow:hidden}
+    .page-hero::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(ellipse at 30% 50%,rgba(59,130,246,0.12) 0%,transparent 60%),radial-gradient(ellipse at 70% 50%,rgba(96,165,250,0.08) 0%,transparent 60%);animation:heroGlow 8s ease-in-out infinite alternate}
+    @keyframes heroGlow{0%{transform:translate(0,0) scale(1)}100%{transform:translate(-2%,2%) scale(1.05)}}
+    .page-hero .hero-content{position:relative;z-index:1}
+    .page-hero .hero-icon{width:80px;height:80px;background:linear-gradient(135deg,#3b82f6,#2563eb);border-radius:20px;display:inline-flex;align-items:center;justify-content:center;margin-bottom:24px;box-shadow:0 16px 40px rgba(59,130,246,0.3)}
+    .page-hero .hero-icon i{font-size:36px;color:white}.page-hero h1{font-size:48px;font-weight:900;color:white;margin-bottom:16px}
+    .page-hero h1 span{background:linear-gradient(90deg,#60a5fa,#93c5fd);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .page-hero p{font-size:18px;color:rgba(255,255,255,0.65);max-width:650px;margin:0 auto;line-height:1.7}
+    .content-section{padding:80px 20px}.section-label{text-transform:uppercase;font-size:13px;font-weight:700;letter-spacing:2px;color:#3b82f6;margin-bottom:12px}
+    .section-heading{font-size:36px;font-weight:800;color:white;margin-bottom:50px}
+    .exam-info-card{background:rgba(59,130,246,0.06);border:1px solid rgba(59,130,246,0.12);border-radius:16px;padding:28px;margin-bottom:32px}
+    .exam-info-card h4{font-size:18px;font-weight:800;color:#60a5fa;margin-bottom:16px}
+    .exam-info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+    .exam-info-grid .info-item{background:rgba(255,255,255,0.04);border-radius:12px;padding:16px;text-align:center}
+    .exam-info-grid .info-item .label{font-size:12px;color:rgba(255,255,255,0.4);font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+    .exam-info-grid .info-item .value{font-size:18px;font-weight:800;color:white}
+    .subject-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:32px 26px;height:100%;transition:all .4s cubic-bezier(.25,.46,.45,.94);cursor:pointer;position:relative;overflow:hidden}
+    .subject-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--c1),var(--c2));opacity:0;transition:opacity .4s}
+    .subject-card:hover{background:rgba(255,255,255,0.07);border-color:rgba(255,255,255,0.14);transform:translateY(-8px);box-shadow:0 24px 48px rgba(0,0,0,0.3)}
+    .subject-card:hover::before{opacity:1}
+    .subject-card .card-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;font-size:22px}
+    .subject-card .card-title{font-size:20px;font-weight:800;color:white;margin-bottom:8px}
+    .subject-card .card-desc{font-size:13px;color:rgba(255,255,255,0.5);line-height:1.6}
+    .detail-view{display:none;animation:fadeSlideUp .5s ease forwards}.detail-view.active{display:block}
+    @keyframes fadeSlideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    .back-btn{display:inline-flex;align-items:center;gap:8px;background:rgba(59,130,246,0.1);border:1px solid rgba(59,130,246,0.2);color:#3b82f6;border-radius:10px;padding:10px 20px;font-size:14px;font-weight:600;cursor:pointer;transition:all .3s;margin-bottom:30px}.back-btn:hover{background:rgba(59,130,246,0.2)}
+    .detail-panel{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:40px}
+    .detail-panel h3{font-size:28px;font-weight:800;color:white;margin-bottom:12px}
+    .detail-panel .detail-subtitle{font-size:15px;color:rgba(255,255,255,0.5);margin-bottom:32px;line-height:1.7}
+    .tab-nav{display:flex;gap:8px;margin-bottom:32px;flex-wrap:wrap}
+    .tab-btn{padding:10px 22px;border-radius:10px;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.04);color:rgba(255,255,255,0.6);font-size:14px;font-weight:600;cursor:pointer;transition:all .3s}
+    .tab-btn:hover{background:rgba(255,255,255,0.08);color:white}
+    .tab-btn.active{background:rgba(59,130,246,0.15);border-color:rgba(59,130,246,0.3);color:#3b82f6}
+    .tab-content{display:none}.tab-content.active{display:block}
+    .year-heading{color:#60a5fa;font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:1px;margin:32px 0 16px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.1)}
+    .chapter-item{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:20px 24px;margin-bottom:12px;transition:all .3s;display:flex;justify-content:space-between;align-items:center}
+    .chapter-item:hover{background:rgba(255,255,255,0.06);border-color:rgba(59,130,246,0.2)}
+    .chapter-item h5{font-size:16px;font-weight:700;color:white;margin-bottom:6px}.chapter-item p{font-size:13px;color:rgba(255,255,255,0.5);margin:0;line-height:1.6}
+    .high-weightage{background:rgba(239,68,68,0.1);color:#ef4444;font-size:11px;font-weight:700;padding:4px 10px;border-radius:6px;text-transform:uppercase;letter-spacing:1px}
+    .acc-item{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;margin-bottom:10px;overflow:hidden;}
+    .acc-header{padding:16px 20px;background:rgba(255,255,255,0.02);cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:700;color:white;transition:background .3s;}
+    .acc-header:hover{background:rgba(255,255,255,0.05);}
+    .acc-content{padding:0 20px;max-height:0;overflow:hidden;transition:max-height .3s ease-out;}
+    .acc-content.open{padding:20px;max-height:1000px;border-top:1px solid rgba(255,255,255,0.05);}
+    .question-item{background:rgba(255,255,255,0.03);border-left:3px solid #3b82f6;padding:16px 20px;margin-bottom:10px;border-radius:0 12px 12px 0}
+    .question-item p{font-size:14px;color:rgba(255,255,255,0.8);margin:0;line-height:1.6}
+    .paper-item{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:20px 24px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;transition:all .3s}.paper-item:hover{background:rgba(255,255,255,0.06)}
+    .paper-item .paper-info h5{font-size:15px;font-weight:700;color:white;margin-bottom:4px}.paper-item .paper-info p{font-size:13px;color:rgba(255,255,255,0.4);margin:0}
+    .paper-download{padding:8px 18px;border-radius:10px;border:1px solid rgba(59,130,246,0.3);background:rgba(59,130,246,0.1);color:#3b82f6;font-size:13px;font-weight:600;text-decoration:none;transition:all .3s}.paper-download:hover{background:rgba(59,130,246,0.2);color:#60a5fa}
+    .mock-test-launcher{background:linear-gradient(135deg,rgba(59,130,246,0.1),rgba(37,99,235,0.06));border:1px solid rgba(59,130,246,0.15);border-radius:20px;padding:40px;text-align:center}
+    .mock-test-launcher h4{font-size:22px;font-weight:800;color:white;margin-bottom:10px}.mock-test-launcher p{font-size:14px;color:rgba(255,255,255,0.5);margin-bottom:24px}
+    .start-test-btn{padding:14px 36px;border:none;border-radius:14px;background:linear-gradient(135deg,#3b82f6,#2563eb);color:white;font-size:16px;font-weight:700;cursor:pointer;transition:all .4s;box-shadow:0 8px 24px rgba(59,130,246,0.3)}
+    .start-test-btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(59,130,246,0.5)}.start-test-btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+    .quiz-container{display:none}.quiz-container.active{display:block}
+    .quiz-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;flex-wrap:wrap;gap:12px}
+    .quiz-timer{display:flex;align-items:center;gap:8px;background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);padding:8px 16px;border-radius:10px;color:#ef4444;font-weight:700;font-size:15px}
+    .quiz-progress{font-size:14px;color:rgba(255,255,255,0.6);font-weight:600}
+    .quiz-question{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:28px;margin-bottom:20px}
+    .quiz-question h5{font-size:17px;font-weight:700;color:white;margin-bottom:20px;line-height:1.6}
+    .quiz-option{display:block;width:100%;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:14px 20px;margin-bottom:10px;color:rgba(255,255,255,0.8);font-size:15px;font-weight:500;cursor:pointer;transition:all .3s;text-align:left}
+    .quiz-option:hover{background:rgba(59,130,246,0.1);border-color:rgba(59,130,246,0.3)}
+    .quiz-option.selected{background:rgba(59,130,246,0.15);border-color:#3b82f6;color:white}
+    .quiz-option.correct{background:rgba(16,185,129,0.2);border-color:#10b981;color:#10b981}
+    .quiz-option.wrong{background:rgba(239,68,68,0.15);border-color:#ef4444;color:#ef4444}
+    .quiz-nav{display:flex;justify-content:space-between;gap:12px;margin-top:20px}
+    .quiz-nav-btn{padding:12px 28px;border-radius:12px;border:none;font-size:15px;font-weight:700;cursor:pointer;transition:all .3s}
+    .quiz-nav-btn.prev{background:rgba(255,255,255,0.08);color:white}.quiz-nav-btn.next{background:linear-gradient(135deg,#3b82f6,#2563eb);color:white}
+    .score-card{text-align:center;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:50px 30px}
+    .score-card .score-circle{width:140px;height:140px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:42px;font-weight:900;color:white;margin-bottom:24px}
+    .score-card h3{font-size:28px;font-weight:800;color:white;margin-bottom:8px}.score-card p{font-size:16px;color:rgba(255,255,255,0.5)}
+    .retry-btn{margin-top:24px;padding:14px 36px;border:none;border-radius:14px;background:linear-gradient(135deg,#3b82f6,#2563eb);color:white;font-size:16px;font-weight:700;cursor:pointer}
+    .site-footer{background:rgba(0,0,0,0.4);border-top:1px solid rgba(255,255,255,0.06);padding:24px 20px;text-align:center;color:rgba(255,255,255,0.35);font-size:14px}
+    @media(max-width:768px){.page-hero h1{font-size:32px}.section-heading{font-size:28px}.detail-panel{padding:24px}.top-nav{padding:14px 20px}.chapter-item{flex-direction:column;align-items:flex-start;gap:10px}}
+  </style>
+</head>
+<body>
+  <nav class="top-nav"><a href="Index.html"><i class="fa-solid fa-arrow-left"></i> Back to Home</a><div id="google_translate_element"></div></nav>
+
+  <header class="page-hero">
+    <div class="hero-content">
+      <div class="hero-icon"><i class="fa-solid fa-rocket"></i></div>
+      <h1><span>JEE Mains</span> Preparation</h1>
+      <p>NTA JEE Mains — Class 11 & 12 complete syllabus, chapter-wise weightage, most important questions & AI Mock Tests.</p>
+    </div>
+  </header>
+
+  <section class="content-section" style="padding-bottom:0;">
+    <div class="container">
+      <div class="exam-info-card">
+        <h4>📋 JEE Mains — NTA Exam Pattern</h4>
+        <div class="exam-info-grid">
+          <div class="info-item"><div class="label">Total Questions</div><div class="value">90 (75 to attempt)</div></div>
+          <div class="info-item"><div class="label">Duration</div><div class="value">3 Hours</div></div>
+          <div class="info-item"><div class="label">Marks</div><div class="value">300</div></div>
+          <div class="info-item"><div class="label">Marking</div><div class="value">+4 / -1</div></div>
+          <div class="info-item"><div class="label">Mathematics</div><div class="value">25 Qs (100 Marks)</div></div>
+          <div class="info-item"><div class="label">Physics</div><div class="value">25 Qs (100 Marks)</div></div>
+          <div class="info-item"><div class="label">Chemistry</div><div class="value">25 Qs (100 Marks)</div></div>
+          <div class="info-item"><div class="label">Questions Type</div><div class="value">20 MCQs + 10 Numericals</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section" id="subjectsGrid">
+    <div class="container">
+      <p class="section-label">Choose a Subject</p>
+      <h2 class="section-heading">Subject-wise Preparation</h2>
+      <div class="row g-4">
+        <div class="col-md-4"><div class="subject-card" style="--c1:#8b5cf6;--c2:#7c3aed;" onclick="showSubject('maths')"><div class="card-icon" style="background:rgba(139,92,246,0.15);color:#8b5cf6;"><i class="fa-solid fa-square-root-variable"></i></div><h4 class="card-title">Mathematics</h4><p class="card-desc">Class 11 & 12 Calculus, Algebra, Coordinate Geometry, Vectors & 3D.</p></div></div>
+        <div class="col-md-4"><div class="subject-card" style="--c1:#ef4444;--c2:#dc2626;" onclick="showSubject('physics')"><div class="card-icon" style="background:rgba(239,68,68,0.15);color:#ef4444;"><i class="fa-solid fa-atom"></i></div><h4 class="card-title">Physics</h4><p class="card-desc">Mechanics, Electrodynamics, Optics, Thermodynamics & Modern Physics.</p></div></div>
+        <div class="col-md-4"><div class="subject-card" style="--c1:#06b6d4;--c2:#0891b2;" onclick="showSubject('chemistry')"><div class="card-icon" style="background:rgba(6,182,212,0.15);color:#06b6d4;"><i class="fa-solid fa-flask-vial"></i></div><h4 class="card-title">Chemistry</h4><p class="card-desc">Physical, Inorganic & Organic Chemistry with NTA specific focus.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section" style="padding-top:0;">
+    <div class="container" id="detailContainer">
+
+      <!-- MATHEMATICS -->
+      <div class="detail-view" id="detail-maths">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel">
+          <h3>📐 Mathematics — JEE Mains</h3>
+          <p class="detail-subtitle">Complete Class 11 and Class 12 syllabus coverage with chapter-wise weightage and questions.</p>
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'jm-syl')">Class 11 & 12 Syllabus</button>
+            <button class="tab-btn" onclick="switchTab(this,'jm-ques')">Chapter-wise Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'jm-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'jm-mock')">🧠 AI Mock Test</button>
+          </div>
+          <div class="tab-content active" id="jm-syl">
+            <h5 class="year-heading">Class 11 Syllabus (1st Year)</h5>
+            <div class="chapter-item"><div><h5>Sets, Relations & Functions</h5><p>Basic operations, relations, types of functions, domain, range.</p></div><div class="high-weightage">1-2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Complex Numbers & Quadratic Equations</h5><p>Algebra of complex numbers, modulus, conjugate, roots of equations.</p></div><div class="high-weightage">1-2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Matrices & Determinants</h5><p>Adjoint, inverse, system of linear equations using Cramer's rule.</p></div><div class="high-weightage">2-3 Qs</div></div>
+            <div class="chapter-item"><div><h5>Permutations & Combinations</h5><p>Fundamental principle of counting, combinations, arrangements.</p></div><div>1 Q</div></div>
+            <div class="chapter-item"><div><h5>Binomial Theorem</h5><p>General term, middle term, properties of binomial coefficients.</p></div><div class="high-weightage">1-2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Sequence & Series</h5><p>AP, GP, HP, Arithmetic-Geometric progression, sum of special series.</p></div><div class="high-weightage">2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Coordinate Geometry (2D)</h5><p>Straight lines, circles, conic sections (parabola, ellipse, hyperbola).</p></div><div class="high-weightage">3-4 Qs</div></div>
+            <div class="chapter-item"><div><h5>Limits & Derivatives</h5><p>L'Hospital rule, standard limits, basic differentiation rules.</p></div><div>1 Q</div></div>
+
+            <h5 class="year-heading">Class 12 Syllabus (2nd Year)</h5>
+            <div class="chapter-item"><div><h5>Calculus (Continuity, Differentiability, AOD)</h5><p>Rolle's theorem, tangents, normals, maxima and minima.</p></div><div class="high-weightage">3 Qs</div></div>
+            <div class="chapter-item"><div><h5>Integral Calculus</h5><p>Indefinite and definite integrals, properties, area under curves.</p></div><div class="high-weightage">3-4 Qs</div></div>
+            <div class="chapter-item"><div><h5>Differential Equations</h5><p>Order, degree, formation, solving first order/degree equations.</p></div><div class="high-weightage">1-2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Vector Algebra & 3D Geometry</h5><p>Dot/cross products, lines in space, shortest distance, planes.</p></div><div class="high-weightage">3-4 Qs</div></div>
+            <div class="chapter-item"><div><h5>Probability & Statistics</h5><p>Bayes' theorem, probability distributions, mean, variance, std dev.</p></div><div class="high-weightage">2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Trigonometry (Inverse & Equations)</h5><p>Properties of inverse trig functions, general solutions.</p></div><div>1 Q</div></div>
+          </div>
+          
+          <div class="tab-content" id="jm-ques">
+            <p style="color:rgba(255,255,255,0.6);margin-bottom:20px;">Click on a chapter to view important past year JEE Mains models.</p>
+            <h5 class="year-heading" style="margin-top:0;">Class 11 Chapters</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Sequence & Series <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>If the sum of the first 20 terms of the series log₍₇^½₎ x + log₍₇^⅓₎ x + log₍₇^¼₎ x + ... is 460, then find x.</p></div>
+                <div class="question-item"><p>Let a₁, a₂, a₃,... be an AP. If a₁ + a₇ + a₁₆ = 40, find the sum of the first 15 terms.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Coordinate Geometry <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>Find the locus of the mid-point of the chord of contact of tangents drawn from points lying on the directrix to the parabola y² = 4ax.</p></div>
+                <div class="question-item"><p>A straight line through the point A(3, 4) is such that its intercept between the axes is bisected at A. Find its equation.</p></div>
+              </div>
+            </div>
+            
+            <h5 class="year-heading">Class 12 Chapters</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Integral Calculus <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>Evaluate the definite integral: ∫ (from 0 to π) [x / (1 + sin x)] dx.</p></div>
+                <div class="question-item"><p>Find the area bounded by the curves y = √x, 2y - x + 3 = 0 and x-axis.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Vector Algebra & 3D <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>Find the shortest distance between the lines r = (i+2j+k) + λ(i-j+k) and r = (2i-j-k) + μ(2i+j+2k).</p></div>
+                <div class="question-item"><p>Let a, b, c be three non-zero vectors such that a×b = c and b×c = a. Prove that a, b, c are mutually orthogonal.</p></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tab-content" id="jm-papers">
+            <div class="paper-item"><div class="paper-info"><h5>JEE Mains 2024 — Session 1</h5><p>NTA Official Papers</p></div><a href="https://jeemain.nta.ac.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+            <div class="paper-item"><div class="paper-info"><h5>JEE Mains 2023 — Shift 1 & 2</h5><p>Previous year</p></div><a href="https://jeemain.nta.ac.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+          </div>
+          
+          <div class="tab-content" id="jm-mock">
+            <div class="mock-test-launcher" id="mock-launcher-maths">
+              <h4>🧠 AI Mock Test — JEE Mathematics</h4>
+              <p>Generate NTA-level MCQs covering the complete Class 11 & 12 syllabus.</p>
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option><option value="10" selected>10 Questions</option><option value="15">15 Questions</option><option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('JEE Mains','Mathematics','maths')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div>
+            <div class="quiz-container" id="quiz-maths"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHYSICS -->
+      <div class="detail-view" id="detail-physics">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel">
+          <h3>⚡ Physics — JEE Mains</h3>
+          <p class="detail-subtitle">Complete Class 11 and Class 12 syllabus coverage with chapter-wise weightage and questions.</p>
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'jp-syl')">Class 11 & 12 Syllabus</button>
+            <button class="tab-btn" onclick="switchTab(this,'jp-ques')">Chapter-wise Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'jp-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'jp-mock')">🧠 AI Mock Test</button>
+          </div>
+          <div class="tab-content active" id="jp-syl">
+            <h5 class="year-heading">Class 11 Syllabus (1st Year)</h5>
+            <div class="chapter-item"><div><h5>Kinematics</h5><p>1D and 2D motion, projectile, circular motion, relative velocity.</p></div><div class="high-weightage">1-2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Laws of Motion & Friction</h5><p>Newton's laws, conservation of momentum, static & kinetic friction.</p></div><div>1 Q</div></div>
+            <div class="chapter-item"><div><h5>Work, Energy & Power</h5><p>Work-energy theorem, collisions (elastic/inelastic).</p></div><div class="high-weightage">1-2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Rotational Motion</h5><p>Centre of mass, moment of inertia, rolling, angular momentum.</p></div><div class="high-weightage">2-3 Qs</div></div>
+            <div class="chapter-item"><div><h5>Gravitation</h5><p>Kepler's laws, escape velocity, satellites, variation of g.</p></div><div class="high-weightage">1-2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Properties of Solids & Fluids</h5><p>Elasticity, viscosity, surface tension, Bernoulli's principle.</p></div><div>1 Q</div></div>
+            <div class="chapter-item"><div><h5>Thermodynamics & KTG</h5><p>Laws of thermo, Carnot engine, RMS speed, specific heat.</p></div><div class="high-weightage">3 Qs</div></div>
+            <div class="chapter-item"><div><h5>Oscillations & Waves</h5><p>SHM, pendulum, Doppler effect, standing waves, resonance.</p></div><div class="high-weightage">2 Qs</div></div>
+
+            <h5 class="year-heading">Class 12 Syllabus (2nd Year)</h5>
+            <div class="chapter-item"><div><h5>Electrostatics & Capacitance</h5><p>Coulomb's law, Gauss's law, dielectrics, energy of capacitor.</p></div><div class="high-weightage">3 Qs</div></div>
+            <div class="chapter-item"><div><h5>Current Electricity</h5><p>Ohm's law, Kirchhoff's rules, Wheatstone bridge, meter bridge.</p></div><div class="high-weightage">2-3 Qs</div></div>
+            <div class="chapter-item"><div><h5>Magnetic Effects of Current</h5><p>Biot-Savart, Ampere's law, force on moving charge, cyclotron.</p></div><div class="high-weightage">2 Qs</div></div>
+            <div class="chapter-item"><div><h5>EMI & Alternating Current</h5><p>Faraday's laws, Lenz's law, LCR circuit, transformers.</p></div><div class="high-weightage">2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Optics (Ray & Wave)</h5><p>Lenses, mirrors, interference (YDSE), diffraction, polarization.</p></div><div class="high-weightage">3 Qs</div></div>
+            <div class="chapter-item"><div><h5>Modern Physics</h5><p>Photoelectric effect, Bohr model, X-rays, radioactivity, mass defect.</p></div><div class="high-weightage">3-4 Qs</div></div>
+            <div class="chapter-item"><div><h5>Electronic Devices</h5><p>Semiconductors, p-n junction diode, logic gates, transistors.</p></div><div class="high-weightage">1-2 Qs</div></div>
+          </div>
+          
+          <div class="tab-content" id="jp-ques">
+            <p style="color:rgba(255,255,255,0.6);margin-bottom:20px;">Click on a chapter to view important past year JEE Mains models.</p>
+            <h5 class="year-heading" style="margin-top:0;">Class 11 Chapters</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Rotational Motion <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>A solid sphere rolls down two different inclined planes of the same heights but different angles of inclination. In which case will it reach the bottom with a greater speed?</p></div>
+                <div class="question-item"><p>Find the moment of inertia of a uniform circular disc about an axis passing through its centre and perpendicular to its plane.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Thermodynamics <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>An ideal gas is taken through a cyclic process ABCA. The work done by the gas is calculated from the PV diagram. If P₂ = 2P₁ and V₂ = 3V₁, find the network done.</p></div>
+                <div class="question-item"><p>Calculate the efficiency of a Carnot engine working between 100°C and 400°C.</p></div>
+              </div>
+            </div>
+            
+            <h5 class="year-heading">Class 12 Chapters</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Modern Physics <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>The work function of a metal is 4.2 eV. Will this metal give photoelectric emission for incident radiation of wavelength 330 nm?</p></div>
+                <div class="question-item"><p>Find the ratio of the shortest wavelength of the Balmer series to the shortest wavelength of the Lyman series.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Current Electricity <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>Using Kirchhoff's rules, find the current in the 10Ω resistor in the given circuit network.</p></div>
+                <div class="question-item"><p>A meter bridge wire has a resistance of 1 ohm/cm. Find the unknown resistance X if the balance point is at 40cm.</p></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tab-content" id="jp-papers">
+            <div class="paper-item"><div class="paper-info"><h5>JEE Mains 2024 — Session 1</h5><p>NTA Official Papers</p></div><a href="https://jeemain.nta.ac.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+          </div>
+          
+          <div class="tab-content" id="jp-mock">
+            <div class="mock-test-launcher" id="mock-launcher-physics">
+              <h4>🧠 AI Mock Test — JEE Physics</h4>
+              <p>Generate NTA-level MCQs covering the complete Class 11 & 12 syllabus.</p>
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option><option value="10" selected>10 Questions</option><option value="15">15 Questions</option><option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('JEE Mains','Physics','physics')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div>
+            <div class="quiz-container" id="quiz-physics"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHEMISTRY -->
+      <div class="detail-view" id="detail-chemistry">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel">
+          <h3>🧪 Chemistry — JEE Mains</h3>
+          <p class="detail-subtitle">Complete Class 11 and Class 12 syllabus coverage with chapter-wise weightage and questions.</p>
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'jc-syl')">Class 11 & 12 Syllabus</button>
+            <button class="tab-btn" onclick="switchTab(this,'jc-ques')">Chapter-wise Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'jc-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'jc-mock')">🧠 AI Mock Test</button>
+          </div>
+          <div class="tab-content active" id="jc-syl">
+            <h5 class="year-heading">Class 11 Syllabus (1st Year)</h5>
+            <div class="chapter-item"><div><h5>Basic Concepts & Atomic Structure</h5><p>Mole concept, stoichiometry, Bohr model, quantum numbers.</p></div><div class="high-weightage">2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Chemical Bonding & Periodicity</h5><p>VSEPR theory, MOT, hybridization, periodic trends.</p></div><div class="high-weightage">3-4 Qs</div></div>
+            <div class="chapter-item"><div><h5>Thermodynamics & Equilibrium</h5><p>Hess's law, Gibbs energy, Le Chatelier, ionic equilibrium (pH, buffers).</p></div><div class="high-weightage">2-3 Qs</div></div>
+            <div class="chapter-item"><div><h5>Redox Reactions</h5><p>Oxidation states, balancing equations, electrochemical cells basics.</p></div><div>1 Q</div></div>
+            <div class="chapter-item"><div><h5>Organic Chemistry - Some Basic Principles</h5><p>IUPAC, isomerism, inductive/resonance effects, carbocations.</p></div><div class="high-weightage">2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Hydrocarbons</h5><p>Alkanes, alkenes, alkynes, aromaticity, electrophilic substitution.</p></div><div class="high-weightage">2 Qs</div></div>
+
+            <h5 class="year-heading">Class 12 Syllabus (2nd Year)</h5>
+            <div class="chapter-item"><div><h5>Solutions & Colligative Properties</h5><p>Raoult's law, osmotic pressure, boiling point elevation.</p></div><div class="high-weightage">1-2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Electrochemistry & Kinetics</h5><p>Nernst eq, Kohlrausch law, 1st order reactions, Arrhenius eq.</p></div><div class="high-weightage">2-3 Qs</div></div>
+            <div class="chapter-item"><div><h5>d and f Block Elements & Coordination Compounds</h5><p>Lanthanoid contraction, CFT, isomerism in coordination complexes.</p></div><div class="high-weightage">3 Qs</div></div>
+            <div class="chapter-item"><div><h5>Haloalkanes & Haloarenes</h5><p>SN1 vs SN2 mechanisms, Grignard reagents.</p></div><div class="high-weightage">1-2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Alcohols, Phenols, Ethers</h5><p>Preparation, acidity of phenols, Reimer-Tiemann, Williamson synthesis.</p></div><div class="high-weightage">2 Qs</div></div>
+            <div class="chapter-item"><div><h5>Aldehydes, Ketones & Carboxylic Acids</h5><p>Nucleophilic addition, Aldol, Cannizzaro, acidic strength.</p></div><div class="high-weightage">2-3 Qs</div></div>
+            <div class="chapter-item"><div><h5>Amines & Biomolecules</h5><p>Basic strength of amines, Gabriel phthalimide, carbohydrates, proteins.</p></div><div class="high-weightage">2 Qs</div></div>
+          </div>
+          
+          <div class="tab-content" id="jc-ques">
+            <p style="color:rgba(255,255,255,0.6);margin-bottom:20px;">Click on a chapter to view important past year JEE Mains models.</p>
+            <h5 class="year-heading" style="margin-top:0;">Class 11 Chapters</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Chemical Bonding <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>Compare the bond order and magnetic behavior of O₂, O₂⁺, O₂⁻, and O₂²⁻ using Molecular Orbital Theory.</p></div>
+                <div class="question-item"><p>Determine the hybridization and shape of XeF₄, SF₄, and ClF₃ using VSEPR theory.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Equilibrium <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>Calculate the pH of a buffer solution containing 0.1M CH₃COOH and 0.2M CH₃COONa (pKa = 4.74).</p></div>
+                <div class="question-item"><p>How does the addition of inert gas at constant volume affect the equilibrium of PCl₅ ⇌ PCl₃ + Cl₂?</p></div>
+              </div>
+            </div>
+            
+            <h5 class="year-heading">Class 12 Chapters</h5>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Coordination Compounds <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>Explain the crystal field splitting in octahedral complexes. Why is [Fe(CN)₆]³⁻ inner orbital while [FeF₆]³⁻ is outer orbital?</p></div>
+                <div class="question-item"><p>Write the IUPAC name and draw the geometrical isomers of [Co(en)₂Cl₂]⁺.</p></div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <div class="acc-header" onclick="toggleAcc(this)">Aldehydes & Ketones <i class="fa-solid fa-chevron-down"></i></div>
+              <div class="acc-content">
+                <div class="question-item"><p>Write the mechanism of Aldol condensation for Acetaldehyde.</p></div>
+                <div class="question-item"><p>Distinguish between Pentan-2-one and Pentan-3-one using the Iodoform test.</p></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tab-content" id="jc-papers">
+            <div class="paper-item"><div class="paper-info"><h5>JEE Mains 2024 — Session 1</h5><p>NTA Official Papers</p></div><a href="https://jeemain.nta.ac.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+          </div>
+          
+          <div class="tab-content" id="jc-mock">
+            <div class="mock-test-launcher" id="mock-launcher-chemistry">
+              <h4>🧠 AI Mock Test — JEE Chemistry</h4>
+              <p>Generate NTA-level MCQs covering the complete Class 11 & 12 syllabus.</p>
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option><option value="10" selected>10 Questions</option><option value="15">15 Questions</option><option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('JEE Mains','Chemistry','chemistry')"><i class="fa-solid fa-play"></i> Start Mock Test</button>
+            </div>
+            <div class="quiz-container" id="quiz-chemistry"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function showSubject(id){document.getElementById('subjectsGrid').style.display='none';document.querySelectorAll('.detail-view').forEach(el=>el.classList.remove('active'));const d=document.getElementById('detail-'+id);if(d){d.classList.add('active');d.scrollIntoView({behavior:'smooth',block:'start'});}}
+    function hideSubject(){document.querySelectorAll('.detail-view').forEach(el=>el.classList.remove('active'));document.getElementById('subjectsGrid').style.display='block';document.getElementById('subjectsGrid').scrollIntoView({behavior:'smooth',block:'start'});}
+    function switchTab(btn,tabId){const p=btn.closest('.detail-panel');p.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));p.querySelectorAll('.tab-content').forEach(t=>t.classList.remove('active'));btn.classList.add('active');document.getElementById(tabId).classList.add('active');}
+    function toggleAcc(header){const content=header.nextElementSibling;const icon=header.querySelector('i');if(content.classList.contains('open')){content.classList.remove('open');icon.style.transform='rotate(0deg)';}else{content.classList.add('open');icon.style.transform='rotate(180deg)';icon.style.transition='transform 0.3s';}}
+    
+    let currentQuiz={questions:[],current:0,answers:{},timer:null,timeLeft:0};
+    async function startMockTest(exam,subject,sid){const count=document.getElementById('mock-launcher-'+sid).querySelector('.mock-count-select').value;const difficulty=document.getElementById('mock-launcher-'+sid).querySelector('.mock-diff-select').value;const l=document.getElementById('mock-launcher-'+sid);const q=document.getElementById('quiz-'+sid);const b=l.querySelector('.start-test-btn');b.disabled=true;b.innerHTML='<i class="fa-solid fa-spinner fa-spin"></i> Generating...';try{const r=await fetch('/api/mock-test',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({exam,subject,count,difficulty})});const d=await r.json();if(!d.questions||d.questions.length===0)throw new Error('No questions');currentQuiz={questions:d.questions,current:0,answers:{},timer:null,timeLeft:d.questions.length*60,subjectId:sid};l.style.display='none';q.classList.add('active');renderQuestion(sid);startTimer(sid);}catch(e){alert('Failed to generate. Try again.');b.disabled=false;b.innerHTML='<i class="fa-solid fa-play"></i> Start Mock Test';}}
+    function renderQuestion(s){const q=currentQuiz.questions[currentQuiz.current];const t=currentQuiz.questions.length;const c=document.getElementById('quiz-'+s);c.innerHTML=`<div class="quiz-header"><div class="quiz-progress">Q ${currentQuiz.current+1}/${t}</div><div class="quiz-timer"><i class="fa-solid fa-clock"></i> <span id="timer-display">${formatTime(currentQuiz.timeLeft)}</span></div></div><div class="quiz-question"><h5>Q${currentQuiz.current+1}. ${q.question}</h5>${Object.entries(q.options).map(([k,v])=>`<button class="quiz-option ${currentQuiz.answers[currentQuiz.current]===k?'selected':''}" onclick="selectOption('${k}','${s}')"><strong>${k}.</strong> ${v}</button>`).join('')}</div><div class="quiz-nav"><button class="quiz-nav-btn prev" onclick="navQuestion(-1,'${s}')" ${currentQuiz.current===0?'style="visibility:hidden"':''}><i class="fa-solid fa-arrow-left"></i> Prev</button><button class="quiz-nav-btn next" onclick="${currentQuiz.current===t-1?`finishQuiz('${s}')`:`navQuestion(1,'${s}')`}">${currentQuiz.current===t-1?'Finish <i class="fa-solid fa-check"></i>':'Next <i class="fa-solid fa-arrow-right"></i>'}</button></div>`;}
+    function selectOption(k,s){currentQuiz.answers[currentQuiz.current]=k;renderQuestion(s);}
+    function navQuestion(d,s){currentQuiz.current+=d;renderQuestion(s);}
+    function startTimer(s){clearInterval(currentQuiz.timer);currentQuiz.timer=setInterval(()=>{currentQuiz.timeLeft--;const d=document.getElementById('timer-display');if(d)d.textContent=formatTime(currentQuiz.timeLeft);if(currentQuiz.timeLeft<=0){clearInterval(currentQuiz.timer);finishQuiz(s);}},1000);}
+    function formatTime(s){return`${Math.floor(s/60)}:${(s%60).toString().padStart(2,'0')}`;}
+    function finishQuiz(s){clearInterval(currentQuiz.timer);let c=0;currentQuiz.questions.forEach((q,i)=>{if(currentQuiz.answers[i]===q.correct)c++;});const t=currentQuiz.questions.length,p=Math.round((c/t)*100);const col=p>=70?'#10b981':p>=40?'#f59e0b':'#ef4444';const msg=p>=70?'Excellent! 🎉':p>=40?'Good effort! 💪':'Keep practicing! 📚';const el=document.getElementById('quiz-'+s);el.innerHTML=`<div class="score-card"><div class="score-circle" style="background:linear-gradient(135deg,${col}33,${col}11);border:3px solid ${col};">${c}/${t}</div><h3>${p}%</h3><p>${msg}</p><h4 style="font-size:18px;font-weight:700;color:white;margin-top:36px;margin-bottom:20px;text-align:left;">📋 Review</h4>${currentQuiz.questions.map((q,i)=>{const ua=currentQuiz.answers[i];const ic=ua===q.correct;return`<div style="text-align:left;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:20px;margin-bottom:12px;"><h5 style="font-size:15px;font-weight:700;color:white;margin-bottom:12px;">Q${i+1}. ${q.question}</h5>${Object.entries(q.options).map(([k,v])=>{let cls='';if(k===q.correct)cls='correct';else if(k===ua&&!ic)cls='wrong';return`<div class="quiz-option ${cls}" style="cursor:default;pointer-events:none;"><strong>${k}.</strong> ${v}</div>`;}).join('')}<div style="background:rgba(59,130,246,0.08);border:1px solid rgba(59,130,246,0.15);border-radius:12px;padding:12px 16px;margin-top:8px;font-size:13px;color:rgba(255,255,255,0.6);"><strong>Explanation:</strong> ${q.explanation}</div></div>`;}).join('')}<button class="retry-btn" onclick="retryQuiz('${s}')"><i class="fa-solid fa-rotate-right"></i> Try Again</button></div>`;}
+    function retryQuiz(s){const c=document.getElementById('quiz-'+s);c.classList.remove('active');c.innerHTML='';const l=document.getElementById('mock-launcher-'+s);l.style.display='block';const b=l.querySelector('.start-test-btn');b.disabled=false;b.innerHTML='<i class="fa-solid fa-play"></i> Start Mock Test';}
+  </script>
+  <script type="text/javascript">function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,te',layout:google.translate.TranslateElement.InlineLayout.SIMPLE},'google_translate_element');}</script>
+  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <script src="chatbot-widget.js"></script>
+</body>
+</html>

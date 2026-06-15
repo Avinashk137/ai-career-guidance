@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>POLYCET Preparation — CareerGuide AI</title>
+  <meta name="description" content="POLYCET preparation — Notes, important topics, previous papers and AI mock tests for AP/TS Polytechnic entrance exam.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}body{background:#0f0f13;color:#e0e0e0;overflow-x:hidden}
+    .top-nav{background:rgba(15,15,19,0.85);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,0.06);padding:16px 40px;position:sticky;top:0;z-index:1000;display:flex;align-items:center;justify-content:space-between}.top-nav a{color:#a0a0b0;text-decoration:none;font-weight:600;font-size:15px;transition:color .3s}.top-nav a:hover{color:#14b8a6}
+    .page-hero{position:relative;padding:80px 20px 60px;text-align:center;background:linear-gradient(160deg,#0f2027 0%,#0d3b2e 40%,#065f46 100%);overflow:hidden}
+    .page-hero::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(ellipse at 30% 50%,rgba(20,184,166,0.12) 0%,transparent 60%),radial-gradient(ellipse at 70% 50%,rgba(16,185,129,0.08) 0%,transparent 60%);animation:heroGlow 8s ease-in-out infinite alternate}
+    @keyframes heroGlow{0%{transform:translate(0,0) scale(1)}100%{transform:translate(-2%,2%) scale(1.05)}}
+    .page-hero .hero-content{position:relative;z-index:1}
+    .page-hero .hero-icon{width:80px;height:80px;background:linear-gradient(135deg,#14b8a6,#0d9488);border-radius:20px;display:inline-flex;align-items:center;justify-content:center;margin-bottom:24px;box-shadow:0 16px 40px rgba(20,184,166,0.3)}
+    .page-hero .hero-icon i{font-size:36px;color:white}.page-hero h1{font-size:48px;font-weight:900;color:white;margin-bottom:16px}
+    .page-hero h1 span{background:linear-gradient(90deg,#2dd4bf,#5eead4);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .page-hero p{font-size:18px;color:rgba(255,255,255,0.65);max-width:650px;margin:0 auto;line-height:1.7}
+    .content-section{padding:80px 20px}.section-label{text-transform:uppercase;font-size:13px;font-weight:700;letter-spacing:2px;color:#14b8a6;margin-bottom:12px}
+    .section-heading{font-size:36px;font-weight:800;color:white;margin-bottom:50px}
+    .exam-info-card{background:rgba(20,184,166,0.06);border:1px solid rgba(20,184,166,0.12);border-radius:16px;padding:28px;margin-bottom:32px}
+    .exam-info-card h4{font-size:18px;font-weight:800;color:#2dd4bf;margin-bottom:16px}
+    .exam-info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+    .exam-info-grid .info-item{background:rgba(255,255,255,0.04);border-radius:12px;padding:16px;text-align:center}
+    .exam-info-grid .info-item .label{font-size:12px;color:rgba(255,255,255,0.4);font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+    .exam-info-grid .info-item .value{font-size:18px;font-weight:800;color:white}
+    .subject-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:32px 26px;height:100%;transition:all .4s cubic-bezier(.25,.46,.45,.94);cursor:pointer;position:relative;overflow:hidden}
+    .subject-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--c1),var(--c2));opacity:0;transition:opacity .4s}
+    .subject-card:hover{background:rgba(255,255,255,0.07);border-color:rgba(255,255,255,0.14);transform:translateY(-8px);box-shadow:0 24px 48px rgba(0,0,0,0.3)}
+    .subject-card:hover::before{opacity:1}
+    .subject-card .card-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;font-size:22px}
+    .subject-card .card-title{font-size:20px;font-weight:800;color:white;margin-bottom:8px}
+    .subject-card .card-desc{font-size:13px;color:rgba(255,255,255,0.5);line-height:1.6}
+    .detail-view{display:none;animation:fadeSlideUp .5s ease forwards}.detail-view.active{display:block}
+    @keyframes fadeSlideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    .back-btn{display:inline-flex;align-items:center;gap:8px;background:rgba(20,184,166,0.1);border:1px solid rgba(20,184,166,0.2);color:#14b8a6;border-radius:10px;padding:10px 20px;font-size:14px;font-weight:600;cursor:pointer;transition:all .3s;margin-bottom:30px}.back-btn:hover{background:rgba(20,184,166,0.2)}
+    .detail-panel{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:40px}
+    .detail-panel h3{font-size:28px;font-weight:800;color:white;margin-bottom:12px}
+    .detail-panel .detail-subtitle{font-size:15px;color:rgba(255,255,255,0.5);margin-bottom:32px;line-height:1.7}
+    .tab-nav{display:flex;gap:8px;margin-bottom:32px;flex-wrap:wrap}
+    .tab-btn{padding:10px 22px;border-radius:10px;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.04);color:rgba(255,255,255,0.6);font-size:14px;font-weight:600;cursor:pointer;transition:all .3s}
+    .tab-btn:hover{background:rgba(255,255,255,0.08);color:white}
+    .tab-btn.active{background:rgba(20,184,166,0.15);border-color:rgba(20,184,166,0.3);color:#14b8a6}
+    .tab-content{display:none}.tab-content.active{display:block}
+    .chapter-item{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:20px 24px;margin-bottom:12px;transition:all .3s}
+    .chapter-item:hover{background:rgba(255,255,255,0.06);border-color:rgba(20,184,166,0.2)}
+    .chapter-item h5{font-size:16px;font-weight:700;color:white;margin-bottom:6px}.chapter-item p{font-size:13px;color:rgba(255,255,255,0.5);margin:0;line-height:1.6}
+    .chapter-item .telugu{font-size:12px;color:rgba(20,184,166,0.7);margin-top:4px;font-style:italic}
+    .note-box{background:rgba(20,184,166,0.06);border:1px solid rgba(20,184,166,0.12);border-radius:14px;padding:20px 24px;margin-bottom:12px}
+    .note-box h5{font-size:15px;font-weight:700;color:#2dd4bf;margin-bottom:8px}.note-box p{font-size:13px;color:rgba(255,255,255,0.6);margin:0;line-height:1.7}
+    .note-box .formula{font-family:'Courier New',monospace;background:rgba(255,255,255,0.06);padding:8px 14px;border-radius:8px;margin-top:8px;font-size:14px;color:#5eead4;display:inline-block}
+    .question-item{background:rgba(255,255,255,0.03);border-left:3px solid #14b8a6;padding:16px 20px;margin-bottom:10px;border-radius:0 12px 12px 0}
+    .question-item .q-label{font-size:11px;font-weight:700;color:#14b8a6;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+    .question-item p{font-size:14px;color:rgba(255,255,255,0.8);margin:0;line-height:1.6}
+    .paper-item{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:20px 24px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;transition:all .3s}.paper-item:hover{background:rgba(255,255,255,0.06)}
+    .paper-item .paper-info h5{font-size:15px;font-weight:700;color:white;margin-bottom:4px}.paper-item .paper-info p{font-size:13px;color:rgba(255,255,255,0.4);margin:0}
+    .paper-download{padding:8px 18px;border-radius:10px;border:1px solid rgba(20,184,166,0.3);background:rgba(20,184,166,0.1);color:#14b8a6;font-size:13px;font-weight:600;text-decoration:none;transition:all .3s}.paper-download:hover{background:rgba(20,184,166,0.2);color:#2dd4bf}
+    .mock-test-launcher{background:linear-gradient(135deg,rgba(20,184,166,0.1),rgba(16,185,129,0.06));border:1px solid rgba(20,184,166,0.15);border-radius:20px;padding:40px;text-align:center}
+    .mock-test-launcher h4{font-size:22px;font-weight:800;color:white;margin-bottom:10px}.mock-test-launcher p{font-size:14px;color:rgba(255,255,255,0.5);margin-bottom:24px}
+    .start-test-btn{padding:14px 36px;border:none;border-radius:14px;background:linear-gradient(135deg,#14b8a6,#0d9488);color:white;font-size:16px;font-weight:700;cursor:pointer;transition:all .4s;box-shadow:0 8px 24px rgba(20,184,166,0.3)}
+    .start-test-btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(20,184,166,0.5)}.start-test-btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+    .quiz-container{display:none}.quiz-container.active{display:block}
+    .quiz-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;flex-wrap:wrap;gap:12px}
+    .quiz-timer{display:flex;align-items:center;gap:8px;background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);padding:8px 16px;border-radius:10px;color:#ef4444;font-weight:700;font-size:15px}
+    .quiz-progress{font-size:14px;color:rgba(255,255,255,0.6);font-weight:600}
+    .quiz-question{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:28px;margin-bottom:20px}
+    .quiz-question h5{font-size:17px;font-weight:700;color:white;margin-bottom:20px;line-height:1.6}
+    .quiz-option{display:block;width:100%;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:14px 20px;margin-bottom:10px;color:rgba(255,255,255,0.8);font-size:15px;font-weight:500;cursor:pointer;transition:all .3s;text-align:left}
+    .quiz-option:hover{background:rgba(20,184,166,0.1);border-color:rgba(20,184,166,0.3)}
+    .quiz-option.selected{background:rgba(20,184,166,0.15);border-color:#14b8a6;color:white}
+    .quiz-option.correct{background:rgba(16,185,129,0.2);border-color:#10b981;color:#10b981}
+    .quiz-option.wrong{background:rgba(239,68,68,0.15);border-color:#ef4444;color:#ef4444}
+    .quiz-nav{display:flex;justify-content:space-between;gap:12px;margin-top:20px}
+    .quiz-nav-btn{padding:12px 28px;border-radius:12px;border:none;font-size:15px;font-weight:700;cursor:pointer;transition:all .3s}
+    .quiz-nav-btn.prev{background:rgba(255,255,255,0.08);color:white}.quiz-nav-btn.next{background:linear-gradient(135deg,#14b8a6,#0d9488);color:white}
+    .score-card{text-align:center;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:50px 30px}
+    .score-card .score-circle{width:140px;height:140px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:42px;font-weight:900;color:white;margin-bottom:24px}
+    .score-card h3{font-size:28px;font-weight:800;color:white;margin-bottom:8px}.score-card p{font-size:16px;color:rgba(255,255,255,0.5)}
+    .retry-btn{margin-top:24px;padding:14px 36px;border:none;border-radius:14px;background:linear-gradient(135deg,#14b8a6,#0d9488);color:white;font-size:16px;font-weight:700;cursor:pointer}
+    .site-footer{background:rgba(0,0,0,0.4);border-top:1px solid rgba(255,255,255,0.06);padding:24px 20px;text-align:center;color:rgba(255,255,255,0.35);font-size:14px}
+    @media(max-width:768px){.page-hero h1{font-size:32px}.section-heading{font-size:28px}.detail-panel{padding:24px}.top-nav{padding:14px 20px}}
+  </style>
+</head>
+<body>
+  <nav class="top-nav"><a href="Index.html"><i class="fa-solid fa-arrow-left"></i> Back to Home</a><div id="google_translate_element"></div></nav>
+
+  <header class="page-hero">
+    <div class="hero-content">
+      <div class="hero-icon"><i class="fa-solid fa-gears"></i></div>
+      <h1><span>POLYCET</span> Preparation</h1>
+      <p>AP/TS POLYCET — Complete preparation with notes, important formulas, key topics, previous papers & AI mock tests for Polytechnic entrance.</p>
+    </div>
+  </header>
+
+  <section class="content-section" style="padding-bottom:0;">
+    <div class="container">
+      <div class="exam-info-card">
+        <h4>📋 POLYCET — Quick Info</h4>
+        <div class="exam-info-grid">
+          <div class="info-item"><div class="label">Total Questions</div><div class="value">120</div></div>
+          <div class="info-item"><div class="label">Duration</div><div class="value">2 Hours</div></div>
+          <div class="info-item"><div class="label">Marks</div><div class="value">120</div></div>
+          <div class="info-item"><div class="label">Negative Marking</div><div class="value">No</div></div>
+          <div class="info-item"><div class="label">Mathematics</div><div class="value">60 Qs</div></div>
+          <div class="info-item"><div class="label">Physics</div><div class="value">30 Qs</div></div>
+          <div class="info-item"><div class="label">Chemistry</div><div class="value">30 Qs</div></div>
+          <div class="info-item"><div class="label">Syllabus Based On</div><div class="value">SSC (10th)</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section" id="subjectsGrid">
+    <div class="container">
+      <p class="section-label">Choose a Subject</p>
+      <h2 class="section-heading">Subject-wise Preparation</h2>
+      <div class="row g-4">
+        <div class="col-md-4"><div class="subject-card" style="--c1:#8b5cf6;--c2:#7c3aed;" onclick="showSubject('maths')"><div class="card-icon" style="background:rgba(139,92,246,0.15);color:#8b5cf6;"><i class="fa-solid fa-square-root-variable"></i></div><h4 class="card-title">Mathematics</h4><p class="card-desc">60 Questions — Based on SSC Maths syllabus. Focus on Algebra, Trigonometry & Geometry.</p></div></div>
+        <div class="col-md-4"><div class="subject-card" style="--c1:#ef4444;--c2:#dc2626;" onclick="showSubject('physics')"><div class="card-icon" style="background:rgba(239,68,68,0.15);color:#ef4444;"><i class="fa-solid fa-atom"></i></div><h4 class="card-title">Physics</h4><p class="card-desc">30 Questions — Electricity, Magnetism, Light, Heat & Sound.</p></div></div>
+        <div class="col-md-4"><div class="subject-card" style="--c1:#06b6d4;--c2:#0891b2;" onclick="showSubject('chemistry')"><div class="card-icon" style="background:rgba(6,182,212,0.15);color:#06b6d4;"><i class="fa-solid fa-flask-vial"></i></div><h4 class="card-title">Chemistry</h4><p class="card-desc">30 Questions — Chemical Reactions, Acids & Bases, Periodic Table & Carbon.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section" style="padding-top:0;">
+    <div class="container" id="detailContainer">
+
+      <!-- MATHEMATICS -->
+      <div class="detail-view" id="detail-maths">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel">
+          <h3>📐 Mathematics — POLYCET (60 Questions)</h3>
+          <p class="detail-subtitle">Based on SSC (10th Class) Mathematics syllabus. Key formulas and notes included.</p>
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'pm-notes')">Notes & Topics</button>
+            <button class="tab-btn" onclick="switchTab(this,'pm-ques')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'pm-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'pm-mock')">🧠 AI Mock Test</button>
+          </div>
+          <div class="tab-content active" id="pm-notes">
+            <div class="note-box"><h5>📝 Real Numbers</h5><p>Euclid's Division Lemma: a = bq + r where 0 ≤ r < b. Used to find HCF. Fundamental Theorem of Arithmetic — every composite number is a product of primes.</p><div class="formula">HCF × LCM = Product of two numbers</div></div>
+            <div class="note-box"><h5>📝 Sets</h5><p>n(A ∪ B) = n(A) + n(B) − n(A ∩ B). Types: Null, Finite, Infinite, Subset, Power set. Venn diagrams for 2 and 3 sets.</p><div class="formula">n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A∩B) − n(B∩C) − n(A∩C) + n(A∩B∩C)</div></div>
+            <div class="note-box"><h5>📝 Polynomials</h5><p>For quadratic ax²+bx+c: Sum of zeroes = −b/a, Product = c/a. Division algorithm: p(x) = g(x)·q(x) + r(x).</p></div>
+            <div class="note-box"><h5>📝 Quadratic Equations</h5><p>Roots by factorization, completing the square, or quadratic formula. Nature of roots depends on discriminant D = b²−4ac.</p><div class="formula">x = (−b ± √(b²−4ac)) / 2a</div></div>
+            <div class="note-box"><h5>📝 Progressions</h5><p>AP: aₙ = a + (n−1)d, Sₙ = n/2[2a+(n−1)d]. GP: aₙ = arⁿ⁻¹, Sₙ = a(rⁿ−1)/(r−1).</p><div class="formula">Sum of first n natural numbers = n(n+1)/2</div></div>
+            <div class="note-box"><h5>📝 Trigonometry</h5><p>sin²θ + cos²θ = 1, 1 + tan²θ = sec²θ, 1 + cot²θ = csc²θ. Heights and distances using angle of elevation/depression.</p><div class="formula">tan θ = Opposite / Adjacent</div></div>
+            <div class="note-box"><h5>📝 Coordinate Geometry</h5><p>Distance = √[(x₂−x₁)²+(y₂−y₁)²]. Section formula, Midpoint, Area of triangle using coordinates.</p><div class="formula">Area = ½|x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)|</div></div>
+            <div class="note-box"><h5>📝 Similar Triangles</h5><p>BPT (Basic Proportionality Theorem), AA/SSS/SAS similarity criteria, Pythagoras theorem. Area ratio = square of side ratio.</p></div>
+            <div class="note-box"><h5>📝 Mensuration</h5><p>Surface area and volume of cylinder, cone, sphere, frustum. Combination of solids problems are frequent.</p><div class="formula">Volume of cone = ⅓πr²h | Volume of sphere = ⅔πr³</div></div>
+            <div class="note-box"><h5>📝 Statistics & Probability</h5><p>Mean, Median, Mode of grouped data. P(E) = Favorable outcomes / Total outcomes. P(Ē) = 1 − P(E).</p></div>
+          </div>
+          <div class="tab-content" id="pm-ques">
+            <div class="question-item"><div class="q-label">Algebra</div><p>Find the roots of 2x² − 7x + 3 = 0 by factorization method.</p></div>
+            <div class="question-item"><div class="q-label">AP</div><p>Find the 10th term and sum of first 10 terms of AP: 5, 8, 11, 14, ...</p></div>
+            <div class="question-item"><div class="q-label">Trigonometry</div><p>If sinA = 4/5, find cosA, tanA, secA, cosecA, cotA.</p></div>
+            <div class="question-item"><div class="q-label">Coordinate</div><p>Find the distance between points (3, 4) and (−1, 2).</p></div>
+            <div class="question-item"><div class="q-label">Mensuration</div><p>A cone has radius 7cm and height 24cm. Find its slant height, CSA, and volume.</p></div>
+            <div class="question-item"><div class="q-label">Probability</div><p>Two coins are tossed simultaneously. Find P(at least one head).</p></div>
+          </div>
+          <div class="tab-content" id="pm-papers">
+            <div class="paper-item"><div class="paper-info"><h5>AP POLYCET — 2024</h5><p>Official question paper</p></div><a href="https://polycetap.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+            <div class="paper-item"><div class="paper-info"><h5>AP POLYCET — 2023</h5><p>Previous year</p></div><a href="https://polycetap.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+            <div class="paper-item"><div class="paper-info"><h5>TS POLYCET — 2024</h5><p>Telangana Board</p></div><a href="https://polycetts.nic.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+          </div>
+          <div class="tab-content" id="pm-mock">
+            <div class="mock-test-launcher" id="mock-launcher-maths"><h4>🧠 AI Mock Test — POLYCET Mathematics</h4><p>10 POLYCET-level MCQs based on SSC Maths syllabus.</p>
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option>
+                  <option value="10" selected>10 Questions</option>
+                  <option value="15">15 Questions</option>
+                  <option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option>
+                  <option value="easy">Easy</option>
+                  <option value="medium">Medium</option>
+                  <option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('POLYCET','Mathematics','maths')"><i class="fa-solid fa-play"></i> Start Mock Test</button></div>
+            <div class="quiz-container" id="quiz-maths"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHYSICS -->
+      <div class="detail-view" id="detail-physics">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel">
+          <h3>⚡ Physics — POLYCET (30 Questions)</h3>
+          <p class="detail-subtitle">Based on SSC Physical Science syllabus. Key concepts and formulas.</p>
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'pp-notes')">Notes & Topics</button>
+            <button class="tab-btn" onclick="switchTab(this,'pp-ques')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'pp-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'pp-mock')">🧠 AI Mock Test</button>
+          </div>
+          <div class="tab-content active" id="pp-notes">
+            <div class="note-box"><h5>📝 Reflection of Light</h5><p>Laws of reflection. Image formation by plane and spherical mirrors. Mirror formula and magnification.</p><div class="formula">1/f = 1/v + 1/u | m = −v/u</div></div>
+            <div class="note-box"><h5>📝 Refraction of Light</h5><p>Snell's law: n₁sinθ₁ = n₂sinθ₂. Lens formula, power of lens. Total internal reflection.</p><div class="formula">1/f = 1/v − 1/u | P = 1/f (in metres)</div></div>
+            <div class="note-box"><h5>📝 Human Eye & Defects</h5><p>Myopia (concave lens correction), Hypermetropia (convex lens correction). Dispersion, Rainbow formation.</p></div>
+            <div class="note-box"><h5>📝 Electric Current</h5><p>V = IR (Ohm's law). Resistance in series: R = R₁+R₂. Parallel: 1/R = 1/R₁+1/R₂. Electric power P = VI = I²R = V²/R.</p><div class="formula">V = IR | P = V²/R | W = Pt</div></div>
+            <div class="note-box"><h5>📝 Electromagnetism</h5><p>Magnetic effect of current. Fleming's left-hand rule. Electric motor. Electromagnetic induction, Generator, Transformer.</p></div>
+            <div class="note-box"><h5>📝 Heat</h5><p>Q = mcΔT. Specific heat capacity, Latent heat, Anomalous expansion of water.</p><div class="formula">Q = mc(T₂ − T₁)</div></div>
+          </div>
+          <div class="tab-content" id="pp-ques">
+            <div class="question-item"><div class="q-label">Optics</div><p>An object is placed 30cm from a concave mirror of focal length 15cm. Find image position and nature.</p></div>
+            <div class="question-item"><div class="q-label">Electricity</div><p>Three resistors 3Ω, 6Ω, 9Ω are connected in parallel. Find the equivalent resistance.</p></div>
+            <div class="question-item"><div class="q-label">Magnetism</div><p>State Faraday's law of electromagnetic induction. Give two applications.</p></div>
+            <div class="question-item"><div class="q-label">Heat</div><p>How much heat is required to raise 2kg of water from 20°C to 100°C? (c = 4200 J/kg°C)</p></div>
+          </div>
+          <div class="tab-content" id="pp-papers">
+            <div class="paper-item"><div class="paper-info"><h5>POLYCET Physics — 2024</h5><p>Extracted from full paper</p></div><a href="https://polycetap.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+          </div>
+          <div class="tab-content" id="pp-mock">
+            <div class="mock-test-launcher" id="mock-launcher-physics"><h4>🧠 AI Mock Test — POLYCET Physics</h4><p>10 POLYCET-level MCQs on SSC Physics.</p>
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option>
+                  <option value="10" selected>10 Questions</option>
+                  <option value="15">15 Questions</option>
+                  <option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option>
+                  <option value="easy">Easy</option>
+                  <option value="medium">Medium</option>
+                  <option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('POLYCET','Physics','physics')"><i class="fa-solid fa-play"></i> Start Mock Test</button></div>
+            <div class="quiz-container" id="quiz-physics"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHEMISTRY -->
+      <div class="detail-view" id="detail-chemistry">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+        <div class="detail-panel">
+          <h3>🧪 Chemistry — POLYCET (30 Questions)</h3>
+          <p class="detail-subtitle">Based on SSC Chemistry syllabus. Key reactions and concepts.</p>
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'pc-notes')">Notes & Topics</button>
+            <button class="tab-btn" onclick="switchTab(this,'pc-ques')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'pc-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'pc-mock')">🧠 AI Mock Test</button>
+          </div>
+          <div class="tab-content active" id="pc-notes">
+            <div class="note-box"><h5>📝 Chemical Reactions & Equations</h5><p>Types: Combination, Decomposition, Displacement, Double displacement, Oxidation-Reduction. Balancing equations using hit-and-trial method.</p></div>
+            <div class="note-box"><h5>📝 Acids, Bases & Salts</h5><p>pH scale (0-14). Indicators: Litmus, Phenolphthalein, Methyl orange. Neutralization: Acid + Base → Salt + Water.</p><div class="formula">pH < 7 = Acid | pH = 7 = Neutral | pH > 7 = Base</div></div>
+            <div class="note-box"><h5>📝 Periodic Classification</h5><p>Modern periodic table (18 groups, 7 periods). Trends: Atomic radius decreases across period, increases down group. Electronegativity, Ionization energy.</p></div>
+            <div class="note-box"><h5>📝 Chemical Bonding</h5><p>Ionic bond (electron transfer), Covalent bond (electron sharing). Properties of ionic vs covalent compounds. Lewis dot structures.</p></div>
+            <div class="note-box"><h5>📝 Carbon & Its Compounds</h5><p>Catenation, Tetravalency. Hydrocarbons: Alkanes (CₙH₂ₙ₊₂), Alkenes (CₙH₂ₙ), Alkynes (CₙH₂ₙ₋₂). Functional groups. Soaps vs Detergents.</p></div>
+            <div class="note-box"><h5>📝 Metals & Non-metals</h5><p>Reactivity series. Extraction of metals. Corrosion and its prevention. Alloys (Brass, Bronze, Steel).</p></div>
+          </div>
+          <div class="tab-content" id="pc-ques">
+            <div class="question-item"><div class="q-label">Reactions</div><p>Balance: Fe + H₂O → Fe₃O₄ + H₂. Identify the type of reaction.</p></div>
+            <div class="question-item"><div class="q-label">Acids & Bases</div><p>What happens when zinc reacts with dilute HCl? Write the balanced equation.</p></div>
+            <div class="question-item"><div class="q-label">Periodic Table</div><p>Why does atomic radius decrease across a period? Explain with examples.</p></div>
+            <div class="question-item"><div class="q-label">Carbon</div><p>Write the IUPAC name and structural formula of CH₃−CH₂−CH₂−OH.</p></div>
+          </div>
+          <div class="tab-content" id="pc-papers">
+            <div class="paper-item"><div class="paper-info"><h5>POLYCET Chemistry — 2024</h5><p>Extracted from full paper</p></div><a href="https://polycetap.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a></div>
+          </div>
+          <div class="tab-content" id="pc-mock">
+            <div class="mock-test-launcher" id="mock-launcher-chemistry"><h4>🧠 AI Mock Test — POLYCET Chemistry</h4><p>10 POLYCET-level MCQs on SSC Chemistry.</p>
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option>
+                  <option value="10" selected>10 Questions</option>
+                  <option value="15">15 Questions</option>
+                  <option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option>
+                  <option value="easy">Easy</option>
+                  <option value="medium">Medium</option>
+                  <option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('POLYCET','Chemistry','chemistry')"><i class="fa-solid fa-play"></i> Start Mock Test</button></div>
+            <div class="quiz-container" id="quiz-chemistry"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section style="padding:80px 20px;text-align:center;">
+    <div style="background:linear-gradient(135deg,rgba(20,184,166,0.1),rgba(16,185,129,0.06));border:1px solid rgba(20,184,166,0.15);border-radius:24px;padding:50px 40px;max-width:700px;margin:0 auto;">
+      <h3 style="font-size:28px;font-weight:800;color:white;margin-bottom:12px;">Need POLYCET Guidance?</h3>
+      <p style="font-size:16px;color:rgba(255,255,255,0.5);margin-bottom:28px;">Ask our AI Chatbot about polytechnic colleges, branches, fees & preparation tips!</p>
+      <button onclick="document.getElementById('cgChatToggle')?.click()" style="display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#14b8a6,#0d9488);color:white;border:none;padding:14px 32px;border-radius:14px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(20,184,166,0.3);"><i class="fa-solid fa-robot"></i> Ask AI Chatbot</button>
+    </div>
+  </section>
+
+  <footer class="site-footer"><p>© 2026 AI Career Guidance Website | Developed for Rural Students</p></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function showSubject(id){document.getElementById('subjectsGrid').style.display='none';document.querySelectorAll('.detail-view').forEach(el=>el.classList.remove('active'));const d=document.getElementById('detail-'+id);if(d){d.classList.add('active');d.scrollIntoView({behavior:'smooth',block:'start'});}}
+    function hideSubject(){document.querySelectorAll('.detail-view').forEach(el=>el.classList.remove('active'));document.getElementById('subjectsGrid').style.display='block';document.getElementById('subjectsGrid').scrollIntoView({behavior:'smooth',block:'start'});}
+    function switchTab(btn,tabId){const p=btn.closest('.detail-panel');p.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));p.querySelectorAll('.tab-content').forEach(t=>t.classList.remove('active'));btn.classList.add('active');document.getElementById(tabId).classList.add('active');}
+    let currentQuiz={questions:[],current:0,answers:{},timer:null,timeLeft:0};
+    async function startMockTest(exam,subject,sid){const l=document.getElementById('mock-launcher-'+sid);const q=document.getElementById('quiz-'+sid);const b=l.querySelector('.start-test-btn');b.disabled=true;b.innerHTML='<i class="fa-solid fa-spinner fa-spin"></i> Generating...';try{const r=await fetch('/api/mock-test',{method:'POST',headers:{'Content-Type':'application/json'},body: JSON.stringify({ exam, subject, count: document.getElementById('mock-launcher-' + (typeof subjectId !== 'undefined' ? subjectId : sid)).querySelector('.mock-count-select').value, difficulty: document.getElementById('mock-launcher-' + (typeof subjectId !== 'undefined' ? subjectId : sid)).querySelector('.mock-diff-select').value })});const d=await r.json();if(!d.questions||d.questions.length===0)throw new Error('No questions');currentQuiz={questions:d.questions,current:0,answers:{},timer:null,timeLeft:d.questions.length*60,subjectId:sid};l.style.display='none';q.classList.add('active');renderQuestion(sid);startTimer(sid);}catch(e){alert('Failed to generate. Try again.');b.disabled=false;b.innerHTML='<i class="fa-solid fa-play"></i> Start Mock Test';}}
+    function renderQuestion(s){const q=currentQuiz.questions[currentQuiz.current];const t=currentQuiz.questions.length;const c=document.getElementById('quiz-'+s);c.innerHTML=`<div class="quiz-header"><div class="quiz-progress">Q ${currentQuiz.current+1}/${t}</div><div class="quiz-timer"><i class="fa-solid fa-clock"></i> <span id="timer-display">${formatTime(currentQuiz.timeLeft)}</span></div></div><div class="quiz-question"><h5>Q${currentQuiz.current+1}. ${q.question}</h5>${Object.entries(q.options).map(([k,v])=>`<button class="quiz-option ${currentQuiz.answers[currentQuiz.current]===k?'selected':''}" onclick="selectOption('${k}','${s}')"><strong>${k}.</strong> ${v}</button>`).join('')}</div><div class="quiz-nav"><button class="quiz-nav-btn prev" onclick="navQuestion(-1,'${s}')" ${currentQuiz.current===0?'style="visibility:hidden"':''}><i class="fa-solid fa-arrow-left"></i> Prev</button><button class="quiz-nav-btn next" onclick="${currentQuiz.current===t-1?`finishQuiz('${s}')`:`navQuestion(1,'${s}')`}">${currentQuiz.current===t-1?'Finish <i class="fa-solid fa-check"></i>':'Next <i class="fa-solid fa-arrow-right"></i>'}</button></div>`;}
+    function selectOption(k,s){currentQuiz.answers[currentQuiz.current]=k;renderQuestion(s);}
+    function navQuestion(d,s){currentQuiz.current+=d;renderQuestion(s);}
+    function startTimer(s){clearInterval(currentQuiz.timer);currentQuiz.timer=setInterval(()=>{currentQuiz.timeLeft--;const d=document.getElementById('timer-display');if(d)d.textContent=formatTime(currentQuiz.timeLeft);if(currentQuiz.timeLeft<=0){clearInterval(currentQuiz.timer);finishQuiz(s);}},1000);}
+    function formatTime(s){return`${Math.floor(s/60)}:${(s%60).toString().padStart(2,'0')}`;}
+    function finishQuiz(s){clearInterval(currentQuiz.timer);let c=0;currentQuiz.questions.forEach((q,i)=>{if(currentQuiz.answers[i]===q.correct)c++;});const t=currentQuiz.questions.length,p=Math.round((c/t)*100);const col=p>=70?'#10b981':p>=40?'#f59e0b':'#ef4444';const msg=p>=70?'Excellent! 🎉':p>=40?'Good effort! 💪':'Keep practicing! 📚';const el=document.getElementById('quiz-'+s);el.innerHTML=`<div class="score-card"><div class="score-circle" style="background:linear-gradient(135deg,${col}33,${col}11);border:3px solid ${col};">${c}/${t}</div><h3>${p}%</h3><p>${msg}</p><h4 style="font-size:18px;font-weight:700;color:white;margin-top:36px;margin-bottom:20px;text-align:left;">📋 Review</h4>${currentQuiz.questions.map((q,i)=>{const ua=currentQuiz.answers[i];const ic=ua===q.correct;return`<div style="text-align:left;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:20px;margin-bottom:12px;"><h5 style="font-size:15px;font-weight:700;color:white;margin-bottom:12px;">Q${i+1}. ${q.question}</h5>${Object.entries(q.options).map(([k,v])=>{let cls='';if(k===q.correct)cls='correct';else if(k===ua&&!ic)cls='wrong';return`<div class="quiz-option ${cls}" style="cursor:default;pointer-events:none;"><strong>${k}.</strong> ${v}</div>`;}).join('')}<div style="background:rgba(20,184,166,0.08);border:1px solid rgba(20,184,166,0.15);border-radius:12px;padding:12px 16px;margin-top:8px;font-size:13px;color:rgba(255,255,255,0.6);"><strong>Explanation:</strong> ${q.explanation}</div></div>`;}).join('')}<button class="retry-btn" onclick="retryQuiz('${s}')"><i class="fa-solid fa-rotate-right"></i> Try Again</button></div>`;}
+    function retryQuiz(s){const c=document.getElementById('quiz-'+s);c.classList.remove('active');c.innerHTML='';const l=document.getElementById('mock-launcher-'+s);l.style.display='block';const b=l.querySelector('.start-test-btn');b.disabled=false;b.innerHTML='<i class="fa-solid fa-play"></i> Start Mock Test';}
+  </script>
+  <script type="text/javascript">function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,te',layout:google.translate.TranslateElement.InlineLayout.SIMPLE},'google_translate_element');}</script>
+  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <script src="chatbot-widget.js"></script>
+</body>
+</html>

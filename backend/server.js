@@ -387,6 +387,89 @@ app.post("/chat", async (req, res) => {
   }
 });
 
+// ═══════════════════════════════════════════════════
+//  AI MOCK TEST API
+// ═══════════════════════════════════════════════════
+
+const MOCK_TEST_PROMPT = `You are an expert exam question paper setter for Indian competitive and board exams.
+
+Generate exactly {count} multiple-choice questions (MCQs) for the following:
+- Exam: {exam}
+- Subject: {subject}
+{chapterLine}
+
+Rules:
+1. Each question must have exactly 4 options labeled A, B, C, D.
+2. Only ONE option should be correct.
+3. Questions should be at the appropriate difficulty level for the specified exam.
+4. Include a brief explanation (1-2 sentences) for why the correct answer is right.
+5. Difficulty Level: {difficultyLine}.
+6. For SSC/Inter exams, follow the AP/TS State Board syllabus.
+7. For EAMCET, follow the AP EAPCET pattern.
+8. For JEE, follow the NTA JEE Mains pattern.
+9. For POLYCET, follow the AP POLYCET pattern.
+
+IMPORTANT: Respond ONLY with a valid JSON array. No markdown, no code fences, no extra text.
+Each element must be: {"question":"...","options":{"A":"...","B":"...","C":"...","D":"..."},"correct":"A|B|C|D","explanation":"..."}`;
+
+app.post("/api/mock-test", async (req, res) => {
+  try {
+    const { exam, subject, chapter, count = 10, difficulty = "mixed" } = req.body;
+
+    if (!exam || !subject) {
+      return res.status(400).json({ error: "exam and subject are required." });
+    }
+
+    const questionCount = Math.min(Math.max(parseInt(count, 10) || 10, 5), 20);
+    const chapterLine = chapter ? `- Chapter/Topic: ${chapter}` : "- Cover various chapters from the syllabus";
+
+    let difficultyLine = "Mix difficulty: 40% easy, 40% medium, 20% hard";
+    if (difficulty === "easy") difficultyLine = "Only Easy level questions";
+    else if (difficulty === "medium") difficultyLine = "Only Medium level questions";
+    else if (difficulty === "hard") difficultyLine = "Only Hard level questions";
+
+    const prompt = MOCK_TEST_PROMPT
+      .replace("{count}", questionCount)
+      .replace("{exam}", exam)
+      .replace("{subject}", subject)
+      .replace("{chapterLine}", chapterLine)
+      .replace("{difficultyLine}", difficultyLine);
+
+    const model = genAI.getGenerativeModel({
+      model: "gemini-flash-latest",
+      generationConfig: { responseMimeType: "application/json" }
+    });
+
+    const result = await model.generateContent({
+      contents: [{ role: "user", parts: [{ text: prompt }] }],
+    });
+
+    const response = await result.response;
+    let text = response.text().trim();
+
+    // Strip markdown code fences if present
+    text = text.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "");
+
+    const questions = JSON.parse(text);
+
+    res.json({
+      exam,
+      subject,
+      chapter: chapter || "Mixed",
+      questions,
+      totalQuestions: questions.length,
+      generatedAt: new Date().toISOString(),
+    });
+
+  } catch (error) {
+    console.error("Mock Test API Error:", error.message);
+    res.status(500).json({
+      error: "Failed to generate mock test. Please try again.",
+      questions: [],
+    });
+  }
+});
+
 app.listen(5000, () => {
   console.log("✅ CareerGuide AI server running!");
   console.log("👉 Open your browser and visit: http://localhost:5000");

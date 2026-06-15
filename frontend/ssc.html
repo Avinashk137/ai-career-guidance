@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SSC (10th Class) Preparation — CareerGuide AI</title>
+  <meta name="description" content="Complete SSC 10th Class preparation — Subject-wise syllabus, important questions, previous year papers, and AI mock tests for AP/TS Board students.">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body { background: #0f0f13; color: #e0e0e0; overflow-x: hidden; }
+
+    /* ── Navbar ── */
+    .top-nav {
+      background: rgba(15, 15, 19, 0.85);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      padding: 16px 40px;
+      position: sticky; top: 0; z-index: 1000;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .top-nav a { color: #a0a0b0; text-decoration: none; font-weight: 600; font-size: 15px; transition: color 0.3s; }
+    .top-nav a:hover { color: #818cf8; }
+
+    /* ── Hero ── */
+    .page-hero {
+      position: relative;
+      padding: 80px 20px 60px;
+      text-align: center;
+      background: linear-gradient(160deg, #1a1a2e 0%, #16213e 40%, #0f3460 100%);
+      overflow: hidden;
+    }
+    .page-hero::before {
+      content: '';
+      position: absolute; top: -50%; left: -50%;
+      width: 200%; height: 200%;
+      background: radial-gradient(ellipse at 30% 50%, rgba(16,185,129,0.12) 0%, transparent 60%),
+                  radial-gradient(ellipse at 70% 50%, rgba(99,102,241,0.08) 0%, transparent 60%);
+      animation: heroGlow 8s ease-in-out infinite alternate;
+    }
+    @keyframes heroGlow {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-2%, 2%) scale(1.05); }
+    }
+    .page-hero .hero-content { position: relative; z-index: 1; }
+    .page-hero .hero-icon {
+      width: 80px; height: 80px;
+      background: linear-gradient(135deg, #10b981, #059669);
+      border-radius: 20px; display: inline-flex; align-items: center; justify-content: center;
+      margin-bottom: 24px;
+      box-shadow: 0 16px 40px rgba(16,185,129,0.3);
+    }
+    .page-hero .hero-icon i { font-size: 36px; color: white; }
+    .page-hero h1 { font-size: 48px; font-weight: 900; color: white; letter-spacing: -1px; margin-bottom: 16px; }
+    .page-hero h1 span { background: linear-gradient(90deg, #10b981, #34d399); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .page-hero p { font-size: 18px; color: rgba(255,255,255,0.65); max-width: 650px; margin: 0 auto; line-height: 1.7; }
+
+    /* ── Subject Cards ── */
+    .subjects-section { padding: 80px 20px; }
+    .subjects-section .section-label {
+      text-transform: uppercase; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #10b981; margin-bottom: 12px;
+    }
+    .subjects-section .section-heading {
+      font-size: 36px; font-weight: 800; color: white; margin-bottom: 50px;
+    }
+
+    .subject-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 32px 26px;
+      height: 100%;
+      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+    .subject-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--c1), var(--c2));
+      opacity: 0; transition: opacity 0.4s;
+    }
+    .subject-card:hover {
+      background: rgba(255,255,255,0.07);
+      border-color: rgba(255,255,255,0.14);
+      transform: translateY(-8px);
+      box-shadow: 0 24px 48px rgba(0,0,0,0.3);
+    }
+    .subject-card:hover::before { opacity: 1; }
+
+    .subject-card .card-icon {
+      width: 52px; height: 52px;
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 18px; font-size: 22px;
+    }
+    .subject-card .card-title { font-size: 20px; font-weight: 800; color: white; margin-bottom: 8px; }
+    .subject-card .card-desc { font-size: 13px; color: rgba(255,255,255,0.5); line-height: 1.6; }
+
+    /* ── Detail Panels ── */
+    .detail-view { display: none; animation: fadeSlideUp 0.5s ease forwards; }
+    .detail-view.active { display: block; }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .back-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(16,185,129,0.1);
+      border: 1px solid rgba(16,185,129,0.2);
+      color: #10b981; border-radius: 10px;
+      padding: 10px 20px; font-size: 14px; font-weight: 600;
+      cursor: pointer; transition: all 0.3s; margin-bottom: 30px;
+    }
+    .back-btn:hover { background: rgba(16,185,129,0.2); border-color: rgba(16,185,129,0.4); }
+
+    .detail-panel {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 40px;
+    }
+    .detail-panel h3 { font-size: 28px; font-weight: 800; color: white; margin-bottom: 12px; }
+    .detail-panel .detail-subtitle { font-size: 15px; color: rgba(255,255,255,0.5); margin-bottom: 32px; line-height: 1.7; }
+
+    /* ── Tabs ── */
+    .tab-nav {
+      display: flex; gap: 8px; margin-bottom: 32px; flex-wrap: wrap;
+    }
+    .tab-btn {
+      padding: 10px 22px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1);
+      background: rgba(255,255,255,0.04); color: rgba(255,255,255,0.6);
+      font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.3s;
+    }
+    .tab-btn:hover { background: rgba(255,255,255,0.08); color: white; }
+    .tab-btn.active {
+      background: rgba(16,185,129,0.15); border-color: rgba(16,185,129,0.3);
+      color: #10b981;
+    }
+
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+
+    /* ── Chapter Items ── */
+    .chapter-item {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+      transition: all 0.3s;
+    }
+    .chapter-item:hover {
+      background: rgba(255,255,255,0.06);
+      border-color: rgba(16,185,129,0.2);
+    }
+    .chapter-item h5 { font-size: 16px; font-weight: 700; color: white; margin-bottom: 6px; }
+    .chapter-item p { font-size: 13px; color: rgba(255,255,255,0.5); margin: 0; line-height: 1.6; }
+    .chapter-item .telugu { font-size: 12px; color: rgba(16,185,129,0.7); margin-top: 4px; font-style: italic; }
+
+    /* ── Question Items ── */
+    .question-item {
+      background: rgba(255,255,255,0.03);
+      border-left: 3px solid #10b981;
+      padding: 16px 20px;
+      margin-bottom: 10px;
+      border-radius: 0 12px 12px 0;
+    }
+    .question-item .q-label {
+      font-size: 11px; font-weight: 700; color: #10b981;
+      text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px;
+    }
+    .question-item p { font-size: 14px; color: rgba(255,255,255,0.8); margin: 0; line-height: 1.6; }
+
+    /* ── Mock Test ── */
+    .mock-test-launcher {
+      background: linear-gradient(135deg, rgba(16,185,129,0.1), rgba(99,102,241,0.06));
+      border: 1px solid rgba(16,185,129,0.15);
+      border-radius: 20px;
+      padding: 40px; text-align: center;
+    }
+    .mock-test-launcher h4 { font-size: 22px; font-weight: 800; color: white; margin-bottom: 10px; }
+    .mock-test-launcher p { font-size: 14px; color: rgba(255,255,255,0.5); margin-bottom: 24px; }
+    .start-test-btn {
+      padding: 14px 36px; border: none; border-radius: 14px;
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: white; font-size: 16px; font-weight: 700;
+      cursor: pointer; transition: all 0.4s;
+      box-shadow: 0 8px 24px rgba(16,185,129,0.3);
+    }
+    .start-test-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px rgba(16,185,129,0.5);
+    }
+    .start-test-btn:disabled {
+      opacity: 0.6; cursor: not-allowed; transform: none;
+      box-shadow: 0 4px 12px rgba(16,185,129,0.2);
+    }
+
+    /* ── Quiz UI ── */
+    .quiz-container { display: none; }
+    .quiz-container.active { display: block; }
+    .quiz-header {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 24px; flex-wrap: wrap; gap: 12px;
+    }
+    .quiz-timer {
+      display: flex; align-items: center; gap: 8px;
+      background: rgba(239,68,68,0.1); border: 1px solid rgba(239,68,68,0.2);
+      padding: 8px 16px; border-radius: 10px;
+      color: #ef4444; font-weight: 700; font-size: 15px;
+    }
+    .quiz-progress {
+      font-size: 14px; color: rgba(255,255,255,0.6); font-weight: 600;
+    }
+    .quiz-question {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px; padding: 28px; margin-bottom: 20px;
+    }
+    .quiz-question h5 { font-size: 17px; font-weight: 700; color: white; margin-bottom: 20px; line-height: 1.6; }
+    .quiz-option {
+      display: block; width: 100%;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px; padding: 14px 20px;
+      margin-bottom: 10px; color: rgba(255,255,255,0.8);
+      font-size: 15px; font-weight: 500;
+      cursor: pointer; transition: all 0.3s; text-align: left;
+    }
+    .quiz-option:hover {
+      background: rgba(16,185,129,0.1);
+      border-color: rgba(16,185,129,0.3);
+    }
+    .quiz-option.selected {
+      background: rgba(16,185,129,0.15);
+      border-color: #10b981; color: white;
+    }
+    .quiz-option.correct {
+      background: rgba(16,185,129,0.2);
+      border-color: #10b981; color: #10b981;
+    }
+    .quiz-option.wrong {
+      background: rgba(239,68,68,0.15);
+      border-color: #ef4444; color: #ef4444;
+    }
+    .quiz-explanation {
+      background: rgba(99,102,241,0.08);
+      border: 1px solid rgba(99,102,241,0.15);
+      border-radius: 12px; padding: 16px 20px;
+      margin-top: 12px; font-size: 14px;
+      color: rgba(255,255,255,0.7); line-height: 1.6;
+      display: none;
+    }
+    .quiz-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 20px; }
+    .quiz-nav-btn {
+      padding: 12px 28px; border-radius: 12px; border: none;
+      font-size: 15px; font-weight: 700; cursor: pointer; transition: all 0.3s;
+    }
+    .quiz-nav-btn.prev { background: rgba(255,255,255,0.08); color: white; }
+    .quiz-nav-btn.next { background: linear-gradient(135deg, #10b981, #059669); color: white; }
+    .quiz-nav-btn:hover { transform: translateY(-2px); }
+
+    /* ── Score Card ── */
+    .score-card {
+      text-align: center;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px; padding: 50px 30px;
+    }
+    .score-card .score-circle {
+      width: 140px; height: 140px;
+      border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 42px; font-weight: 900; color: white;
+      margin-bottom: 24px;
+    }
+    .score-card h3 { font-size: 28px; font-weight: 800; color: white; margin-bottom: 8px; }
+    .score-card p { font-size: 16px; color: rgba(255,255,255,0.5); }
+    .retry-btn {
+      margin-top: 24px;
+      padding: 14px 36px; border: none; border-radius: 14px;
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: white; font-size: 16px; font-weight: 700;
+      cursor: pointer; transition: all 0.4s;
+    }
+
+    /* ── Previous Papers ── */
+    .paper-item {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px; padding: 20px 24px;
+      margin-bottom: 12px; display: flex;
+      align-items: center; justify-content: space-between;
+      transition: all 0.3s;
+    }
+    .paper-item:hover { background: rgba(255,255,255,0.06); }
+    .paper-item .paper-info h5 { font-size: 15px; font-weight: 700; color: white; margin-bottom: 4px; }
+    .paper-item .paper-info p { font-size: 13px; color: rgba(255,255,255,0.4); margin: 0; }
+    .paper-download {
+      padding: 8px 18px; border-radius: 10px; border: 1px solid rgba(16,185,129,0.3);
+      background: rgba(16,185,129,0.1); color: #10b981;
+      font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.3s;
+      text-decoration: none;
+    }
+    .paper-download:hover { background: rgba(16,185,129,0.2); color: #34d399; }
+
+    /* ── Footer ── */
+    .site-footer {
+      background: rgba(0,0,0,0.4);
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding: 24px 20px; text-align: center;
+      color: rgba(255,255,255,0.35); font-size: 14px;
+    }
+
+    /* ── Responsive ── */
+    @media(max-width:768px) {
+      .page-hero h1 { font-size: 32px; }
+      .subjects-section .section-heading { font-size: 28px; }
+      .detail-panel { padding: 24px; }
+      .top-nav { padding: 14px 20px; }
+      .tab-nav { gap: 6px; }
+      .tab-btn { padding: 8px 14px; font-size: 12px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="top-nav">
+    <a href="Index.html"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+    <div id="google_translate_element"></div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="page-hero">
+    <div class="hero-content">
+      <div class="hero-icon">
+        <i class="fa-solid fa-school"></i>
+      </div>
+      <h1>SSC <span>10th Class</span> Preparation</h1>
+      <p>Complete study material for AP/TS SSC Board — Subject-wise syllabus, important questions, previous year papers, and AI-powered mock tests.</p>
+    </div>
+  </header>
+
+  <!-- Subject Cards Grid -->
+  <section class="subjects-section" id="subjectsGrid">
+    <div class="container">
+      <p class="section-label">Choose a Subject</p>
+      <h2 class="section-heading">All Subjects — Class 10</h2>
+
+      <div class="row g-4">
+
+        <div class="col-md-4 col-lg-3">
+          <div class="subject-card" style="--c1:#10b981;--c2:#059669;" onclick="showSubject('telugu')">
+            <div class="card-icon" style="background:rgba(16,185,129,0.15);color:#10b981;">
+              <i class="fa-solid fa-language"></i>
+            </div>
+            <h4 class="card-title">Telugu</h4>
+            <p class="card-desc">తెలుగు — Prose, Poetry, Grammar & Essay Writing</p>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <div class="subject-card" style="--c1:#f59e0b;--c2:#d97706;" onclick="showSubject('hindi')">
+            <div class="card-icon" style="background:rgba(245,158,11,0.15);color:#f59e0b;">
+              <i class="fa-solid fa-om"></i>
+            </div>
+            <h4 class="card-title">Hindi</h4>
+            <p class="card-desc">हिन्दी — Gadya, Padya, Vyakaran & Nibandh</p>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <div class="subject-card" style="--c1:#3b82f6;--c2:#2563eb;" onclick="showSubject('english')">
+            <div class="card-icon" style="background:rgba(59,130,246,0.15);color:#3b82f6;">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+            <h4 class="card-title">English</h4>
+            <p class="card-desc">Prose, Poetry, Grammar, Comprehension & Writing</p>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <div class="subject-card" style="--c1:#8b5cf6;--c2:#7c3aed;" onclick="showSubject('maths')">
+            <div class="card-icon" style="background:rgba(139,92,246,0.15);color:#8b5cf6;">
+              <i class="fa-solid fa-square-root-variable"></i>
+            </div>
+            <h4 class="card-title">Mathematics</h4>
+            <p class="card-desc">గణితం — Algebra, Geometry, Trigonometry & Statistics</p>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <div class="subject-card" style="--c1:#ef4444;--c2:#dc2626;" onclick="showSubject('physics')">
+            <div class="card-icon" style="background:rgba(239,68,68,0.15);color:#ef4444;">
+              <i class="fa-solid fa-atom"></i>
+            </div>
+            <h4 class="card-title">Physical Science</h4>
+            <p class="card-desc">భౌతిక శాస్త్రం — Heat, Light, Electricity & Magnetism</p>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <div class="subject-card" style="--c1:#ec4899;--c2:#db2777;" onclick="showSubject('biology')">
+            <div class="card-icon" style="background:rgba(236,72,153,0.15);color:#ec4899;">
+              <i class="fa-solid fa-dna"></i>
+            </div>
+            <h4 class="card-title">Biology</h4>
+            <p class="card-desc">జీవ శాస్త్రం — Life Processes, Genetics & Ecology</p>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <div class="subject-card" style="--c1:#06b6d4;--c2:#0891b2;" onclick="showSubject('social')">
+            <div class="card-icon" style="background:rgba(6,182,212,0.15);color:#06b6d4;">
+              <i class="fa-solid fa-earth-asia"></i>
+            </div>
+            <h4 class="card-title">Social Studies</h4>
+            <p class="card-desc">సాంఘిక శాస్త్రం — History, Geography, Civics & Economics</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Detail Views Container -->
+  <section class="subjects-section" style="padding-top: 0;">
+    <div class="container" id="detailContainer">
+
+      <!-- ═══ TELUGU ═══ -->
+      <div class="detail-view" id="detail-telugu">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back to Subjects</button>
+        <div class="detail-panel">
+          <h3>📖 Telugu (తెలుగు)</h3>
+          <p class="detail-subtitle">AP/TS SSC Board — Complete syllabus, important questions, and previous papers for Telugu.</p>
+
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'telugu-syllabus')">Syllabus</button>
+            <button class="tab-btn" onclick="switchTab(this,'telugu-questions')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'telugu-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'telugu-mock')">🧠 AI Mock Test</button>
+          </div>
+
+          <div class="tab-content active" id="telugu-syllabus">
+            <div class="chapter-item"><h5>1. గద్య భాగం (Prose)</h5><p>Prose lessons covering moral stories, biographies, and social themes from the textbook.</p><div class="telugu">పాఠ్య పుస్తకంలోని గద్య పాఠాలు</div></div>
+            <div class="chapter-item"><h5>2. పద్య భాగం (Poetry)</h5><p>Classical and modern Telugu poetry — Padyalu, meanings, and literary appreciation.</p><div class="telugu">పద్యాలు, భావాలు మరియు సాహిత్య విశ్లేషణ</div></div>
+            <div class="chapter-item"><h5>3. వ్యాకరణం (Grammar)</h5><p>Sandhulu, Samasalu, Alankaralu, Chandassu, Vibhaktulu, and Kriya Padalu.</p><div class="telugu">సంధులు, సమాసాలు, అలంకారాలు, ఛందస్సు</div></div>
+            <div class="chapter-item"><h5>4. వ్యాసాలు (Essays)</h5><p>Important essay topics — Environment, Technology, Education, Indian Culture.</p><div class="telugu">ముఖ్యమైన వ్యాస అంశాలు</div></div>
+            <div class="chapter-item"><h5>5. లేఖ రచన (Letter Writing)</h5><p>Formal and informal letter writing with proper Telugu format.</p><div class="telugu">అధికారిక మరియు అనధికారిక లేఖలు</div></div>
+          </div>
+
+          <div class="tab-content" id="telugu-questions">
+            <div class="question-item"><div class="q-label">2 Marks</div><p>సంధి విడదీయండి: "దేవాలయం" — దేవ + ఆలయం (సవర్ణదీర్ఘ సంధి)</p></div>
+            <div class="question-item"><div class="q-label">2 Marks</div><p>కింది పద్యానికి ప్రతిపదార్థం రాయండి — Write word-by-word meaning for the given verse.</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>కింది సమాసాలను విగ్రహవాక్యాలతో రాయండి — Write compound words with their expanded forms.</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>కింది గద్య భాగం సారాంశం రాయండి — Summarize the given prose passage.</p></div>
+            <div class="question-item"><div class="q-label">Essay</div><p>"పర్యావరణ పరిరక్షణ" అనే అంశంపై వ్యాసం రాయండి — Write an essay on Environment Protection.</p></div>
+            <div class="question-item"><div class="q-label">Essay</div><p>"భారతీయ సంస్కృతి" — Write an essay on Indian Culture and its importance.</p></div>
+          </div>
+
+          <div class="tab-content" id="telugu-papers">
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Telugu Paper — March 2024</h5><p>AP Board — Full question paper with all sections</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Telugu Paper — March 2023</h5><p>AP Board — Previous year question paper</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Telugu Paper — June 2023</h5><p>AP Board — Supplementary exam paper</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+          </div>
+
+          <div class="tab-content" id="telugu-mock">
+            <div class="mock-test-launcher" id="mock-launcher-telugu">
+              <h4>🧠 AI Mock Test — Telugu</h4>
+              <p>10 AI-generated MCQs based on AP/TS SSC Telugu syllabus. Test your knowledge!</p>
+              
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option>
+                  <option value="10" selected>10 Questions</option>
+                  <option value="15">15 Questions</option>
+                  <option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option>
+                  <option value="easy">Easy</option>
+                  <option value="medium">Medium</option>
+                  <option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('SSC','Telugu','telugu')">
+                <i class="fa-solid fa-play"></i> Start Mock Test
+              </button>
+            </div>
+            <div class="quiz-container" id="quiz-telugu"></div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ═══ HINDI ═══ -->
+      <div class="detail-view" id="detail-hindi">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back to Subjects</button>
+        <div class="detail-panel">
+          <h3>📖 Hindi (हिन्दी)</h3>
+          <p class="detail-subtitle">AP/TS SSC Board — Complete syllabus, important questions, and previous papers for Hindi.</p>
+
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'hindi-syllabus')">Syllabus</button>
+            <button class="tab-btn" onclick="switchTab(this,'hindi-questions')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'hindi-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'hindi-mock')">🧠 AI Mock Test</button>
+          </div>
+
+          <div class="tab-content active" id="hindi-syllabus">
+            <div class="chapter-item"><h5>1. गद्य खंड (Prose)</h5><p>Gadya Paath — Stories and essays from the Hindi textbook covering social and moral themes.</p></div>
+            <div class="chapter-item"><h5>2. पद्य खंड (Poetry)</h5><p>Padya Paath — Hindi poems with meanings, rasa, and literary devices.</p></div>
+            <div class="chapter-item"><h5>3. व्याकरण (Grammar)</h5><p>Sandhi, Samas, Upsarg, Pratyay, Vakya Shuddhi, Muhavare, Lokoktiyan.</p></div>
+            <div class="chapter-item"><h5>4. निबंध (Essay)</h5><p>Important essay topics — Swachh Bharat, Digital India, My Favorite Leader, etc.</p></div>
+            <div class="chapter-item"><h5>5. पत्र लेखन (Letter Writing)</h5><p>Formal (Aupcharik) and Informal (Anaupcharik) letter writing.</p></div>
+          </div>
+
+          <div class="tab-content" id="hindi-questions">
+            <div class="question-item"><div class="q-label">2 Marks</div><p>संधि विच्छेद करें: "विद्यालय" = विद्या + आलय</p></div>
+            <div class="question-item"><div class="q-label">2 Marks</div><p>निम्नलिखित मुहावरे का अर्थ लिखें: "आँखों का तारा"</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>निम्नलिखित गद्यांश का सारांश लिखें — Summarize the given prose passage.</p></div>
+            <div class="question-item"><div class="q-label">Essay</div><p>"स्वच्छ भारत अभियान" पर निबंध लिखें — Write an essay on Swachh Bharat Mission.</p></div>
+          </div>
+
+          <div class="tab-content" id="hindi-papers">
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Hindi Paper — March 2024</h5><p>AP Board — Full question paper</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Hindi Paper — March 2023</h5><p>AP Board — Previous year</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+          </div>
+
+          <div class="tab-content" id="hindi-mock">
+            <div class="mock-test-launcher" id="mock-launcher-hindi">
+              <h4>🧠 AI Mock Test — Hindi</h4>
+              <p>10 AI-generated MCQs based on AP/TS SSC Hindi syllabus.</p>
+              
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option>
+                  <option value="10" selected>10 Questions</option>
+                  <option value="15">15 Questions</option>
+                  <option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option>
+                  <option value="easy">Easy</option>
+                  <option value="medium">Medium</option>
+                  <option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('SSC','Hindi','hindi')">
+                <i class="fa-solid fa-play"></i> Start Mock Test
+              </button>
+            </div>
+            <div class="quiz-container" id="quiz-hindi"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══ ENGLISH ═══ -->
+      <div class="detail-view" id="detail-english">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back to Subjects</button>
+        <div class="detail-panel">
+          <h3>📖 English</h3>
+          <p class="detail-subtitle">AP/TS SSC Board — Complete syllabus, important questions, and previous papers for English.</p>
+
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'english-syllabus')">Syllabus</button>
+            <button class="tab-btn" onclick="switchTab(this,'english-questions')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'english-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'english-mock')">🧠 AI Mock Test</button>
+          </div>
+
+          <div class="tab-content active" id="english-syllabus">
+            <div class="chapter-item"><h5>1. Reading Comprehension</h5><p>Unseen passages — Factual, literary, and discursive. Practice extracting main ideas and answering inference questions.</p></div>
+            <div class="chapter-item"><h5>2. Prose — Textbook Lessons</h5><p>Lessons covering themes of honesty, courage, environment, science, and Indian heritage.</p><div class="telugu">గద్య పాఠాలు — నిజాయితీ, ధైర్యం, పర్యావరణం</div></div>
+            <div class="chapter-item"><h5>3. Poetry</h5><p>Poems from the textbook — Rhyme scheme, figures of speech, central theme, and appreciation.</p></div>
+            <div class="chapter-item"><h5>4. Grammar</h5><p>Tenses, Voice (Active/Passive), Reported Speech, Prepositions, Articles, Degrees of Comparison, Conjunctions.</p></div>
+            <div class="chapter-item"><h5>5. Vocabulary</h5><p>Synonyms, Antonyms, One-word substitutions, Phrasal verbs, Idioms.</p></div>
+            <div class="chapter-item"><h5>6. Creative Writing</h5><p>Essay writing, Letter writing (formal/informal), Story writing, Paragraph writing, Diary entry.</p></div>
+          </div>
+
+          <div class="tab-content" id="english-questions">
+            <div class="question-item"><div class="q-label">Grammar — 2M</div><p>Change the voice: "The teacher is teaching the lesson." → "The lesson is being taught by the teacher."</p></div>
+            <div class="question-item"><div class="q-label">Grammar — 2M</div><p>Change into reported speech: He said, "I am going to school."</p></div>
+            <div class="question-item"><div class="q-label">Grammar — 2M</div><p>Fill in the blanks with correct prepositions: She is fond ___ music. (of)</p></div>
+            <div class="question-item"><div class="q-label">Comprehension — 4M</div><p>Read the following passage and answer the questions: (Unseen passage based on science/environment)</p></div>
+            <div class="question-item"><div class="q-label">Essay — 8M</div><p>Write an essay on "The Importance of Education in Rural India."</p></div>
+            <div class="question-item"><div class="q-label">Letter — 5M</div><p>Write a letter to the Headmaster requesting leave for 3 days due to illness.</p></div>
+          </div>
+
+          <div class="tab-content" id="english-papers">
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC English Paper — March 2024</h5><p>AP Board — Full question paper</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC English Paper — March 2023</h5><p>AP Board — Previous year</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+          </div>
+
+          <div class="tab-content" id="english-mock">
+            <div class="mock-test-launcher" id="mock-launcher-english">
+              <h4>🧠 AI Mock Test — English</h4>
+              <p>10 AI-generated MCQs on English Grammar, Vocabulary, and Comprehension.</p>
+              
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option>
+                  <option value="10" selected>10 Questions</option>
+                  <option value="15">15 Questions</option>
+                  <option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option>
+                  <option value="easy">Easy</option>
+                  <option value="medium">Medium</option>
+                  <option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('SSC','English','english')">
+                <i class="fa-solid fa-play"></i> Start Mock Test
+              </button>
+            </div>
+            <div class="quiz-container" id="quiz-english"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══ MATHEMATICS ═══ -->
+      <div class="detail-view" id="detail-maths">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back to Subjects</button>
+        <div class="detail-panel">
+          <h3>📐 Mathematics (గణితం)</h3>
+          <p class="detail-subtitle">AP/TS SSC Board — Complete syllabus, important questions, and previous papers for Mathematics.</p>
+
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'maths-syllabus')">Syllabus</button>
+            <button class="tab-btn" onclick="switchTab(this,'maths-questions')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'maths-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'maths-mock')">🧠 AI Mock Test</button>
+          </div>
+
+          <div class="tab-content active" id="maths-syllabus">
+            <div class="chapter-item"><h5>1. Real Numbers (వాస్తవ సంఖ్యలు)</h5><p>Euclid's Division Lemma, Fundamental Theorem of Arithmetic, Irrational numbers, Decimal expansions.</p></div>
+            <div class="chapter-item"><h5>2. Sets (సమితులు)</h5><p>Types of sets, Venn diagrams, Operations on sets, Cardinal number.</p></div>
+            <div class="chapter-item"><h5>3. Polynomials (బహుపదులు)</h5><p>Zeroes of polynomials, Relationship between zeroes and coefficients, Division algorithm.</p></div>
+            <div class="chapter-item"><h5>4. Pair of Linear Equations (రేఖీయ సమీకరణాల జత)</h5><p>Graphical method, Substitution, Elimination, Cross-multiplication methods.</p></div>
+            <div class="chapter-item"><h5>5. Quadratic Equations (వర్గ సమీకరణాలు)</h5><p>Factorization, Completing the square, Quadratic formula, Nature of roots.</p></div>
+            <div class="chapter-item"><h5>6. Progressions (శ్రేఢులు)</h5><p>Arithmetic Progressions — nth term, Sum of n terms. Geometric Progressions basics.</p></div>
+            <div class="chapter-item"><h5>7. Coordinate Geometry (నిరూపక రేఖాగణితం)</h5><p>Distance formula, Section formula, Area of triangle, Collinearity.</p></div>
+            <div class="chapter-item"><h5>8. Similar Triangles (సరూప త్రిభుజాలు)</h5><p>BPT, Criteria for similarity, Pythagoras theorem, Areas of similar triangles.</p></div>
+            <div class="chapter-item"><h5>9. Tangents & Secants (స్పర్శరేఖలు)</h5><p>Tangent to a circle, Number of tangents, Length of tangent from external point.</p></div>
+            <div class="chapter-item"><h5>10. Mensuration (క్షేత్రమితి)</h5><p>Surface areas and volumes of cylinder, cone, sphere, frustum. Combination of solids.</p></div>
+            <div class="chapter-item"><h5>11. Trigonometry (త్రికోణమితి)</h5><p>Ratios, Complementary angles, Identities, Heights and Distances.</p></div>
+            <div class="chapter-item"><h5>12. Applications of Trigonometry</h5><p>Heights and distances problems — Angle of elevation and depression.</p></div>
+            <div class="chapter-item"><h5>13. Probability (సంభావ్యత)</h5><p>Classical probability, Simple events, Complementary events, Problems.</p></div>
+            <div class="chapter-item"><h5>14. Statistics (సాంఖ్యక శాస్త్రం)</h5><p>Mean, Median, Mode of grouped data. Ogive curves.</p></div>
+          </div>
+
+          <div class="tab-content" id="maths-questions">
+            <div class="question-item"><div class="q-label">2 Marks</div><p>Find the HCF of 12, 15 and 21 using Euclid's Division algorithm.</p></div>
+            <div class="question-item"><div class="q-label">2 Marks</div><p>If sin A = 3/5, find cos A and tan A.</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>Solve the pair of linear equations: 2x + 3y = 11 and 2x − 4y = −24 by substitution method.</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>Find the roots of the quadratic equation x² − 7x + 10 = 0 by factorization.</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>A tower is 30m high. Find the angle of elevation from a point 30m away from its base. (tan θ = 1, θ = 45°)</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>Find the area of a triangle whose vertices are (1, 2), (4, 6), (7, 2) using coordinate geometry formula.</p></div>
+            <div class="question-item"><div class="q-label">Essay — 8M</div><p>State and prove Basic Proportionality Theorem (BPT / Thales Theorem).</p></div>
+            <div class="question-item"><div class="q-label">Essay — 8M</div><p>State and prove Pythagoras theorem. Also verify with a right triangle of sides 3, 4, 5.</p></div>
+          </div>
+
+          <div class="tab-content" id="maths-papers">
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Mathematics Paper 1 — March 2024</h5><p>AP Board — Algebra, Trigonometry, Statistics</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Mathematics Paper 2 — March 2024</h5><p>AP Board — Geometry, Mensuration</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Mathematics Paper 1 — March 2023</h5><p>AP Board — Previous year</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+          </div>
+
+          <div class="tab-content" id="maths-mock">
+            <div class="mock-test-launcher" id="mock-launcher-maths">
+              <h4>🧠 AI Mock Test — Mathematics</h4>
+              <p>10 AI-generated MCQs covering Algebra, Geometry, Trigonometry & more.</p>
+              
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option>
+                  <option value="10" selected>10 Questions</option>
+                  <option value="15">15 Questions</option>
+                  <option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option>
+                  <option value="easy">Easy</option>
+                  <option value="medium">Medium</option>
+                  <option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('SSC','Mathematics','maths')">
+                <i class="fa-solid fa-play"></i> Start Mock Test
+              </button>
+            </div>
+            <div class="quiz-container" id="quiz-maths"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══ PHYSICAL SCIENCE ═══ -->
+      <div class="detail-view" id="detail-physics">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back to Subjects</button>
+        <div class="detail-panel">
+          <h3>⚡ Physical Science (భౌతిక శాస్త్రం)</h3>
+          <p class="detail-subtitle">AP/TS SSC Board — Syllabus, important questions, and previous papers for Physical Science.</p>
+
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'physics-syllabus')">Syllabus</button>
+            <button class="tab-btn" onclick="switchTab(this,'physics-questions')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'physics-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'physics-mock')">🧠 AI Mock Test</button>
+          </div>
+
+          <div class="tab-content active" id="physics-syllabus">
+            <div class="chapter-item"><h5>1. Heat (ఉష్ణం)</h5><p>Specific heat, Anomalous expansion of water, Change of state, Humidity.</p></div>
+            <div class="chapter-item"><h5>2. Acids, Bases & Salts (ఆమ్లాలు, క్షారాలు, లవణాలు)</h5><p>pH scale, Indicators, Neutralization, Preparation of salts.</p></div>
+            <div class="chapter-item"><h5>3. Refraction of Light (కాంతి వక్రీభవనం)</h5><p>Snell's law, Refractive index, Lenses, Lens formula, Power of lens.</p></div>
+            <div class="chapter-item"><h5>4. Chemical Reactions (రసాయన చర్యలు)</h5><p>Types of reactions, Balancing equations, Oxidation-Reduction, Corrosion.</p></div>
+            <div class="chapter-item"><h5>5. Human Eye (మానవ నేత్రం)</h5><p>Structure, Defects (Myopia, Hypermetropia), Corrections, Dispersion, Rainbow.</p></div>
+            <div class="chapter-item"><h5>6. Structure of Atom (పరమాణు నిర్మాణం)</h5><p>Bohr's model, Electron configuration, Quantum numbers basics.</p></div>
+            <div class="chapter-item"><h5>7. Classification of Elements (మూలకాల వర్గీకరణ)</h5><p>Modern periodic table, Periods, Groups, Properties trends.</p></div>
+            <div class="chapter-item"><h5>8. Chemical Bonding (రసాయన బంధం)</h5><p>Ionic bonds, Covalent bonds, Properties of compounds.</p></div>
+            <div class="chapter-item"><h5>9. Electric Current (విద్యుత్ ప్రవాహం)</h5><p>Ohm's law, Resistance, Series and parallel circuits, Electric power.</p></div>
+            <div class="chapter-item"><h5>10. Electromagnetism (విద్యుదయస్కాంతత్వం)</h5><p>Magnetic field due to current, Faraday's law, Electric motor, Generator.</p></div>
+            <div class="chapter-item"><h5>11. Metallurgy (లోహ శాస్త్రం)</h5><p>Extraction of metals, Reactivity series, Alloys, Corrosion prevention.</p></div>
+            <div class="chapter-item"><h5>12. Carbon & its Compounds (కార్బన్)</h5><p>Bonding in carbon, Hydrocarbons, Functional groups, Soaps & Detergents.</p></div>
+          </div>
+
+          <div class="tab-content" id="physics-questions">
+            <div class="question-item"><div class="q-label">2 Marks</div><p>State Ohm's Law. Write its mathematical expression. (V = IR)</p></div>
+            <div class="question-item"><div class="q-label">2 Marks</div><p>What is the pH value of acids, bases, and neutral solutions?</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>Explain Snell's Law of refraction with a neat diagram.</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>Draw a neat diagram of electric motor and explain its working principle.</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>Explain the defects of human eye — Myopia and Hypermetropia. How are they corrected?</p></div>
+            <div class="question-item"><div class="q-label">Essay</div><p>Explain the Modern Periodic Table. How do properties change along periods and groups?</p></div>
+          </div>
+
+          <div class="tab-content" id="physics-papers">
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Physical Science Paper — March 2024</h5><p>AP Board — Full question paper</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Physical Science Paper — March 2023</h5><p>AP Board — Previous year</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+          </div>
+
+          <div class="tab-content" id="physics-mock">
+            <div class="mock-test-launcher" id="mock-launcher-physics">
+              <h4>🧠 AI Mock Test — Physical Science</h4>
+              <p>10 AI-generated MCQs covering Physics and Chemistry topics from SSC syllabus.</p>
+              
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option>
+                  <option value="10" selected>10 Questions</option>
+                  <option value="15">15 Questions</option>
+                  <option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option>
+                  <option value="easy">Easy</option>
+                  <option value="medium">Medium</option>
+                  <option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('SSC','Physical Science','physics')">
+                <i class="fa-solid fa-play"></i> Start Mock Test
+              </button>
+            </div>
+            <div class="quiz-container" id="quiz-physics"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══ BIOLOGY ═══ -->
+      <div class="detail-view" id="detail-biology">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back to Subjects</button>
+        <div class="detail-panel">
+          <h3>🧬 Biology (జీవ శాస్త్రం)</h3>
+          <p class="detail-subtitle">AP/TS SSC Board — Syllabus, important questions, and previous papers for Biology / Natural Science.</p>
+
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'biology-syllabus')">Syllabus</button>
+            <button class="tab-btn" onclick="switchTab(this,'biology-questions')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'biology-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'biology-mock')">🧠 AI Mock Test</button>
+          </div>
+
+          <div class="tab-content active" id="biology-syllabus">
+            <div class="chapter-item"><h5>1. Nutrition (పోషణ)</h5><p>Autotrophic & Heterotrophic nutrition, Photosynthesis, Human digestive system.</p></div>
+            <div class="chapter-item"><h5>2. Respiration (శ్వాసక్రియ)</h5><p>Aerobic & anaerobic respiration, Human respiratory system, Gas exchange.</p></div>
+            <div class="chapter-item"><h5>3. Transportation (రవాణా)</h5><p>Blood circulation, Heart structure, Blood vessels, Transportation in plants.</p></div>
+            <div class="chapter-item"><h5>4. Excretion (విసర్జన)</h5><p>Human excretory system, Nephron structure, Dialysis, Plant excretion.</p></div>
+            <div class="chapter-item"><h5>5. Control & Coordination (నియంత్రణ)</h5><p>Nervous system, Reflex arc, Hormones, Endocrine glands, Plant hormones.</p></div>
+            <div class="chapter-item"><h5>6. Reproduction (ప్రత్యుత్పత్తి)</h5><p>Asexual reproduction, Sexual reproduction in plants and humans, Menstrual cycle.</p></div>
+            <div class="chapter-item"><h5>7. Heredity (వంశపారంపర్యం)</h5><p>Mendel's laws, Dominant & Recessive traits, DNA structure basics, Sex determination.</p></div>
+            <div class="chapter-item"><h5>8. Evolution (పరిణామం)</h5><p>Origin of life, Darwin's theory, Natural selection, Homologous & Analogous organs.</p></div>
+            <div class="chapter-item"><h5>9. Our Environment (మన పర్యావరణం)</h5><p>Ecosystems, Food chains, Food webs, Ozone depletion, Biodegradable waste.</p></div>
+            <div class="chapter-item"><h5>10. Natural Resources (ప్రకృతి వనరులు)</h5><p>Conservation of forests, Wildlife, Water harvesting, Coal and petroleum management.</p></div>
+          </div>
+
+          <div class="tab-content" id="biology-questions">
+            <div class="question-item"><div class="q-label">2 Marks</div><p>What is photosynthesis? Write the chemical equation. (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂)</p></div>
+            <div class="question-item"><div class="q-label">2 Marks</div><p>Differentiate between arteries and veins.</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>Draw a neat diagram of the human heart and label all four chambers.</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>Explain Mendel's monohybrid cross experiment with pea plants.</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>Draw the structure of nephron and explain the process of urine formation.</p></div>
+            <div class="question-item"><div class="q-label">Essay</div><p>Explain the human digestive system with a neat labelled diagram. Describe the role of each organ.</p></div>
+          </div>
+
+          <div class="tab-content" id="biology-papers">
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Biology Paper — March 2024</h5><p>AP Board — Full question paper</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Biology Paper — March 2023</h5><p>AP Board — Previous year</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+          </div>
+
+          <div class="tab-content" id="biology-mock">
+            <div class="mock-test-launcher" id="mock-launcher-biology">
+              <h4>🧠 AI Mock Test — Biology</h4>
+              <p>10 AI-generated MCQs covering Life Processes, Genetics, Ecology & more.</p>
+              
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option>
+                  <option value="10" selected>10 Questions</option>
+                  <option value="15">15 Questions</option>
+                  <option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option>
+                  <option value="easy">Easy</option>
+                  <option value="medium">Medium</option>
+                  <option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('SSC','Biology','biology')">
+                <i class="fa-solid fa-play"></i> Start Mock Test
+              </button>
+            </div>
+            <div class="quiz-container" id="quiz-biology"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══ SOCIAL STUDIES ═══ -->
+      <div class="detail-view" id="detail-social">
+        <button class="back-btn" onclick="hideSubject()"><i class="fa-solid fa-arrow-left"></i> Back to Subjects</button>
+        <div class="detail-panel">
+          <h3>🌍 Social Studies (సాంఘిక శాస్త్రం)</h3>
+          <p class="detail-subtitle">AP/TS SSC Board — History, Geography, Civics & Economics syllabus, questions, and papers.</p>
+
+          <div class="tab-nav">
+            <button class="tab-btn active" onclick="switchTab(this,'social-syllabus')">Syllabus</button>
+            <button class="tab-btn" onclick="switchTab(this,'social-questions')">Important Questions</button>
+            <button class="tab-btn" onclick="switchTab(this,'social-papers')">Previous Papers</button>
+            <button class="tab-btn" onclick="switchTab(this,'social-mock')">🧠 AI Mock Test</button>
+          </div>
+
+          <div class="tab-content active" id="social-syllabus">
+            <h5 style="color:#06b6d4;font-weight:700;margin-bottom:16px;font-size:14px;text-transform:uppercase;letter-spacing:1px;">History (చరిత్ర)</h5>
+            <div class="chapter-item"><h5>1. Indian National Movement</h5><p>Non-cooperation, Civil Disobedience, Quit India movement, Role of leaders.</p><div class="telugu">భారత జాతీయ ఉద్యమం</div></div>
+            <div class="chapter-item"><h5>2. World Wars</h5><p>Causes and effects of WWI and WWII, League of Nations, UNO formation.</p></div>
+            <div class="chapter-item"><h5>3. National Integration & Secularism</h5><p>Unity in diversity, Communal harmony, Secular state.</p></div>
+
+            <h5 style="color:#10b981;font-weight:700;margin:24px 0 16px;font-size:14px;text-transform:uppercase;letter-spacing:1px;">Geography (భూగోళ శాస్త్రం)</h5>
+            <div class="chapter-item"><h5>4. Climate of India</h5><p>Seasons, Monsoons, Factors affecting climate, Climate regions.</p><div class="telugu">భారతదేశ వాతావరణం</div></div>
+            <div class="chapter-item"><h5>5. Natural Resources</h5><p>Minerals, Soils, Water resources, Forest resources of India.</p></div>
+            <div class="chapter-item"><h5>6. Population & Urbanization</h5><p>Population distribution, Density, Migration, Problems of urbanization.</p></div>
+
+            <h5 style="color:#f59e0b;font-weight:700;margin:24px 0 16px;font-size:14px;text-transform:uppercase;letter-spacing:1px;">Civics & Economics</h5>
+            <div class="chapter-item"><h5>7. Indian Constitution</h5><p>Fundamental Rights, Directive Principles, Preamble, Amendment process.</p><div class="telugu">భారత రాజ్యాంగం</div></div>
+            <div class="chapter-item"><h5>8. Democracy & Government</h5><p>Parliament, State Legislature, Judiciary, Local self-government.</p></div>
+            <div class="chapter-item"><h5>9. Economy & Development</h5><p>Sectors of economy, Poverty, Globalization, Consumer rights.</p></div>
+          </div>
+
+          <div class="tab-content" id="social-questions">
+            <div class="question-item"><div class="q-label">2 Marks</div><p>What are the Fundamental Rights mentioned in the Indian Constitution? Name any four.</p></div>
+            <div class="question-item"><div class="q-label">2 Marks</div><p>What is the significance of the Quit India Movement (1942)?</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>Explain the causes and effects of the Non-Cooperation Movement led by Mahatma Gandhi.</p></div>
+            <div class="question-item"><div class="q-label">4 Marks</div><p>Describe the monsoon mechanism in India with the help of a map.</p></div>
+            <div class="question-item"><div class="q-label">Essay</div><p>Explain the three tiers of the Indian government — Legislature, Executive, and Judiciary — with examples.</p></div>
+          </div>
+
+          <div class="tab-content" id="social-papers">
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Social Paper 1 — March 2024</h5><p>AP Board — History & Civics</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info"><h5>SSC Social Paper 2 — March 2024</h5><p>AP Board — Geography & Economics</p></div>
+              <a href="https://www.bse.ap.gov.in/" target="_blank" class="paper-download"><i class="fa-solid fa-download"></i> View</a>
+            </div>
+          </div>
+
+          <div class="tab-content" id="social-mock">
+            <div class="mock-test-launcher" id="mock-launcher-social">
+              <h4>🧠 AI Mock Test — Social Studies</h4>
+              <p>10 AI-generated MCQs covering History, Geography, Civics & Economics.</p>
+              
+              <div class="mock-test-options" style="display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+                <select class="mock-count-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="5">5 Questions</option>
+                  <option value="10" selected>10 Questions</option>
+                  <option value="15">15 Questions</option>
+                  <option value="20">20 Questions</option>
+                </select>
+                <select class="mock-diff-select" style="background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);color:white;padding:10px 16px;border-radius:10px;outline:none;cursor:pointer;">
+                  <option value="mixed" selected>Mixed Difficulty</option>
+                  <option value="easy">Easy</option>
+                  <option value="medium">Medium</option>
+                  <option value="hard">Hard</option>
+                </select>
+              </div>
+              <button class="start-test-btn" onclick="startMockTest('SSC','Social Studies','social')">
+                <i class="fa-solid fa-play"></i> Start Mock Test
+              </button>
+            </div>
+            <div class="quiz-container" id="quiz-social"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding:80px 20px;text-align:center;">
+    <div style="background:linear-gradient(135deg,rgba(16,185,129,0.1),rgba(99,102,241,0.06));border:1px solid rgba(16,185,129,0.15);border-radius:24px;padding:50px 40px;max-width:700px;margin:0 auto;">
+      <h3 style="font-size:28px;font-weight:800;color:white;margin-bottom:12px;">Need More Help?</h3>
+      <p style="font-size:16px;color:rgba(255,255,255,0.5);margin-bottom:28px;">Ask our AI Chatbot any specific question about your SSC preparation — in English or Telugu!</p>
+      <button onclick="document.getElementById('cgChatToggle')?.click()" style="display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#10b981,#059669);color:white;border:none;padding:14px 32px;border-radius:14px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(16,185,129,0.3);">
+        <i class="fa-solid fa-robot"></i> Ask AI Chatbot
+      </button>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2026 AI Career Guidance Website | Developed for Rural Students</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // ── Navigation ──
+    function showSubject(id) {
+      document.getElementById('subjectsGrid').style.display = 'none';
+      document.querySelectorAll('.detail-view').forEach(el => el.classList.remove('active'));
+      const detail = document.getElementById('detail-' + id);
+      if (detail) {
+        detail.classList.add('active');
+        detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+    function hideSubject() {
+      document.querySelectorAll('.detail-view').forEach(el => el.classList.remove('active'));
+      document.getElementById('subjectsGrid').style.display = 'block';
+      document.getElementById('subjectsGrid').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    // ── Tabs ──
+    function switchTab(btn, tabId) {
+      const panel = btn.closest('.detail-panel');
+      panel.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      panel.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(tabId).classList.add('active');
+    }
+
+    // ── Mock Test Engine ──
+    let currentQuiz = { questions: [], current: 0, answers: {}, timer: null, timeLeft: 0 };
+
+    async function startMockTest(exam, subject, subjectId) {
+      const launcher = document.getElementById('mock-launcher-' + subjectId);
+      const quizContainer = document.getElementById('quiz-' + subjectId);
+      const btn = launcher.querySelector('.start-test-btn');
+
+      btn.disabled = true;
+      btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Generating Questions...';
+
+      try {
+        const res = await fetch('/api/mock-test', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ exam, subject, count: document.getElementById('mock-launcher-' + (typeof subjectId !== 'undefined' ? subjectId : sid)).querySelector('.mock-count-select').value, difficulty: document.getElementById('mock-launcher-' + (typeof subjectId !== 'undefined' ? subjectId : sid)).querySelector('.mock-diff-select').value })
+        });
+        const data = await res.json();
+
+        if (!data.questions || data.questions.length === 0) {
+          throw new Error('No questions generated');
+        }
+
+        currentQuiz = {
+          questions: data.questions,
+          current: 0,
+          answers: {},
+          timer: null,
+          timeLeft: data.questions.length * 60, // 1 min per question
+          subjectId
+        };
+
+        launcher.style.display = 'none';
+        quizContainer.classList.add('active');
+        renderQuestion(subjectId);
+        startTimer(subjectId);
+
+      } catch (err) {
+        alert('Failed to generate mock test. Please try again.');
+        btn.disabled = false;
+        btn.innerHTML = '<i class="fa-solid fa-play"></i> Start Mock Test';
+      }
+    }
+
+    function renderQuestion(subjectId) {
+      const q = currentQuiz.questions[currentQuiz.current];
+      const total = currentQuiz.questions.length;
+      const container = document.getElementById('quiz-' + subjectId);
+
+      container.innerHTML = `
+        <div class="quiz-header">
+          <div class="quiz-progress">Question ${currentQuiz.current + 1} of ${total}</div>
+          <div class="quiz-timer"><i class="fa-solid fa-clock"></i> <span id="timer-display">${formatTime(currentQuiz.timeLeft)}</span></div>
+        </div>
+        <div class="quiz-question">
+          <h5>Q${currentQuiz.current + 1}. ${q.question}</h5>
+          ${Object.entries(q.options).map(([key, val]) => `
+            <button class="quiz-option ${currentQuiz.answers[currentQuiz.current] === key ? 'selected' : ''}"
+                    onclick="selectOption('${key}','${subjectId}')"
+                    data-key="${key}">
+              <strong>${key}.</strong> ${val}
+            </button>
+          `).join('')}
+          <div class="quiz-explanation" id="explanation-${subjectId}">${q.explanation || ''}</div>
+        </div>
+        <div class="quiz-nav">
+          <button class="quiz-nav-btn prev" onclick="navQuestion(-1,'${subjectId}')" ${currentQuiz.current === 0 ? 'style="visibility:hidden"' : ''}>
+            <i class="fa-solid fa-arrow-left"></i> Previous
+          </button>
+          <button class="quiz-nav-btn next" onclick="${currentQuiz.current === total - 1 ? `finishQuiz('${subjectId}')` : `navQuestion(1,'${subjectId}')`}">
+            ${currentQuiz.current === total - 1 ? 'Finish Test <i class="fa-solid fa-check"></i>' : 'Next <i class="fa-solid fa-arrow-right"></i>'}
+          </button>
+        </div>
+      `;
+    }
+
+    function selectOption(key, subjectId) {
+      currentQuiz.answers[currentQuiz.current] = key;
+      renderQuestion(subjectId);
+    }
+
+    function navQuestion(dir, subjectId) {
+      currentQuiz.current += dir;
+      renderQuestion(subjectId);
+    }
+
+    function startTimer(subjectId) {
+      clearInterval(currentQuiz.timer);
+      currentQuiz.timer = setInterval(() => {
+        currentQuiz.timeLeft--;
+        const display = document.getElementById('timer-display');
+        if (display) display.textContent = formatTime(currentQuiz.timeLeft);
+        if (currentQuiz.timeLeft <= 0) {
+          clearInterval(currentQuiz.timer);
+          finishQuiz(subjectId);
+        }
+      }, 1000);
+    }
+
+    function formatTime(seconds) {
+      const m = Math.floor(seconds / 60);
+      const s = seconds % 60;
+      return `${m}:${s.toString().padStart(2, '0')}`;
+    }
+
+    function finishQuiz(subjectId) {
+      clearInterval(currentQuiz.timer);
+      let correct = 0;
+      currentQuiz.questions.forEach((q, i) => {
+        if (currentQuiz.answers[i] === q.correct) correct++;
+      });
+
+      const total = currentQuiz.questions.length;
+      const pct = Math.round((correct / total) * 100);
+      const color = pct >= 70 ? '#10b981' : pct >= 40 ? '#f59e0b' : '#ef4444';
+      const msg = pct >= 70 ? 'Excellent! Keep it up! 🎉' : pct >= 40 ? 'Good effort! Keep practicing! 💪' : 'Don\'t worry! Review and try again! 📚';
+
+      const container = document.getElementById('quiz-' + subjectId);
+      container.innerHTML = `
+        <div class="score-card">
+          <div class="score-circle" style="background:linear-gradient(135deg,${color}33,${color}11);border:3px solid ${color};">
+            ${correct}/${total}
+          </div>
+          <h3>${pct}% Score</h3>
+          <p>${msg}</p>
+          <p style="margin-top:12px;font-size:14px;color:rgba(255,255,255,0.4);">You answered ${correct} out of ${total} questions correctly.</p>
+
+          <h4 style="font-size:18px;font-weight:700;color:white;margin-top:36px;margin-bottom:20px;text-align:left;">📋 Review Answers</h4>
+          ${currentQuiz.questions.map((q, i) => {
+            const userAns = currentQuiz.answers[i];
+            const isCorrect = userAns === q.correct;
+            return `
+              <div style="text-align:left;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:20px;margin-bottom:12px;">
+                <h5 style="font-size:15px;font-weight:700;color:white;margin-bottom:12px;">Q${i+1}. ${q.question}</h5>
+                ${Object.entries(q.options).map(([key, val]) => {
+                  let cls = '';
+                  if (key === q.correct) cls = 'correct';
+                  else if (key === userAns && !isCorrect) cls = 'wrong';
+                  return `<div class="quiz-option ${cls}" style="cursor:default;pointer-events:none;"><strong>${key}.</strong> ${val}</div>`;
+                }).join('')}
+                <div style="background:rgba(99,102,241,0.08);border:1px solid rgba(99,102,241,0.15);border-radius:12px;padding:12px 16px;margin-top:8px;font-size:13px;color:rgba(255,255,255,0.6);">
+                  <strong>Explanation:</strong> ${q.explanation}
+                </div>
+              </div>
+            `;
+          }).join('')}
+
+          <button class="retry-btn" onclick="retryQuiz('${subjectId}')">
+            <i class="fa-solid fa-rotate-right"></i> Try Another Test
+          </button>
+        </div>
+      `;
+    }
+
+    function retryQuiz(subjectId) {
+      const container = document.getElementById('quiz-' + subjectId);
+      container.classList.remove('active');
+      container.innerHTML = '';
+      const launcher = document.getElementById('mock-launcher-' + subjectId);
+      launcher.style.display = 'block';
+      const btn = launcher.querySelector('.start-test-btn');
+      btn.disabled = false;
+      btn.innerHTML = '<i class="fa-solid fa-play"></i> Start Mock Test';
+    }
+  </script>
+
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,te',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <script src="chatbot-widget.js"></script>
+
+</body>
+</html>
